@@ -1,0 +1,340 @@
+repo_id,category
+apache/mahout,SDK/API
+QuTech-Delft/qtt,SDK/API
+Qiskit/qiskit,SDK/API
+qcware/platform_client_library_python,SDK/API
+vavilon/Python3,Education/Tutorials
+Qaqarot/qaqarot,SDK/API
+DEBARGHYA4469/quantum-compiler,Compiler/Transpiler
+FX31337/FX31337,Algorithm Implementation
+conquistador1492/qchannels,SDK/API
+crcresearch/qc,Quantum Chemistry
+dbucher97/ibmqx-bachelor,Education/Tutorials
+desireevl/quantum-catsweeper,Education/Tutorials
+fraserlove/algo-lab,Education/Tutorials
+hemangandhi/Quantum-Computing-Hackerhour,Education/Tutorials
+liupibm/qiskit-ising-for-clique-PR,Algorithm Implementation
+niefermar/CuanticaProgramacion,Education/Tutorials
+quantumjim/qreative,Education/Tutorials
+raghavan-arvind/quantum-maxcut,Algorithm Implementation
+rsln-s/QCommunity,Algorithm Implementation
+witty67/TurboQuantum,SDK/API
+xtophe388/QISKIT,Education/Tutorials
+Chibikuri/qwopt,Circuit Optimization
+OxfordIonTrapGroup/oitg,SDK/API
+PennyLaneAI/qml,Education/Tutorials
+TheMagicNacho/quantum-dice,Algorithm Implementation
+carstenblank/Quantum-classifier-with-tailored-quantum-kernels---Supplemental,Quantum Machine Learning
+carstenblank/acquantum_qiskit,SDK/API
+discopy/discopy,SDK/API
+epiqc/PartialCompilation,Circuit Optimization
+gecrooks/quantumflow,SDK/API
+jwoehr/nuqasm2,Compiler/Transpiler
+mindsdb/lightwood,Quantum Machine Learning
+qBraid/qBraid,SDK/API
+qiskit-community/qiskit-aqt-provider,SDK/API
+qiskit-community/qiskit-community-tutorials,Education/Tutorials
+qwqmlf/qwgc,Quantum Machine Learning
+samn33/qlazy,Quantum Simulation
+singular-value/qiskit-terra,SDK/API
+ArlineQ/arline_quantum,SDK/API
+C2QA/bosonic-qiskit,Quantum Simulation
+Davidelanz/quantum-robot,Algorithm Implementation
+Jaybsoni/QuantumCompiler,Compiler/Transpiler
+UST-QuAntiL/qhana,Quantum Machine Learning
+amazon-braket/amazon-braket-examples,Education/Tutorials
+barnrang/Trainable-Embedding-QML,Quantum Machine Learning
+carstenblank/qiskit-aws-braket-provider,SDK/API
+exaQ-ai/polyadicQML,Quantum Machine Learning
+fbm2718/QREM,Algorithm Implementation
+hashberg-io/pauliopt,Circuit Optimization
+myQLM/myqlm-interop,SDK/API
+nahumsa/volta,Algorithm Implementation
+neuralsorcerer/wandb-tutorial,Education/Tutorials
+pedrorrivero/qrand,Algorithm Implementation
+q-optimize/c3,Algorithm Implementation
+qcware/qcware_transpile,Compiler/Transpiler
+qis-unipr/padqc,Compiler/Transpiler
+qiskit-community/Quantum-Challenge-Grader,Education/Tutorials
+qiskit-community/QuantumGraph,Algorithm Implementation
+qiskit-community/qiskit-quantinuum-provider,SDK/API
+refraction-ray/tensorcircuit-dev,Quantum Simulation
+sara-nl/Covid19-HPML,Quantum Machine Learning
+shor-team/shor,SDK/API
+yaleqc/qtcodes,Circuit Optimization
+7Magic7Mike7/Qrogue,Education/Tutorials
+AgnostiqHQ/covalent,SDK/API
+AndrewLitteken/neutral-atom-compilation,Compiler/Transpiler
+BAQIS-Quantum/Qcover,Algorithm Implementation
+Buffoni/SQWalk,Quantum Simulation
+CDL-Quantum/Hackathon2021,Education/Tutorials
+CSCfi/Quantum,Education/Tutorials
+Cryoris/surfer,Algorithm Implementation
+JanLahmann/Qoffee-Maker,Education/Tutorials
+Jaybsoni/Quantum-Convolutional-Neural-Networks,Quantum Machine Learning
+JonasLandman/Pyramidal_Ortho_NN_ICLR,Quantum Machine Learning
+Juxsta/quantum-design,Education/Tutorials
+NEASQC/WP6_QNLP,Algorithm Implementation
+NTU-LaDS-II/qATG,Circuit Optimization
+NVIDIA/cuQuantum,Quantum Simulation
+PlanQK/AnomalyDetectionWithGANs,Quantum Machine Learning
+PythonForChange/eggdriver,SDK/API
+QLemma/qleet,Benchmarking Tools
+QQQYang/QNN-Baseline,Quantum Machine Learning
+Qiskit-Extensions/qiskit-ibm-experiment,SDK/API
+Qiskit/qiskit-ibm-runtime,SDK/API
+qiskit-community/qiskit-nature,Quantum Chemistry
+UCL-CCS/QuantumTools,Quantum Chemistry
+YashawantParab/pytest_project,Education/Tutorials
+arnavdas88/QuGlassyIsing,Quantum Chemistry
+eth-sri/Unqomp,Compiler/Transpiler
+lfd/quantum-rl,Quantum Machine Learning
+manuelmorgado/AQiPT,SDK/API
+maple1eaf/data_mining_inf553,Education/Tutorials
+mballarin97/mps_qnn,Quantum Machine Learning
+mforstenhaeusler/Quantum-Support-Vector-Machines,Quantum Machine Learning
+mickahell/quantum_experiments,Education/Tutorials
+mit-han-lab/torchquantum,SDK/API
+nelimee/sqt,Algorithm Implementation
+nikmetz/quantum-clustering,Quantum Machine Learning
+peiyi1/nassc_code,Circuit Optimization
+pratjz/IBM-Quantum-Challenges,Education/Tutorials
+pyRiemann/pyRiemann-qiskit,Quantum Machine Learning
+q-inho/QuditsTeam-1,Education/Tutorials
+qiskit-community/ibm-quantum-challenge-africa-2021,Education/Tutorials
+qiskit-community/qiskit-cold-atom,SDK/API
+qiskit-community/qiskit-finance,Algorithm Implementation
+qiskit-community/qiskit-optimization,Algorithm Implementation
+quantumjim/data4papers,Education/Tutorials
+rigetti/qiskit-rigetti,SDK/API
+seunomonije/quantum-programming-api,SDK/API
+synqs/qiskit-synqs,SDK/API
+tomekzaw/ewl,Algorithm Implementation
+victorvwier/Quantum-Checkers-QSQI-Group-9,Algorithm Implementation
+vivekkatial/HAQC,Algorithm Implementation
+CQCL/quantinuum-hardware-quantum-volume,Benchmarking Tools
+HaoTy/QVoice,Algorithm Implementation
+JessicaJohnBritto/QOSF_Cohort6,Education/Tutorials
+JoSQUANTUM/pygrnd,Quantum Simulation
+JuliuszSyrewicz/quantumFactorization,Algorithm Implementation
+KanHatakeyama/qcl,SDK/API
+MarzioVallero/qufi,Algorithm Implementation
+OpenQuantumComputing/OpenQuantumComputing,SDK/API
+PacktPublishing/Financial-Modeling-using-Quantum-Computing,Education/Tutorials
+Qiskit/qiskit-serverless,SDK/API
+QuTAM/QuFI,Circuit Optimization
+QuTech-Delft/pennylane-quantuminspire,SDK/API
+QuTech-Delft/quantuminspire2,SDK/API
+QuantestPy/quantestpy,Benchmarking Tools
+SashwatAnagolum/Elivagar,Circuit Optimization
+TDoGoodT/generic_qaoa,Algorithm Implementation
+TheGupta2012/QickStart,Education/Tutorials
+V1ad0S/bachelor,Education/Tutorials
+abhishekagarwal2301/isl,Circuit Optimization
+anedumla/quantum_linear_solvers,Algorithm Implementation
+anupamaray/EnsembleQML_application,Quantum Machine Learning
+arthurostrauss/Quantum_Optimal_Control,Algorithm Implementation
+askolik/eqc_for_nco,Algorithm Implementation
+benjimaclellan/queso,Algorithm Implementation
+carstenblank/dc-quantum-scheduling,Circuit Optimization
+cirKITers/quafel,Benchmarking Tools
+comp-phys-marc/simulationservice,Quantum Simulation
+cyrilletcc/Quantum-machine-learning,Quantum Machine Learning
+dariopicozzi/quantumsymmetry,Algorithm Implementation
+daveaditya/CSCI_561_AI,Education/Tutorials
+dberga/quantum-experiments,Education/Tutorials
+deyh2020/ibm2021-open-science-prize,Education/Tutorials
+donghufeng/mq_benchmark,Benchmarking Tools
+entropicalabs/openqaoa,Algorithm Implementation
+eth-sri/Reqomp,Compiler/Transpiler
+farhad-abdi/InSilicoQ,Quantum Chemistry
+graphiq-dev/graphiq,Quantum Simulation
+hongyehu/PyClifford,Quantum Simulation
+iccmr-quantum/quantumaudio,Algorithm Implementation
+iqm-finland/qiskit-on-iqm,SDK/API
+jasonchadwick/qc_utils,SDK/API
+joojjong/flask-example,
+jorgevazquezperez/Quantum-image-classifier,Quantum Machine Learning
+leo14993/study_case_service,Education/Tutorials
+lfd/qsa_repro,Education/Tutorials
+mvimont/cqasm_development_interface,SDK/API
+nelimee/sqmap,Algorithm Implementation
+pafloxy/quMCMC,Algorithm Implementation
+pk8868/qc-random,Algorithm Implementation
+qBraid/NYUAD-2022,Education/Tutorials
+qiskit-community/prototype-zne,Algorithm Implementation
+qiskit-community/qiskit-braket-provider,SDK/API
+qiskit-community/qiskit-nature-pyscf,Quantum Chemistry
+qiskit-community/qiskit-research,Education/Tutorials
+sandialabs/sbovqaopt,Algorithm Implementation
+taorunz/Giallar,Compiler/Transpiler
+tencent-quantum-lab/tensorcircuit,Quantum Simulation
+vbelis/latent-ad-qml,Quantum Machine Learning
+Brotherhood94/quantum_distance_based_classifier_package,Quantum Machine Learning
+CERN-IT-INNOVATION/quantum-gates,Quantum Simulation
+CQCL/qbm_benchmark_dataset,Benchmarking Tools
+DLR-RB/QUEASARS,Algorithm Implementation
+Giacomo-Antonioli/QImP,Algorithm Implementation
+HansNorg/NEAT-for-quantum-circuits,Circuit Optimization
+Havystar/QUANTIUM,Quantum Machine Learning
+IceKhan13/purplecaffeine,SDK/API
+IvanaGyro/qubit-noise-separator,Algorithm Implementation
+JoelHBierman/electronic-structure-orbital-optimization,Quantum Chemistry
+Josh-XT/QuantumSeeding,Algorithm Implementation
+KMU-quantum-classroom/qiskit-classroom,Education/Tutorials
+KMU-quantum-classroom/qiskit-classroom-converter,Education/Tutorials
+LiXiufan/qa-cqs,Algorithm Implementation
+MIWdlB/QuantumIntro,Education/Tutorials
+Mc-Zen/htstabilizer,Circuit Optimization
+NEASQC/WP3_Benchmark,Benchmarking Tools
+Nozidoali/quantum-xyz,Circuit Optimization
+OpenQuantumComputing/QAOA,Algorithm Implementation
+Or4cl3AI/CyberQuest,
+Pitt-JonesLab/quantum_logical,Algorithm Implementation
+Qubithub/Qinterpreter,SDK/API
+Quentin-Marecat/SW,Algorithm Implementation
+Robin-Lai-YY/CPEN400Q-Final-Project,
+Sarthak-Malla/quantum-image-classification,Quantum Machine Learning
+Sasha-Malik/Qathir-1.0,
+Sasha-Malik/Qommute,Algorithm Implementation
+ShiWenber/quantum_code,Education/Tutorials
+SimoneGasperini/qiskit-symb,Circuit Optimization
+Tentacall/GridProjectHealth-Care,
+VITA-Group/QuantumSEA,Circuit Optimization
+Veri-Q/VeriQR,Benchmarking Tools
+Zihao96/qtrlb,SDK/API
+acasta-yhliu/fermihedral,Circuit Optimization
+adynblaed/hypertech-workshop,Education/Tutorials
+amandaturney/qml,Quantum Machine Learning
+c12qe/c12-callisto-clients,SDK/API
+cda-tum/mqt-dasqa,Circuit Optimization
+d68864767/KiCAD-Hardware-AI-for-Quantum-Computing,Circuit Optimization
+d68864767/Quantum-Computing-Accelerated-Secure-Data-Encryption,Algorithm Implementation
+d68864767/Real-Time-Autonomous-Medical-Diagnosis-System-with-Quantum-Computing-Integration,Quantum Machine Learning
+derwind/qmlant,Quantum Machine Learning
+devilkiller-ag/Quantum-Circuit-Game-Engine,Education/Tutorials
+frankharkins/quPython,SDK/API
+groupsankey/quantum-minesweeper,Education/Tutorials
+hein377/AI,
+inaki-ortizdelandaluce/qubit-communication-simulations,Education/Tutorials
+j-villasante/hermes,
+jose/qsmell,
+julioroncal/qiskit-metapackage,SDK/API
+kemperlab/sumaq,SDK/API
+libranet/libranet-quantum,SDK/API
+mohsin-0/qsp,Algorithm Implementation
+nkuetemeli/UQMaxCutAndIsing,Algorithm Implementation
+nrmanohar/stabilizer_project,Algorithm Implementation
+oqc-community/qat,Compiler/Transpiler
+orgTestCodacy11KRepos110MB/repo-7771-torchquantum,Quantum Machine Learning
+pedrorrivero/pr-toolbox,SDK/API
+pedrorrivero/pyproject-qiskit,SDK/API
+philippaltmann/QCD,Circuit Optimization
+qiskit-community/aqc-research,Quantum Machine Learning
+qiskit-community/ffsim,Quantum Simulation
+qiskit-community/qiskit-algorithms,Algorithm Implementation
+rahulsust/Quantum-Protein-Folding,Quantum Chemistry
+romanwixinger/pulse-optimization,Circuit Optimization
+scsk-quantum/phiqonnect,SDK/API
+spham1611/qutritium,Quantum Simulation
+teng10/qhack23_rydberg_graph,Algorithm Implementation
+terranexum/OpenQGO,Algorithm Implementation
+vutuanhai237/qoop,Circuit Optimization
+ytdHuang/QuAwesome,SDK/API
+zambrdav/QuantumAlgorithms,Education/Tutorials
+zapatacomputing/benchq,Benchmarking Tools
+zlianghahaha/QPulse,Circuit Optimization
+ACE07-Sev/Qoin,Algorithm Implementation
+AmAmIyA-Q/CM-Model,Quantum Chemistry
+Amey-2002/GSoC_2024_QMLHEP,Quantum Machine Learning
+BrunoRosendo/vrp-quantum-solver,Algorithm Implementation
+CQCL/Quixer,Circuit Optimization
+CasperStaahl/QIC-Mini-Project,Education/Tutorials
+ChandanSuri/Quantum-Computing,Education/Tutorials
+ColibrITD-SAS/mpqp,SDK/API
+CreoDAMO/QuantumFuse_Blockchain,Algorithm Implementation
+DOMIAXEGDE/cpy,SDK/API
+Fradm98/qs-qh,Quantum Simulation
+GeorgeWilliam1999/TrackHHL,Algorithm Implementation
+Gopal-Dahale/Quantum-batteries,Algorithm Implementation
+HydroXCarbon/HybridQuantumGAN,Quantum Machine Learning
+IBM-Quantum-Technical-Enablement/quantum-enablement,Education/Tutorials
+JanusQ/JanusQ,SDK/API
+Jesshuan/Quantum_Retnet_project,Quantum Machine Learning
+JoeySoprano420/WordCom-ProLang-WCPL-,SDK/API
+Jrbiltmore/AGI_System,
+Jrbiltmore/Q,SDK/API
+Jrbiltmore/quantum_firmware_optimization,Circuit Optimization
+KOSASIH/QuantumMesh,SDK/API
+KOSASIH/pi-nexus-autonomous-banking-network,Algorithm Implementation
+KOSASIH/quantum_ml_library,Quantum Machine Learning
+KallSidd/quantum_sudoku,Algorithm Implementation
+Kubar-Protocol/credit-scoring-demo,
+Leyber91/groq_next,
+Louisanity/cuPhastLearn,Quantum Machine Learning
+LowkeyCoding/QuantumSetup,Education/Tutorials
+LukaCarmona/Simulacion_molecular,Quantum Chemistry
+MagriLab/RF_QRC,Quantum Machine Learning
+MakerDev/quantum_linear_solvers-main,Algorithm Implementation
+MarcDrudis/windsurfer,SDK/API
+MuskanMajoka/IRISPytorchQC,Quantum Machine Learning
+MyTruAI/QIL,SDK/API
+NinhVDT/mach_luong_tu_co_ban,
+Qiskit/qiskit-addon-sqd,Algorithm Implementation
+QuTech-Delft/qiskit-quantuminspire,SDK/API
+SeQuenC-Consortium/qasm-testsuite,Benchmarking Tools
+SimonR99/CuttingTraffic,Algorithm Implementation
+SoardRaspi/DanceAssist,
+TuringQ/deepquantum,Quantum Machine Learning
+UWFormulaN/qchem,Quantum Chemistry
+VincenzoLipardi/MCTS-TrackReconstruction,Algorithm Implementation
+Walden-Killick/QCE24-QRE-Challenge,Education/Tutorials
+YawKar/intro-to-quantum-computing,Education/Tutorials
+Yichi-Lionel-Cheung/QuantumHomomorphicEncryption,Algorithm Implementation
+ZigaMr/Quantum,Education/Tutorials
+ahanbm/flaky-test-exp,Benchmarking Tools
+albayaty/cala_quantum_library,SDK/API
+albayaty/gala_quantum_library,SDK/API
+albayaty/grover_controlled_diffuser,Algorithm Implementation
+amazon-braket/amazon-braket-simulator-v2-python,Quantum Simulation
+copyright2010/IQGO-Iterative-Quantum-Gate-Optimiser,Circuit Optimization
+declanmillar/qiskit-simulation,Quantum Simulation
+elijun831/qiskit-on-docker,SDK/API
+elijun831/qtum,SDK/API
+erangross27/scripts,Education/Tutorials
+g33kex/pyqrypto,Algorithm Implementation
+gomeztato/qmiotools,SDK/API
+gzquse/qiskit_summer_school,Education/Tutorials
+haiqu-ai/rivet,Compiler/Transpiler
+jenkinsm13/qplay,Education/Tutorials
+jiaqileng/QHDOPT,Algorithm Implementation
+jinleic/DQC_synthesis_QOC,Circuit Optimization
+jucgonzalezes/qencore,Algorithm Implementation
+khencohen/WeakCorrelationsNTK,Quantum Machine Learning
+ksk0629/quantum_convolutional_neural_network,Quantum Machine Learning
+learnqc/code,Education/Tutorials
+learnqc/code_plus,Education/Tutorials
+lirandepira/qlime,SDK/API
+marcustut/qml,Quantum Machine Learning
+nagarajRPoojari/Hybrid-QC-CNN,Quantum Machine Learning
+namnguyen0510/Contrastive-Learning-for-Graph-Based-Biological-Interaction-Discovery,
+nikhil-co/QU_Cats_QRISE2024,Education/Tutorials
+owainkenwayucl/dev-infra,
+penkovsky/qml,Quantum Machine Learning
+positivetechnologylab/Parallax,
+qua-platform/qua-qsim,Quantum Simulation
+radical-cybertools/quantum-mini-apps,SDK/API
+rawkintrevo/qumat,Algorithm Implementation
+redx94/Quick-SaaS-Builder,
+rigetti/rigetti-resource-estimation,Algorithm Implementation
+sebastianbot6969/qic-mini-projekt,Education/Tutorials
+sergmister/QuantumAlphaZero,Quantum Machine Learning
+shashankyadav03/AIHackathon24,Algorithm Implementation
+simo1427/quantum-minor-proj,Education/Tutorials
+soundwaverohit/HybridQuantumClassicalEncoder-MolecularSystems,Quantum Chemistry
+tahmid-khan/black-scholes-qiskit,Algorithm Implementation
+techwithshadab/Unveiling-the-Quantum-Leap-in-Financial-Modeling,Education/Tutorials
+tensorcircuit/tensorcircuit-ng,Quantum Simulation
+tergite/tergite,SDK/API
+topollonaketsana/Exoplanet--Chronicles,
+westoun/quasim,Quantum Simulation

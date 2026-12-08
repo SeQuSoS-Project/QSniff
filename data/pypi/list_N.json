@@ -1,0 +1,3275 @@
+{
+ "new": [
+  {
+   "repo": "amazon-braket/amazon-braket-algorithm-library",
+   "pkgs": [
+    "amazon-braket-algorithm-library"
+   ],
+   "first": "2022-11-26",
+   "last": "2026-11-23",
+   "required": true
+  },
+  {
+   "repo": "amazon-braket/amazon-braket-qrack-simulator-python",
+   "pkgs": [
+    "amazon-braket-qrack-cpu-simulator",
+    "amazon-braket-qrack-cuda-simulator",
+    "amazon-braket-qrack-simulator"
+   ],
+   "first": "2024-02-23",
+   "last": "2025-03-02",
+   "required": true
+  },
+  {
+   "repo": "Tomev/AQMLator",
+   "pkgs": [
+    "aqmlator"
+   ],
+   "first": "2023-12-05",
+   "last": "2025-03-15",
+   "required": true
+  },
+  {
+   "repo": "hsayginel/autqec",
+   "pkgs": [
+    "autqec"
+   ],
+   "first": "2024-12-05",
+   "last": "2025-03-11",
+   "required": true
+  },
+  {
+   "repo": "Thien-y1502/bilinear-quantum",
+   "pkgs": [
+    "bilinear-quantum"
+   ],
+   "first": "2026-09-17",
+   "last": "2026-10-30",
+   "required": false
+  },
+  {
+   "repo": "C2QA/c2qa-qiskit",
+   "pkgs": [
+    "c2qa-qiskit"
+   ],
+   "first": "2021-07-28",
+   "last": "2022-07-20",
+   "required": true
+  },
+  {
+   "repo": "Youngcius/canopus",
+   "pkgs": [
+    "canopus-quantum"
+   ],
+   "first": "2026-05-16",
+   "last": "2026-07-14",
+   "required": true
+  },
+  {
+   "repo": "quantumlib/cirq",
+   "pkgs": [
+    "cirq",
+    "cirq-dev",
+    "cirq-unstable"
+   ],
+   "first": "2018-07-18",
+   "last": "2026-11-25",
+   "required": false
+  },
+  {
+   "repo": "unitaryfoundation/clifft-qiskit",
+   "pkgs": [
+    "clifft-qiskit"
+   ],
+   "first": "2026-07-06",
+   "last": "2026-07-06",
+   "required": true
+  },
+  {
+   "repo": "gblazq/cVQE",
+   "pkgs": [
+    "cvqe"
+   ],
+   "first": "2021-01-22",
+   "last": "2021-01-23",
+   "required": true
+  },
+  {
+   "repo": "jaimeajl/dsf-quantum-gps-sdk",
+   "pkgs": [
+    "dsf-quantum-gps-sdk"
+   ],
+   "first": "2025-11-20",
+   "last": "2025-11-20",
+   "required": true
+  },
+  {
+   "repo": "jaimeajl/dsf-quantum-oracle-sdk",
+   "pkgs": [
+    "dsf-quantum-oracle-sdk"
+   ],
+   "first": "2025-11-20",
+   "last": "2025-11-20",
+   "required": true
+  },
+  {
+   "repo": "dwavesystems/dwave-qiskit-plugin",
+   "pkgs": [
+    "dwave-qiskit-plugin"
+   ],
+   "first": "2020-12-08",
+   "last": "2026-09-14",
+   "required": true
+  },
+  {
+   "repo": "7Abdoman7/easy_vqe",
+   "pkgs": [
+    "easy-vqe"
+   ],
+   "first": "2025-04-26",
+   "last": "2025-05-08",
+   "required": true
+  },
+  {
+   "repo": "ShreyanshBanerjee/Fedoriaka-Quantum-Constant-Adder",
+   "pkgs": [
+    "fedoriaka-quantum-constant-adder"
+   ],
+   "first": "2026-04-10",
+   "last": "2026-05-18",
+   "required": true
+  },
+  {
+   "repo": "flagos-ai/FlagQuantum",
+   "pkgs": [
+    "flagquantum"
+   ],
+   "first": "2025-12-23",
+   "last": "2026-10-16",
+   "required": false
+  },
+  {
+   "repo": "gokulraj0906/GQNN",
+   "pkgs": [
+    "gqnn"
+   ],
+   "first": "2025-01-03",
+   "last": "2025-10-13",
+   "required": true
+  },
+  {
+   "repo": "aashiq-parinda/hamiltonian-vqe-kit",
+   "pkgs": [
+    "hamiltonian-vqe-kit"
+   ],
+   "first": "2026-10-09",
+   "last": "2026-10-09",
+   "required": false
+  },
+  {
+   "repo": "qunovacomputing/hivqe_qiskit_function_utils",
+   "pkgs": [
+    "hivqe-qiskit-function-utils"
+   ],
+   "first": "2026-03-30",
+   "last": "2026-09-18",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/ibm-quantum-schemas",
+   "pkgs": [
+    "ibm-quantum-schemas"
+   ],
+   "first": "2026-01-30",
+   "last": "2026-10-16",
+   "required": true
+  },
+  {
+   "repo": "ingenii-solutions/ingenii-quantum-hybrid-networks",
+   "pkgs": [
+    "ingenii-quantum",
+    "ingenii-quantum-hybrid-networks"
+   ],
+   "first": "2023-01-12",
+   "last": "2025-02-07",
+   "required": true
+  },
+  {
+   "repo": "iqm-finland/qiskit-qir",
+   "pkgs": [
+    "iqm-qiskit-qir"
+   ],
+   "first": "2025-03-04",
+   "last": "2026-06-25",
+   "required": true
+  },
+  {
+   "repo": "yourusername/iqs-qec",
+   "pkgs": [
+    "iqs-qec"
+   ],
+   "first": "2026-08-22",
+   "last": "2026-08-22",
+   "required": true
+  },
+  {
+   "repo": "Jian-GitHub/Jian-Unified-System-Go",
+   "pkgs": [
+    "jquantum"
+   ],
+   "first": "2025-09-21",
+   "last": "2025-09-21",
+   "required": true
+  },
+  {
+   "repo": "kannaka-labs/kannaka-quantum",
+   "pkgs": [
+    "kannaka-quantum"
+   ],
+   "first": "2026-11-13",
+   "last": "2026-11-13",
+   "required": true
+  },
+  {
+   "repo": "KronosFE/kronos-quantum",
+   "pkgs": [
+    "kronos-quantum"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "required": false
+  },
+  {
+   "repo": "Jminding/limbo-quantum",
+   "pkgs": [
+    "limbo-quantum"
+   ],
+   "first": "2026-05-29",
+   "last": "2026-05-29",
+   "required": false
+  },
+  {
+   "repo": "ictechgy/localqpu",
+   "pkgs": [
+    "localqpu"
+   ],
+   "first": "2026-09-27",
+   "last": "2026-09-28",
+   "required": true
+  },
+  {
+   "repo": "marqov-dev/marqov-quantumflow",
+   "pkgs": [
+    "marqov-quantumflow"
+   ],
+   "first": "2026-06-26",
+   "last": "2026-10-09",
+   "required": false
+  },
+  {
+   "repo": "daedalus/mcp-qiskit",
+   "pkgs": [
+    "mcp-qiskit"
+   ],
+   "first": "2026-04-06",
+   "last": "2026-04-06",
+   "required": true
+  },
+  {
+   "repo": "UmarGit/mlx_quantum",
+   "pkgs": [
+    "mlx-quantum"
+   ],
+   "first": "2026-07-06",
+   "last": "2026-07-06",
+   "required": false
+  },
+  {
+   "repo": "Jij-Inc/ommx-qiskit-opt-mapper-adapter",
+   "pkgs": [
+    "ommx-qiskit-opt-mapper-adapter"
+   ],
+   "first": "2026-09-07",
+   "last": "2026-09-07",
+   "required": true
+  },
+  {
+   "repo": "OpenQML-org/OpenQML",
+   "pkgs": [
+    "openqml"
+   ],
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "required": false
+  },
+  {
+   "repo": "zapatacomputing/orquestra-qiskit",
+   "pkgs": [
+    "orquestra-qiskit"
+   ],
+   "first": "2022-05-12",
+   "last": "2023-12-18",
+   "required": true
+  },
+  {
+   "repo": "XanaduAI/pennylane-qiskit",
+   "pkgs": [
+    "pennylane-qiskit"
+   ],
+   "first": "2018-11-30",
+   "last": "2026-10-29",
+   "required": true
+  },
+  {
+   "repo": "scaleway/pennylane-scaleway",
+   "pkgs": [
+    "pennylane-scaleway"
+   ],
+   "first": "2025-11-05",
+   "last": "2026-06-10",
+   "required": true
+  },
+  {
+   "repo": "iqubit-org/phoenix",
+   "pkgs": [
+    "phoenix-quantum"
+   ],
+   "first": "2026-04-17",
+   "last": "2026-10-24",
+   "required": true
+  },
+  {
+   "repo": "entropicalabs/polyadicQML",
+   "pkgs": [
+    "polyadicqml"
+   ],
+   "first": "2020-07-23",
+   "last": "2020-07-23",
+   "required": true
+  },
+  {
+   "repo": "Bahia-Software/polypus",
+   "pkgs": [
+    "polypus-quantum"
+   ],
+   "first": "2026-09-17",
+   "last": "2026-11-02",
+   "required": true
+  },
+  {
+   "repo": "quantum-ai/probabilistic-quantum-reasoner",
+   "pkgs": [
+    "probabilistic-quantum-reasoner"
+   ],
+   "first": "2025-07-14",
+   "last": "2025-07-16",
+   "required": true
+  },
+  {
+   "repo": "Lokesh-2025/py-quantum-verifier",
+   "pkgs": [
+    "py-quantum-verifier"
+   ],
+   "first": "2026-11-27",
+   "last": "2026-11-28",
+   "required": true
+  },
+  {
+   "repo": "The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum",
+   "pkgs": [
+    "pynq-quantum"
+   ],
+   "first": "2026-02-20",
+   "last": "2026-02-20",
+   "required": false
+  },
+  {
+   "repo": "hiquarc/PyQuantumKit",
+   "pkgs": [
+    "pyquantumkit"
+   ],
+   "first": "2026-04-15",
+   "last": "2026-11-12",
+   "required": false
+  },
+  {
+   "repo": "hiquarc/pyquantumkit-run",
+   "pkgs": [
+    "pyquantumkit-run"
+   ],
+   "first": "2026-11-30",
+   "last": "2026-11-30",
+   "required": false
+  },
+  {
+   "repo": "qbench/pytest-quantum",
+   "pkgs": [
+    "pytest-quantum"
+   ],
+   "first": "2026-03-21",
+   "last": "2026-03-22",
+   "required": false
+  },
+  {
+   "repo": "Quantinuum/pytket-aqt",
+   "pkgs": [
+    "pytket-aqt"
+   ],
+   "first": "2020-04-17",
+   "last": "2026-01-07",
+   "required": true
+  },
+  {
+   "repo": "It4innovations/quantum-as-a-service",
+   "pkgs": [
+    "qaas"
+   ],
+   "first": "2026-05-13",
+   "last": "2026-11-23",
+   "required": true
+  },
+  {
+   "repo": "AdilDyer/qabpassgen",
+   "pkgs": [
+    "qabpassgen"
+   ],
+   "first": "2025-11-22",
+   "last": "2026-05-24",
+   "required": true
+  },
+  {
+   "repo": "Tomek2008/QAnimate",
+   "pkgs": [
+    "qanimate"
+   ],
+   "first": "2026-08-14",
+   "last": "2026-08-27",
+   "required": true
+  },
+  {
+   "repo": "QAOAKit/QAOAKit",
+   "pkgs": [
+    "qaoakit"
+   ],
+   "first": "2021-08-24",
+   "last": "2022-04-20",
+   "required": true
+  },
+  {
+   "repo": "xenoicwyce/qaoalib",
+   "pkgs": [
+    "qaoalib"
+   ],
+   "first": "2021-12-08",
+   "last": "2026-04-03",
+   "required": true
+  },
+  {
+   "repo": "muyleanging/qasm2python",
+   "pkgs": [
+    "qasm2python"
+   ],
+   "first": "2026-02-06",
+   "last": "2026-02-06",
+   "required": true
+  },
+  {
+   "repo": "myQLM/myqlm-issues",
+   "pkgs": [
+    "qat-qiskit"
+   ],
+   "first": "2025-09-24",
+   "last": "2026-10-30",
+   "required": true
+  },
+  {
+   "repo": "qcswat/qatrah",
+   "pkgs": [
+    "qatrah"
+   ],
+   "first": "2023-04-30",
+   "last": "2023-04-30",
+   "required": true
+  },
+  {
+   "repo": "Michele-Minervini/qbmkit",
+   "pkgs": [
+    "qbmkit"
+   ],
+   "first": "2026-08-07",
+   "last": "2026-08-07",
+   "required": false
+  },
+  {
+   "repo": "qBraid/qbraid-lab",
+   "pkgs": [
+    "qbraid-lex"
+   ],
+   "first": "2026-05-10",
+   "last": "2026-11-29",
+   "required": false
+  },
+  {
+   "repo": "qBraid/qbraid-qir",
+   "pkgs": [
+    "qbraid-qir"
+   ],
+   "first": "2024-01-03",
+   "last": "2026-08-27",
+   "required": false
+  },
+  {
+   "repo": "ProfessionalQwerty/qbridge",
+   "pkgs": [
+    "qbridge"
+   ],
+   "first": "2026-07-03",
+   "last": "2026-07-20",
+   "required": false
+  },
+  {
+   "repo": "flaqship/qc-executor",
+   "pkgs": [
+    "qc-executor"
+   ],
+   "first": "2026-08-20",
+   "last": "2026-10-26",
+   "required": false
+  },
+  {
+   "repo": "vttresearch/qc-parallelizer",
+   "pkgs": [
+    "qc-parallelizer"
+   ],
+   "first": "2025-05-09",
+   "last": "2026-06-18",
+   "required": true
+  },
+  {
+   "repo": "PrabhavD/qc2pulse",
+   "pkgs": [
+    "qc2pulse"
+   ],
+   "first": "2026-08-19",
+   "last": "2026-08-19",
+   "required": true
+  },
+  {
+   "repo": "11-qlab/qca-compiler",
+   "pkgs": [
+    "qca-compiler"
+   ],
+   "first": "2026-10-17",
+   "last": "2026-10-17",
+   "required": true
+  },
+  {
+   "repo": "qcbench-org/qcbench",
+   "pkgs": [
+    "qcbench"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "required": false
+  },
+  {
+   "repo": "QuantumCircuitCutting/qcc-device-recommender",
+   "pkgs": [
+    "qcc-device-recommender"
+   ],
+   "first": "2026-03-31",
+   "last": "2026-03-31",
+   "required": true
+  },
+  {
+   "repo": "YuantianDing/qcel-howmany",
+   "pkgs": [
+    "qcel-howmany"
+   ],
+   "first": "2026-05-09",
+   "last": "2026-05-09",
+   "required": true
+  },
+  {
+   "repo": "QCentroid/qcentroid-runtime-qiskit",
+   "pkgs": [
+    "qcentroid-runtime-qiskit"
+   ],
+   "first": "2024-05-13",
+   "last": "2024-06-21",
+   "required": true
+  },
+  {
+   "repo": "ashmitjsg/Quantum-Circuit-Game-Engine",
+   "pkgs": [
+    "qcge"
+   ],
+   "first": "2023-10-29",
+   "last": "2026-06-20",
+   "required": false
+  },
+  {
+   "repo": "dehe1011/QCircuitHEOM",
+   "pkgs": [
+    "qcheom"
+   ],
+   "first": "2026-08-19",
+   "last": "2026-11-18",
+   "required": true
+  },
+  {
+   "repo": "ariannacrippa/QC_lattice_H",
+   "pkgs": [
+    "qclatticeh"
+   ],
+   "first": "2025-05-28",
+   "last": "2025-05-28",
+   "required": false
+  },
+  {
+   "repo": "goutam-tech/qcloudsched",
+   "pkgs": [
+    "qcloudsched"
+   ],
+   "first": "2026-10-30",
+   "last": "2026-10-30",
+   "required": true
+  },
+  {
+   "repo": "KristianWold/qcnpy",
+   "pkgs": [
+    "qcnpy"
+   ],
+   "first": "2021-05-28",
+   "last": "2021-05-28",
+   "required": true
+  },
+  {
+   "repo": "QuantumReadySolutions/qCoder",
+   "pkgs": [
+    "qcoder"
+   ],
+   "first": "2026-05-11",
+   "last": "2026-08-30",
+   "required": false
+  },
+  {
+   "repo": "WileQ/QCog",
+   "pkgs": [
+    "qcog"
+   ],
+   "first": "2026-10-11",
+   "last": "2026-10-11",
+   "required": true
+  },
+  {
+   "repo": "bhu1satwik/qcoherence",
+   "pkgs": [
+    "qcoherence"
+   ],
+   "first": "2026-07-18",
+   "last": "2026-07-18",
+   "required": true
+  },
+  {
+   "repo": "shaguntembhurne/qcompile",
+   "pkgs": [
+    "qcompile"
+   ],
+   "first": "2026-06-19",
+   "last": "2026-07-01",
+   "required": true
+  },
+  {
+   "repo": "qctrl/fire-opal-riken-client",
+   "pkgs": [
+    "qctrl-fire-opal-riken-client",
+    "qctrl-fire-opal-riken-commons"
+   ],
+   "first": "2025-10-18",
+   "last": "2026-10-21",
+   "required": true
+  },
+  {
+   "repo": "qctrl/python-qiskit",
+   "pkgs": [
+    "qctrl-qiskit"
+   ],
+   "first": "2019-11-14",
+   "last": "2021-11-26",
+   "required": true
+  },
+  {
+   "repo": "qcuit/qcuit",
+   "pkgs": [
+    "qcuit"
+   ],
+   "first": "2026-03-17",
+   "last": "2026-03-17",
+   "required": true
+  },
+  {
+   "repo": "FiQCI/QCut",
+   "pkgs": [
+    "qcut"
+   ],
+   "first": "2024-07-22",
+   "last": "2026-11-09",
+   "required": true
+  },
+  {
+   "repo": "qcware/quasar",
+   "pkgs": [
+    "qcware-quasar"
+   ],
+   "first": "2020-06-11",
+   "last": "2022-02-22",
+   "required": false
+  },
+  {
+   "repo": "bahadir-bakla/qdap-protocol",
+   "pkgs": [
+    "qdap"
+   ],
+   "first": "2026-05-07",
+   "last": "2026-05-07",
+   "required": false
+  },
+  {
+   "repo": "vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates",
+   "pkgs": [
+    "qday-time-machine"
+   ],
+   "first": "2026-10-22",
+   "last": "2026-10-22",
+   "required": true
+  },
+  {
+   "repo": "Fujitsu-UTokyo-QDD/QDD",
+   "pkgs": [
+    "qdd",
+    "qdd-mpi"
+   ],
+   "first": "2024-03-26",
+   "last": "2026-10-29",
+   "required": true
+  },
+  {
+   "repo": "bsc-wdc/qdislib",
+   "pkgs": [
+    "qdislib"
+   ],
+   "first": "2025-05-02",
+   "last": "2026-11-09",
+   "required": false
+  },
+  {
+   "repo": "microsoft/qdk",
+   "pkgs": [
+    "qdk"
+   ],
+   "first": "2019-09-04",
+   "last": "2026-11-10",
+   "required": false
+  },
+  {
+   "repo": "microsoft/qdk-chemistry",
+   "pkgs": [
+    "qdk-chemistry"
+   ],
+   "first": "2026-01-24",
+   "last": "2026-10-29",
+   "required": false
+  },
+  {
+   "repo": "qDNA-yonsei/qdna-lib",
+   "pkgs": [
+    "qdna-lib"
+   ],
+   "first": "2024-03-24",
+   "last": "2024-03-24",
+   "required": true
+  },
+  {
+   "repo": "qevedo/qcc",
+   "pkgs": [
+    "qevedo-compiler"
+   ],
+   "first": "2026-10-09",
+   "last": "2026-11-29",
+   "required": false
+  },
+  {
+   "repo": "qevedo/qevedo-simulator",
+   "pkgs": [
+    "qevedo-simulator"
+   ],
+   "first": "2026-10-09",
+   "last": "2026-11-30",
+   "required": false
+  },
+  {
+   "repo": "BQSKit/qfast-qiskit",
+   "pkgs": [
+    "qfast-qiskit"
+   ],
+   "first": "2020-11-18",
+   "last": "2020-12-07",
+   "required": true
+  },
+  {
+   "repo": "BQSKit/qfast-uq",
+   "pkgs": [
+    "qfast-uq"
+   ],
+   "first": "2020-05-07",
+   "last": "2020-10-09",
+   "required": true
+  },
+  {
+   "repo": "wolfomania/qfest-grader",
+   "pkgs": [
+    "qfest-grader"
+   ],
+   "first": "2026-10-18",
+   "last": "2026-11-01",
+   "required": true
+  },
+  {
+   "repo": "Quasar-UniNA/QFIE",
+   "pkgs": [
+    "qfie"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-09-08",
+   "required": true
+  },
+  {
+   "repo": "batistagroup/qflux",
+   "pkgs": [
+    "qflux"
+   ],
+   "first": "2025-05-14",
+   "last": "2026-08-10",
+   "required": true
+  },
+  {
+   "repo": "Ingenio17/qforge",
+   "pkgs": [
+    "qforge"
+   ],
+   "first": "2026-01-24",
+   "last": "2026-02-13",
+   "required": true
+  },
+  {
+   "repo": "WeaveITMeta/Quantum-Operating-System",
+   "pkgs": [
+    "qft-quantum"
+   ],
+   "first": "2026-01-26",
+   "last": "2026-01-26",
+   "required": false
+  },
+  {
+   "repo": "qgate-systems/qgate-shots-filter",
+   "pkgs": [
+    "qgate"
+   ],
+   "first": "2026-02-26",
+   "last": "2026-04-13",
+   "required": false
+  },
+  {
+   "repo": "AshrafBoussahi/QGBx",
+   "pkgs": [
+    "qgbx"
+   ],
+   "first": "2025-08-10",
+   "last": "2025-08-10",
+   "required": true
+  },
+  {
+   "repo": "gzquse/qgear",
+   "pkgs": [
+    "qgear"
+   ],
+   "first": "2025-08-16",
+   "last": "2025-08-28",
+   "required": true
+  },
+  {
+   "repo": "gzquse/qgear-lightning",
+   "pkgs": [
+    "qgear-lightning"
+   ],
+   "first": "2025-09-13",
+   "last": "2025-09-13",
+   "required": true
+  },
+  {
+   "repo": "yourusername/yourpackagename",
+   "pkgs": [
+    "qham"
+   ],
+   "first": "2024-02-28",
+   "last": "2024-02-28",
+   "required": true
+  },
+  {
+   "repo": "xs-es/qhrf-backend-selector",
+   "pkgs": [
+    "qhrf-backend-selector"
+   ],
+   "first": "2025-06-30",
+   "last": "2025-06-30",
+   "required": true
+  },
+  {
+   "repo": "DiCarloLab-Delft/QuantumInspireUtilities",
+   "pkgs": [
+    "qi-utilities"
+   ],
+   "first": "2026-01-20",
+   "last": "2026-11-09",
+   "required": true
+  },
+  {
+   "repo": "Heuremen-LLC/indahl.ai",
+   "pkgs": [
+    "qia-check"
+   ],
+   "first": "2026-11-02",
+   "last": "2026-11-14",
+   "required": false
+  },
+  {
+   "repo": "qiboteam/qibo",
+   "pkgs": [
+    "qibo"
+   ],
+   "first": "2020-08-24",
+   "last": "2026-11-10",
+   "required": false
+  },
+  {
+   "repo": "qiboteam/qibo-cloud-backends",
+   "pkgs": [
+    "qibo-cloud-backends"
+   ],
+   "first": "2024-03-04",
+   "last": "2025-03-21",
+   "required": false
+  },
+  {
+   "repo": "qualition/qickit",
+   "pkgs": [
+    "qickit"
+   ],
+   "first": "2024-12-24",
+   "last": "2024-12-24",
+   "required": true
+  },
+  {
+   "repo": "quantuminterface/qiclib",
+   "pkgs": [
+    "qiclib"
+   ],
+   "first": "2020-09-01",
+   "last": "2026-10-02",
+   "required": false
+  },
+  {
+   "repo": "adhishagc/qiea",
+   "pkgs": [
+    "qiea"
+   ],
+   "first": "2020-05-02",
+   "last": "2020-05-02",
+   "required": true
+  },
+  {
+   "repo": "Lumina-AI-Works/qip-lumina",
+   "pkgs": [
+    "qip-lumina"
+   ],
+   "first": "2026-05-03",
+   "last": "2026-07-11",
+   "required": true
+  },
+  {
+   "repo": "Slope86/QIRT",
+   "pkgs": [
+    "qirt"
+   ],
+   "first": "2024-07-26",
+   "last": "2024-10-31",
+   "required": true
+  },
+  {
+   "repo": "kriss-u/QisDebug",
+   "pkgs": [
+    "qisdebug"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-11-30",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-addon-aqc-tensor",
+   "pkgs": [
+    "qiskit-addon-aqc-tensor"
+   ],
+   "first": "2024-11-04",
+   "last": "2026-07-16",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-addon-cutting",
+   "pkgs": [
+    "qiskit-addon-cutting"
+   ],
+   "first": "2024-09-10",
+   "last": "2025-03-28",
+   "required": true
+  },
+  {
+   "repo": "alpine-quantum-technologies/qiskit-aqt-provider-internal",
+   "pkgs": [
+    "qiskit-aqt-provider-internal"
+   ],
+   "first": "2023-04-20",
+   "last": "2023-04-20",
+   "required": true
+  },
+  {
+   "repo": "alpine-quantum-technologies/qiskit-aqt-provider-rc",
+   "pkgs": [
+    "qiskit-aqt-provider-rc"
+   ],
+   "first": "2023-05-03",
+   "last": "2023-07-26",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-aqua",
+   "pkgs": [
+    "qiskit-aqua"
+   ],
+   "first": "2018-07-27",
+   "last": "2021-09-08",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit_aqua_interfaces",
+   "pkgs": [
+    "qiskit-aqua-interfaces"
+   ],
+   "first": "2019-05-03",
+   "last": "2019-12-17",
+   "required": true
+  },
+  {
+   "repo": "qiskit-community/qiskit-bip-mapper",
+   "pkgs": [
+    "qiskit-bip-mapper"
+   ],
+   "first": "2023-04-12",
+   "last": "2023-04-12",
+   "required": true
+  },
+  {
+   "repo": "1Aiden-K/qiskit-circuit-utils",
+   "pkgs": [
+    "qiskit-circuit-utils"
+   ],
+   "first": "2026-08-29",
+   "last": "2026-08-29",
+   "required": true
+  },
+  {
+   "repo": "schijioke-uche/qiskit-connector",
+   "pkgs": [
+    "qiskit-connector"
+   ],
+   "first": "2025-04-24",
+   "last": "2026-01-07",
+   "required": true
+  },
+  {
+   "repo": "salekinsirajus/quantum_circuit_debugger",
+   "pkgs": [
+    "qiskit-debugger"
+   ],
+   "first": "2023-07-03",
+   "last": "2023-07-06",
+   "required": true
+  },
+  {
+   "repo": "Qiskit-Partners/qiskit-dell-runtime",
+   "pkgs": [
+    "qiskit-dell-runtime"
+   ],
+   "first": "2021-09-24",
+   "last": "2023-12-14",
+   "required": true
+  },
+  {
+   "repo": "RexRowan/qiskit-eigenlight",
+   "pkgs": [
+    "qiskit-eigenlight"
+   ],
+   "first": "2026-08-17",
+   "last": "2026-08-17",
+   "required": false
+  },
+  {
+   "repo": "qiskit-community/qiskit-honeywell-provider",
+   "pkgs": [
+    "qiskit-honeywell-provider"
+   ],
+   "first": "2020-03-10",
+   "last": "2022-10-27",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-ibm-experiment",
+   "pkgs": [
+    "qiskit-ibm-experiment"
+   ],
+   "first": "2022-04-04",
+   "last": "2024-09-05",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-ibm-provider",
+   "pkgs": [
+    "qiskit-ibm-provider"
+   ],
+   "first": "2022-11-04",
+   "last": "2024-04-17",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-ibmq-provider",
+   "pkgs": [
+    "qiskit-ibmq-provider"
+   ],
+   "first": "2019-01-21",
+   "last": "2023-03-07",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-ignis",
+   "pkgs": [
+    "qiskit-ignis"
+   ],
+   "first": "2019-03-04",
+   "last": "2022-05-18",
+   "required": true
+  },
+  {
+   "repo": "qruise-ai/qiskit-ignis-rb",
+   "pkgs": [
+    "qiskit-ignis-rb"
+   ],
+   "first": "2023-08-23",
+   "last": "2024-02-19",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-jku-provider",
+   "pkgs": [
+    "qiskit-jku-provider"
+   ],
+   "first": "2019-02-22",
+   "last": "2019-05-06",
+   "required": true
+  },
+  {
+   "repo": "iyanmv/qiskit-leaky-init",
+   "pkgs": [
+    "qiskit-leaky-init"
+   ],
+   "first": "2025-10-02",
+   "last": "2026-04-17",
+   "required": true
+  },
+  {
+   "repo": "iyanmv/qiskit-leaky-layout",
+   "pkgs": [
+    "qiskit-leaky-layout"
+   ],
+   "first": "2025-10-02",
+   "last": "2026-04-17",
+   "required": true
+  },
+  {
+   "repo": "iyanmv/qiskit-leaky-scheduling",
+   "pkgs": [
+    "qiskit-leaky-scheduling"
+   ],
+   "first": "2025-10-02",
+   "last": "2026-04-17",
+   "required": true
+  },
+  {
+   "repo": "RexRowan/CliffordGame",
+   "pkgs": [
+    "qiskit-lean-verify-game"
+   ],
+   "first": "2026-08-25",
+   "last": "2026-08-25",
+   "required": true
+  },
+  {
+   "repo": "qiskit-community/qiskit-machine-learning",
+   "pkgs": [
+    "qiskit-machine-learning"
+   ],
+   "first": "2021-04-01",
+   "last": "2026-08-19",
+   "required": true
+  },
+  {
+   "repo": "BlackWild/qiskit-mps-initializer",
+   "pkgs": [
+    "qiskit-mps-initializer"
+   ],
+   "first": "2025-06-03",
+   "last": "2026-09-25",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-nature",
+   "pkgs": [
+    "qiskit-nature"
+   ],
+   "first": "2021-04-01",
+   "last": "2026-06-01",
+   "required": true
+  },
+  {
+   "repo": "joshicoding/qiskit_noise_analysis",
+   "pkgs": [
+    "qiskit-noise-analysis"
+   ],
+   "first": "2025-05-07",
+   "last": "2025-05-10",
+   "required": true
+  },
+  {
+   "repo": "arnabdevv/peres_gate_project",
+   "pkgs": [
+    "qiskit-peres-gate"
+   ],
+   "first": "2026-01-15",
+   "last": "2026-01-15",
+   "required": true
+  },
+  {
+   "repo": "pqcee/qiskit-pqcee-provider",
+   "pkgs": [
+    "qiskit-pqcee-provider"
+   ],
+   "first": "2023-10-23",
+   "last": "2024-05-28",
+   "required": true
+  },
+  {
+   "repo": "bluemoondom/qiskit-qaoa-knapsack-domi",
+   "pkgs": [
+    "qiskit-qaoa-knapsack-domi"
+   ],
+   "first": "2026-09-05",
+   "last": "2026-09-06",
+   "required": true
+  },
+  {
+   "repo": "jakelishman/qiskit-qasm2",
+   "pkgs": [
+    "qiskit-qasm2"
+   ],
+   "first": "2023-01-08",
+   "last": "2024-04-11",
+   "required": true
+  },
+  {
+   "repo": "microsoft/qiskit-qir",
+   "pkgs": [
+    "qiskit-qir"
+   ],
+   "first": "2022-03-11",
+   "last": "2024-03-05",
+   "required": true
+  },
+  {
+   "repo": "Alice-Bob-SW/qiskit-qir",
+   "pkgs": [
+    "qiskit-qir-alice-bob-fork"
+   ],
+   "first": "2023-05-25",
+   "last": "2026-06-01",
+   "required": true
+  },
+  {
+   "repo": "GroenteLepel/qiskit-quantum-knn",
+   "pkgs": [
+    "qiskit-quantum-knn"
+   ],
+   "first": "2020-10-05",
+   "last": "2020-12-22",
+   "required": true
+  },
+  {
+   "repo": "RexRowan/Qiskit-Quantum-Loadbalancer",
+   "pkgs": [
+    "qiskit-quantum-loadbalancer"
+   ],
+   "first": "2026-09-03",
+   "last": "2026-09-03",
+   "required": true
+  },
+  {
+   "repo": "Frank995/qiskit-qudits",
+   "pkgs": [
+    "qiskit-qudits"
+   ],
+   "first": "2026-08-23",
+   "last": "2026-08-23",
+   "required": true
+  },
+  {
+   "repo": "xthecapx/qiskit-qward",
+   "pkgs": [
+    "qiskit-qward"
+   ],
+   "first": "2025-04-19",
+   "last": "2026-11-17",
+   "required": true
+  },
+  {
+   "repo": "set3523/Qiskit-resume",
+   "pkgs": [
+    "qiskit-resume"
+   ],
+   "first": "2026-10-28",
+   "last": "2026-10-28",
+   "required": true
+  },
+  {
+   "repo": "qiskit-community/qiskit_rng",
+   "pkgs": [
+    "qiskit-rng"
+   ],
+   "first": "2020-09-16",
+   "last": "2021-01-28",
+   "required": true
+  },
+  {
+   "repo": "qiskit-community/qiskit-scheduling-extension",
+   "pkgs": [
+    "qiskit-scheduling-extension"
+   ],
+   "first": "2023-06-30",
+   "last": "2023-10-17",
+   "required": true
+  },
+  {
+   "repo": "sarumaj/qiskit-state-evolution-recorder",
+   "pkgs": [
+    "qiskit-state-evolution-recorder"
+   ],
+   "first": "2024-10-27",
+   "last": "2026-11-23",
+   "required": true
+  },
+  {
+   "repo": "lazyoracle/qiskit-tensorflow",
+   "pkgs": [
+    "qiskit-tensorflow"
+   ],
+   "first": "2020-12-24",
+   "last": "2020-12-24",
+   "required": true
+  },
+  {
+   "repo": "qiskit-toqm/qiskit-toqm",
+   "pkgs": [
+    "qiskit-toqm"
+   ],
+   "first": "2022-04-19",
+   "last": "2022-10-28",
+   "required": true
+  },
+  {
+   "repo": "nicomeyer96/qiskit-torch-module",
+   "pkgs": [
+    "qiskit-torch-module"
+   ],
+   "first": "2024-04-09",
+   "last": "2024-04-09",
+   "required": true
+  },
+  {
+   "repo": "Qiskit/qiskit-transpiler-service",
+   "pkgs": [
+    "qiskit-transpiler-service"
+   ],
+   "first": "2023-12-04",
+   "last": "2024-11-12",
+   "required": true
+  },
+  {
+   "repo": "TheGupta2012/qiskit-timeline-debugger",
+   "pkgs": [
+    "qiskit-trebugger"
+   ],
+   "first": "2022-12-14",
+   "last": "2023-08-22",
+   "required": true
+  },
+  {
+   "repo": "ladium493/qiskit2quafu",
+   "pkgs": [
+    "qiskit2quafu"
+   ],
+   "first": "2023-08-28",
+   "last": "2023-11-14",
+   "required": true
+  },
+  {
+   "repo": "Slope86/QiskitExtension",
+   "pkgs": [
+    "qiskitextension"
+   ],
+   "first": "2023-01-13",
+   "last": "2024-02-22",
+   "required": true
+  },
+  {
+   "repo": "ParanoydAndroid/qisquick",
+   "pkgs": [
+    "qisquick"
+   ],
+   "first": "2020-03-08",
+   "last": "2020-03-17",
+   "required": true
+  },
+  {
+   "repo": "nitayB14/Qitker",
+   "pkgs": [
+    "qitker"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-10-14",
+   "required": false
+  },
+  {
+   "repo": "BlackWild/qiu",
+   "pkgs": [
+    "qiu-hamiltonian-simulation",
+    "qiu-mps-initializer",
+    "qiu-qiskit-aer-encore",
+    "qiu-qiskit-encore",
+    "qiu-quantum-computing"
+   ],
+   "first": "2026-09-25",
+   "last": "2026-09-25",
+   "required": true
+  },
+  {
+   "repo": "Jim137/qkan",
+   "pkgs": [
+    "qkan"
+   ],
+   "first": "2025-09-18",
+   "last": "2026-07-10",
+   "required": false
+  },
+  {
+   "repo": "Akshat-911/qkan",
+   "pkgs": [
+    "qkan-cheb"
+   ],
+   "first": "2026-09-04",
+   "last": "2026-09-04",
+   "required": true
+  },
+  {
+   "repo": "taoq-ai/qkd-playground",
+   "pkgs": [
+    "qkd-playground"
+   ],
+   "first": "2026-03-15",
+   "last": "2026-03-18",
+   "required": true
+  },
+  {
+   "repo": "Pranava-Kumar/qkdpy",
+   "pkgs": [
+    "qkdpy"
+   ],
+   "first": "2025-08-11",
+   "last": "2026-07-21",
+   "required": false
+  },
+  {
+   "repo": "John-Jepsen/qkdsec",
+   "pkgs": [
+    "qkdsec"
+   ],
+   "first": "2026-05-19",
+   "last": "2026-07-02",
+   "required": false
+  },
+  {
+   "repo": "adityasharma1307/qknot",
+   "pkgs": [
+    "qknot"
+   ],
+   "first": "2026-08-11",
+   "last": "2026-10-05",
+   "required": false
+  },
+  {
+   "repo": "yasseennandally/Q-lab",
+   "pkgs": [
+    "qlab-sdk"
+   ],
+   "first": "2026-06-29",
+   "last": "2026-06-29",
+   "required": false
+  },
+  {
+   "repo": "unitaryfoundation/qlass",
+   "pkgs": [
+    "qlass"
+   ],
+   "first": "2025-04-15",
+   "last": "2026-07-04",
+   "required": true
+  },
+  {
+   "repo": "LejoLevan/qleap",
+   "pkgs": [
+    "qleap"
+   ],
+   "first": "2026-02-22",
+   "last": "2026-04-18",
+   "required": true
+  },
+  {
+   "repo": "mspronesti/qlearnkit",
+   "pkgs": [
+    "qlearnkit"
+   ],
+   "first": "2022-01-12",
+   "last": "2022-04-24",
+   "required": true
+  },
+  {
+   "repo": "namashworks/qledger",
+   "pkgs": [
+    "qledger"
+   ],
+   "first": "2026-06-07",
+   "last": "2026-06-08",
+   "required": false
+  },
+  {
+   "repo": "QLens/qlens",
+   "pkgs": [
+    "qlens"
+   ],
+   "first": "2026-08-08",
+   "last": "2026-08-11",
+   "required": false
+  },
+  {
+   "repo": "sdcioc/QuantumLeaderElection",
+   "pkgs": [
+    "qlep"
+   ],
+   "first": "2023-10-24",
+   "last": "2023-10-24",
+   "required": true
+  },
+  {
+   "repo": "linsletoh/qlro",
+   "pkgs": [
+    "qlro"
+   ],
+   "first": "2026-04-16",
+   "last": "2026-06-22",
+   "required": true
+  },
+  {
+   "repo": "alyabouzaid/qly-python",
+   "pkgs": [
+    "qly-sdk"
+   ],
+   "first": "2026-07-10",
+   "last": "2026-07-10",
+   "required": false
+  },
+  {
+   "repo": "Neureonmindflux-Research-Lab/qml-hcs",
+   "pkgs": [
+    "qml-hcs"
+   ],
+   "first": "2025-10-26",
+   "last": "2025-11-09",
+   "required": false
+  },
+  {
+   "repo": "insightlabs38-pixel/QML-Observer",
+   "pkgs": [
+    "qml-observer"
+   ],
+   "first": "2026-07-26",
+   "last": "2026-08-03",
+   "required": false
+  },
+  {
+   "repo": "Ziadt160/qmlkit",
+   "pkgs": [
+    "qmlkit"
+   ],
+   "first": "2026-09-12",
+   "last": "2026-09-19",
+   "required": false
+  },
+  {
+   "repo": "isakwi/Kandidatarbete",
+   "pkgs": [
+    "qnas"
+   ],
+   "first": "2022-05-12",
+   "last": "2022-05-25",
+   "required": true
+  },
+  {
+   "repo": "abhishekpanthee/quantum-database",
+   "pkgs": [
+    "qndb"
+   ],
+   "first": "2025-04-03",
+   "last": "2026-04-05",
+   "required": false
+  },
+  {
+   "repo": "abir-tech/qnmlab",
+   "pkgs": [
+    "qnmlab"
+   ],
+   "first": "2026-10-24",
+   "last": "2026-10-24",
+   "required": false
+  },
+  {
+   "repo": "chinnapongpsu/qnnlib",
+   "pkgs": [
+    "qnnlib"
+   ],
+   "first": "2024-09-11",
+   "last": "2024-11-13",
+   "required": true
+  },
+  {
+   "repo": "BuildersArk/qobserva",
+   "pkgs": [
+    "qobserva",
+    "qobserva-agent"
+   ],
+   "first": "2026-03-20",
+   "last": "2026-11-10",
+   "required": false
+  },
+  {
+   "repo": "Qonic-Team/qonic",
+   "pkgs": [
+    "qonic"
+   ],
+   "first": "2022-09-25",
+   "last": "2024-05-24",
+   "required": true
+  },
+  {
+   "repo": "lifia-unlp/qonscious",
+   "pkgs": [
+    "qonscious"
+   ],
+   "first": "2025-09-08",
+   "last": "2025-11-23",
+   "required": true
+  },
+  {
+   "repo": "XTanishkX/quantum",
+   "pkgs": [
+    "qontinuum"
+   ],
+   "first": "2026-07-12",
+   "last": "2026-07-15",
+   "required": true
+  },
+  {
+   "repo": "seglovmaksim695-creator/qopt",
+   "pkgs": [
+    "qoptct"
+   ],
+   "first": "2026-11-13",
+   "last": "2026-11-24",
+   "required": true
+  },
+  {
+   "repo": "HQSquantumsimulations/qoqo_qiskit",
+   "pkgs": [
+    "qoqo-qiskit-devices"
+   ],
+   "first": "2023-06-01",
+   "last": "2025-04-04",
+   "required": true
+  },
+  {
+   "repo": "QoroQuantum/divi",
+   "pkgs": [
+    "qoro-divi"
+   ],
+   "first": "2025-08-06",
+   "last": "2026-11-29",
+   "required": true
+  },
+  {
+   "repo": "Agony5757/QPanda-Lite",
+   "pkgs": [
+    "qpandalite"
+   ],
+   "first": "2023-09-22",
+   "last": "2026-04-16",
+   "required": true
+  },
+  {
+   "repo": "hjaleta/QPE",
+   "pkgs": [
+    "qpe"
+   ],
+   "first": "2022-02-03",
+   "last": "2022-02-05",
+   "required": true
+  },
+  {
+   "repo": "quobly-sw/qpe-toolbox",
+   "pkgs": [
+    "qpe-toolbox"
+   ],
+   "first": "2026-03-18",
+   "last": "2026-04-02",
+   "required": true
+  },
+  {
+   "repo": "sopherapps/qpi",
+   "pkgs": [
+    "qpi-client",
+    "qpi-driver"
+   ],
+   "first": "2026-06-16",
+   "last": "2026-10-30",
+   "required": true
+  },
+  {
+   "repo": "sea212/qpu",
+   "pkgs": [
+    "qpu"
+   ],
+   "first": "2020-04-22",
+   "last": "2020-05-29",
+   "required": true
+  },
+  {
+   "repo": "quantumdynamics927-dotcom/QPyth",
+   "pkgs": [
+    "qpyth"
+   ],
+   "first": "2026-03-24",
+   "last": "2026-03-27",
+   "required": true
+  },
+  {
+   "repo": "mr-ravin/QrandomSelection",
+   "pkgs": [
+    "qrandom"
+   ],
+   "first": "2025-03-04",
+   "last": "2025-03-04",
+   "required": true
+  },
+  {
+   "repo": "kvcmarshall/qrbsgen",
+   "pkgs": [
+    "qrbsgen"
+   ],
+   "first": "2023-03-13",
+   "last": "2023-03-13",
+   "required": true
+  },
+  {
+   "repo": "cft-nisq/qrem",
+   "pkgs": [
+    "qrem"
+   ],
+   "first": "2021-11-23",
+   "last": "2024-01-20",
+   "required": true
+  },
+  {
+   "repo": "ShashiQubit/qrig",
+   "pkgs": [
+    "qrig"
+   ],
+   "first": "2026-10-29",
+   "last": "2026-10-29",
+   "required": false
+  },
+  {
+   "repo": "eclipse-qrisp/Qrisp",
+   "pkgs": [
+    "qrisp"
+   ],
+   "first": "2023-04-24",
+   "last": "2026-10-17",
+   "required": true
+  },
+  {
+   "repo": "karthikeyadusi/qrngtools",
+   "pkgs": [
+    "qrngtools"
+   ],
+   "first": "2025-08-27",
+   "last": "2025-08-27",
+   "required": true
+  },
+  {
+   "repo": "AI-Bio-Synergy-Holdings-LLC/QS-DMSS",
+   "pkgs": [
+    "qs-dmss"
+   ],
+   "first": "2026-05-05",
+   "last": "2026-10-09",
+   "required": false
+  },
+  {
+   "repo": "lyullee/qsafety-qae",
+   "pkgs": [
+    "qsafety-qae"
+   ],
+   "first": "2026-09-05",
+   "last": "2026-10-09",
+   "required": false
+  },
+  {
+   "repo": "ICHEC/qse",
+   "pkgs": [
+    "qse"
+   ],
+   "first": "2026-05-12",
+   "last": "2026-05-18",
+   "required": false
+  },
+  {
+   "repo": "azadprajapat/qseckey",
+   "pkgs": [
+    "qseckey"
+   ],
+   "first": "2025-04-27",
+   "last": "2025-04-27",
+   "required": true
+  },
+  {
+   "repo": "vutuanhai237/qsee",
+   "pkgs": [
+    "qsee"
+   ],
+   "first": "2024-01-09",
+   "last": "2024-01-09",
+   "required": true
+  },
+  {
+   "repo": "Dpbm/qserver-connect",
+   "pkgs": [
+    "qserver-connect"
+   ],
+   "first": "2025-03-25",
+   "last": "2025-04-30",
+   "required": true
+  },
+  {
+   "repo": "katepallewarprathmesh-sketch/QShield",
+   "pkgs": [
+    "qshield"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-22",
+   "required": false
+  },
+  {
+   "repo": "official-dvl/zksf",
+   "pkgs": [
+    "qsim-sdk"
+   ],
+   "first": "2026-07-07",
+   "last": "2026-10-28",
+   "required": true
+  },
+  {
+   "repo": "Jue-Xu/Qsimkit",
+   "pkgs": [
+    "qsimkit"
+   ],
+   "first": "2025-11-16",
+   "last": "2025-11-16",
+   "required": true
+  },
+  {
+   "repo": "jacksong-sourse/qsl",
+   "pkgs": [
+    "qsl-quantum"
+   ],
+   "first": "2026-07-17",
+   "last": "2026-07-20",
+   "required": false
+  },
+  {
+   "repo": "TheLuminec/qslicer",
+   "pkgs": [
+    "qslicer"
+   ],
+   "first": "2026-11-12",
+   "last": "2026-11-20",
+   "required": true
+  },
+  {
+   "repo": "santhosh-omlabs/qsolve-sdk",
+   "pkgs": [
+    "qsolve-sdk"
+   ],
+   "first": "2026-11-20",
+   "last": "2026-11-20",
+   "required": true
+  },
+  {
+   "repo": "diogoff/qstvec",
+   "pkgs": [
+    "qstvec"
+   ],
+   "first": "2026-07-07",
+   "last": "2026-08-17",
+   "required": true
+  },
+  {
+   "repo": "vmore2/qsvaps",
+   "pkgs": [
+    "qsvaps"
+   ],
+   "first": "2026-03-23",
+   "last": "2026-03-23",
+   "required": true
+  },
+  {
+   "repo": "metin-5115/qtest",
+   "pkgs": [
+    "qtest-quantum"
+   ],
+   "first": "2026-06-18",
+   "last": "2026-06-18",
+   "required": true
+  },
+  {
+   "repo": "PratulDeshpande/QTiming",
+   "pkgs": [
+    "qtiming"
+   ],
+   "first": "2026-11-20",
+   "last": "2026-11-20",
+   "required": false
+  },
+  {
+   "repo": "jose-manuel-suarez/QTransLIFIA",
+   "pkgs": [
+    "qtranslifia"
+   ],
+   "first": "2026-10-20",
+   "last": "2026-11-09",
+   "required": true
+  },
+  {
+   "repo": "sokolmarek/qts2d",
+   "pkgs": [
+    "qts2d"
+   ],
+   "first": "2025-05-08",
+   "last": "2025-05-08",
+   "required": true
+  },
+  {
+   "repo": "QUAFU-Quantum/quafu-sdk",
+   "pkgs": [
+    "quafu-sdk"
+   ],
+   "first": "2026-10-08",
+   "last": "2026-11-25",
+   "required": false
+  },
+  {
+   "repo": "Jokovexor/quant-bvz-secure",
+   "pkgs": [
+    "quant-bvz-secure"
+   ],
+   "first": "2026-08-01",
+   "last": "2026-08-01",
+   "required": false
+  },
+  {
+   "repo": "yourusername/quant-experiments",
+   "pkgs": [
+    "quant-experiments"
+   ],
+   "first": "2026-04-24",
+   "last": "2026-04-24",
+   "required": true
+  },
+  {
+   "repo": "SayidBajrai/Quanta_Language",
+   "pkgs": [
+    "quanta-lang"
+   ],
+   "first": "2026-01-15",
+   "last": "2026-06-10",
+   "required": true
+  },
+  {
+   "repo": "quantathread/quanta-thread",
+   "pkgs": [
+    "quanta-thread"
+   ],
+   "first": "2025-08-03",
+   "last": "2025-08-03",
+   "required": false
+  },
+  {
+   "repo": "NorthstarsIndustries/quantaflow",
+   "pkgs": [
+    "quantaflow"
+   ],
+   "first": "2026-03-04",
+   "last": "2026-03-04",
+   "required": true
+  },
+  {
+   "repo": "quantag/quantag-python",
+   "pkgs": [
+    "quantag"
+   ],
+   "first": "2025-09-17",
+   "last": "2025-09-26",
+   "required": true
+  },
+  {
+   "repo": "systemic-speed/Quantar",
+   "pkgs": [
+    "quantar"
+   ],
+   "first": "2026-10-23",
+   "last": "2026-11-30",
+   "required": false
+  },
+  {
+   "repo": "quantastica/qiskit-forest",
+   "pkgs": [
+    "quantastica-qiskit-forest"
+   ],
+   "first": "2019-12-19",
+   "last": "2022-10-19",
+   "required": true
+  },
+  {
+   "repo": "quantastica/qiskit-toaster",
+   "pkgs": [
+    "quantastica-qiskit-toaster"
+   ],
+   "first": "2019-12-19",
+   "last": "2022-01-03",
+   "required": true
+  },
+  {
+   "repo": "SimoneGasperini/quantlop",
+   "pkgs": [
+    "quantlop"
+   ],
+   "first": "2026-07-14",
+   "last": "2026-08-04",
+   "required": false
+  },
+  {
+   "repo": "averyanalex/quantpiler",
+   "pkgs": [
+    "quantpiler"
+   ],
+   "first": "2022-08-19",
+   "last": "2023-12-23",
+   "required": true
+  },
+  {
+   "repo": "aishwaryawambule/quantum-adapter",
+   "pkgs": [
+    "quantum-adapter"
+   ],
+   "first": "2026-10-16",
+   "last": "2026-10-16",
+   "required": false
+  },
+  {
+   "repo": "arnavk23/quantum_al",
+   "pkgs": [
+    "quantum-al"
+   ],
+   "first": "2026-10-13",
+   "last": "2026-10-13",
+   "required": false
+  },
+  {
+   "repo": "MalekAlFakih/SciPy",
+   "pkgs": [
+    "quantum-anomaly-detection"
+   ],
+   "first": "2025-05-08",
+   "last": "2025-05-16",
+   "required": true
+  },
+  {
+   "repo": "koraydns/quantum-attack-simulator",
+   "pkgs": [
+    "quantum-attack-simulator"
+   ],
+   "first": "2024-12-15",
+   "last": "2025-11-19",
+   "required": true
+  },
+  {
+   "repo": "dex-os-c/quantum-automl",
+   "pkgs": [
+    "quantum-automl"
+   ],
+   "first": "2026-04-15",
+   "last": "2026-04-15",
+   "required": true
+  },
+  {
+   "repo": "SidRichardsQuantum/Quantum_Backend_Bench",
+   "pkgs": [
+    "quantum-backend-bench"
+   ],
+   "first": "2026-04-23",
+   "last": "2026-08-09",
+   "required": false
+  },
+  {
+   "repo": "quantum-bridge/quantum-bridge",
+   "pkgs": [
+    "quantum-bridge"
+   ],
+   "first": "2026-01-23",
+   "last": "2026-01-23",
+   "required": false
+  },
+  {
+   "repo": "singh-kishu257/quantum-canary",
+   "pkgs": [
+    "quantum-canary"
+   ],
+   "first": "2026-11-06",
+   "last": "2026-11-12",
+   "required": true
+  },
+  {
+   "repo": "DOKOS-TAYOS/quantum-circuit-drawer",
+   "pkgs": [
+    "quantum-circuit-drawer"
+   ],
+   "first": "2026-04-18",
+   "last": "2026-06-23",
+   "required": false
+  },
+  {
+   "repo": "extremecoder/quantum-cli-sdk",
+   "pkgs": [
+    "quantum-cli-sdk"
+   ],
+   "first": "2025-03-20",
+   "last": "2025-04-27",
+   "required": true
+  },
+  {
+   "repo": "jyrikes/quantum-cq",
+   "pkgs": [
+    "quantum-cq"
+   ],
+   "first": "2026-07-09",
+   "last": "2026-07-14",
+   "required": true
+  },
+  {
+   "repo": "quantum-miner/quantum-cryptocurrency-miner",
+   "pkgs": [
+    "quantum-cryptocurrency-miner"
+   ],
+   "first": "2026-01-18",
+   "last": "2026-01-18",
+   "required": false
+  },
+  {
+   "repo": "krish567366/quantum-data-embedding-suite",
+   "pkgs": [
+    "quantum-data-embedding-suite"
+   ],
+   "first": "2025-07-14",
+   "last": "2025-07-16",
+   "required": true
+  },
+  {
+   "repo": "Raunakg2005/quantum-debugger",
+   "pkgs": [
+    "quantum-debugger"
+   ],
+   "first": "2025-12-02",
+   "last": "2026-11-10",
+   "required": false
+  },
+  {
+   "repo": "fedimser/quantum_decomp",
+   "pkgs": [
+    "quantum-decomp"
+   ],
+   "first": "2020-12-05",
+   "last": "2026-09-20",
+   "required": false
+  },
+  {
+   "repo": "quantum-docker/engine",
+   "pkgs": [
+    "quantum-docker-engine"
+   ],
+   "first": "2025-09-04",
+   "last": "2025-10-21",
+   "required": false
+  },
+  {
+   "repo": "krish567366/quantum-entangled-knowledge-graphs",
+   "pkgs": [
+    "quantum-entangled-knowledge-graphs"
+   ],
+   "first": "2025-07-14",
+   "last": "2025-07-16",
+   "required": false
+  },
+  {
+   "repo": "GBisi/quantum-executor",
+   "pkgs": [
+    "quantum-executor"
+   ],
+   "first": "2025-04-29",
+   "last": "2026-05-22",
+   "required": true
+  },
+  {
+   "repo": "TuguiDragos/quantum-exercises",
+   "pkgs": [
+    "quantum-exercises"
+   ],
+   "first": "2026-08-12",
+   "last": "2026-10-07",
+   "required": true
+  },
+  {
+   "repo": "hinanohart/quantum-flex",
+   "pkgs": [
+    "quantum-flex"
+   ],
+   "first": "2026-04-17",
+   "last": "2026-05-19",
+   "required": true
+  },
+  {
+   "repo": "Transilvania-Quantum/quantum-flows",
+   "pkgs": [
+    "quantum-flows"
+   ],
+   "first": "2025-09-04",
+   "last": "2026-03-16",
+   "required": true
+  },
+  {
+   "repo": "krish567366/quantum-generative-adversarial-networks-pro",
+   "pkgs": [
+    "quantum-generative-adversarial-networks-pro"
+   ],
+   "first": "2025-07-14",
+   "last": "2025-07-16",
+   "required": true
+  },
+  {
+   "repo": "GenesisAeon/quantum-genesis",
+   "pkgs": [
+    "quantum-genesis"
+   ],
+   "first": "2026-06-25",
+   "last": "2026-06-25",
+   "required": false
+  },
+  {
+   "repo": "yourusername/quantum_language_optimizer",
+   "pkgs": [
+    "quantum-language-optimizer"
+   ],
+   "first": "2024-09-01",
+   "last": "2024-09-01",
+   "required": true
+  },
+  {
+   "repo": "SidRichardsQuantum/Quantum_Lattice_Models",
+   "pkgs": [
+    "quantum-lattice-models"
+   ],
+   "first": "2026-06-05",
+   "last": "2026-08-26",
+   "required": false
+  },
+  {
+   "repo": "SURFQuantum/qc-quantum-linear-systems",
+   "pkgs": [
+    "quantum-linear-systems"
+   ],
+   "first": "2023-11-28",
+   "last": "2023-11-28",
+   "required": true
+  },
+  {
+   "repo": "Dustin-a11y/quantum-memory-graph",
+   "pkgs": [
+    "quantum-memory-graph"
+   ],
+   "first": "2026-04-07",
+   "last": "2026-06-28",
+   "required": true
+  },
+  {
+   "repo": "yeshwanthguru/Quantum-mind",
+   "pkgs": [
+    "quantum-mind"
+   ],
+   "first": "2026-10-06",
+   "last": "2026-10-12",
+   "required": false
+  },
+  {
+   "repo": "straightchlorine/quantum-pipeline",
+   "pkgs": [
+    "quantum-pipeline"
+   ],
+   "first": "2025-01-25",
+   "last": "2026-10-22",
+   "required": true
+  },
+  {
+   "repo": "quantfolio/quantfolio",
+   "pkgs": [
+    "quantum-portfolio-opt"
+   ],
+   "first": "2025-12-02",
+   "last": "2025-12-02",
+   "required": true
+  },
+  {
+   "repo": "Jue-Xu/quantum-simulation-recipe",
+   "pkgs": [
+    "quantum-simulation-recipe"
+   ],
+   "first": "2024-07-01",
+   "last": "2025-10-16",
+   "required": true
+  },
+  {
+   "repo": "Pranava-Kumar/quantum-starter-lab",
+   "pkgs": [
+    "quantum-starter-lab"
+   ],
+   "first": "2025-08-09",
+   "last": "2025-08-15",
+   "required": true
+  },
+  {
+   "repo": "RaoulHeese/qtree",
+   "pkgs": [
+    "quantum-tree"
+   ],
+   "first": "2022-09-08",
+   "last": "2024-01-14",
+   "required": true
+  },
+  {
+   "repo": "JDerekLomas/quantuminspire",
+   "pkgs": [
+    "quantum-vibecoding-mcp"
+   ],
+   "first": "2026-05-27",
+   "last": "2026-05-27",
+   "required": false
+  },
+  {
+   "repo": "qayumXD/quantum-virtual-machine",
+   "pkgs": [
+    "quantum-virtual-machine"
+   ],
+   "first": "2026-08-23",
+   "last": "2026-08-23",
+   "required": false
+  },
+  {
+   "repo": "microsoft/quantum-viz.js",
+   "pkgs": [
+    "quantum-viz"
+   ],
+   "first": "2022-05-18",
+   "last": "2022-12-29",
+   "required": false
+  },
+  {
+   "repo": "SweatyCrayfish/quantum_vqe",
+   "pkgs": [
+    "quantum-vqe"
+   ],
+   "first": "2023-11-03",
+   "last": "2023-11-03",
+   "required": true
+  },
+  {
+   "repo": "moth-quantum/quantum-audio",
+   "pkgs": [
+    "quantumaudio"
+   ],
+   "first": "2022-12-29",
+   "last": "2025-04-16",
+   "required": true
+  },
+  {
+   "repo": "artificial-brain/quantumcat",
+   "pkgs": [
+    "quantumcat"
+   ],
+   "first": "2021-04-02",
+   "last": "2021-08-13",
+   "required": true
+  },
+  {
+   "repo": "WindDAnalytics/quantumd",
+   "pkgs": [
+    "quantumd"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "required": true
+  },
+  {
+   "repo": "arulrhikm/QuantumDGM",
+   "pkgs": [
+    "quantumdgm"
+   ],
+   "first": "2025-12-11",
+   "last": "2025-12-11",
+   "required": true
+  },
+  {
+   "repo": "quantumdlearning/quantumdlearning",
+   "pkgs": [
+    "quantumdlearning"
+   ],
+   "first": "2026-01-17",
+   "last": "2026-01-17",
+   "required": false
+  },
+  {
+   "repo": "blockquantai/quantumflow",
+   "pkgs": [
+    "quantumflow-sdk"
+   ],
+   "first": "2026-01-29",
+   "last": "2026-02-04",
+   "required": false
+  },
+  {
+   "repo": "saralsystems/quantumgridos",
+   "pkgs": [
+    "quantumgridos"
+   ],
+   "first": "2025-11-24",
+   "last": "2026-07-06",
+   "required": true
+  },
+  {
+   "repo": "krish567366/Quantum-Langchain",
+   "pkgs": [
+    "quantumlangchain"
+   ],
+   "first": "2025-07-17",
+   "last": "2025-07-19",
+   "required": true
+  },
+  {
+   "repo": "softquantus/quantumlock",
+   "pkgs": [
+    "quantumlock"
+   ],
+   "first": "2026-06-21",
+   "last": "2026-11-23",
+   "required": false
+  },
+  {
+   "repo": "yourusername/QuantumMetaGPT",
+   "pkgs": [
+    "quantummetagpt"
+   ],
+   "first": "2025-05-30",
+   "last": "2025-07-16",
+   "required": true
+  },
+  {
+   "repo": "nsyamala1/quantumopt",
+   "pkgs": [
+    "quantumopt"
+   ],
+   "first": "2026-02-25",
+   "last": "2026-02-25",
+   "required": true
+  },
+  {
+   "repo": "Saketh-Chandra/QuantumRNG",
+   "pkgs": [
+    "quantumrng"
+   ],
+   "first": "2021-09-10",
+   "last": "2021-09-10",
+   "required": true
+  },
+  {
+   "repo": "aaravchourishi/quantx",
+   "pkgs": [
+    "quantxlib"
+   ],
+   "first": "2026-04-04",
+   "last": "2026-04-05",
+   "required": true
+  },
+  {
+   "repo": "QUARK-framework/QUARK",
+   "pkgs": [
+    "quark-famework"
+   ],
+   "first": "2025-02-07",
+   "last": "2025-02-07",
+   "required": true
+  },
+  {
+   "repo": "QUARK-framework/QUARK-plugin-bp",
+   "pkgs": [
+    "quark-plugin-bp"
+   ],
+   "first": "2025-07-02",
+   "last": "2025-07-08",
+   "required": true
+  },
+  {
+   "repo": "egranet/QUARK-plugin-hamiltonian-simulation",
+   "pkgs": [
+    "quark-plugin-hamiltonian-simulation"
+   ],
+   "first": "2026-03-25",
+   "last": "2026-06-24",
+   "required": true
+  },
+  {
+   "repo": "QUARK-framework/QUARK-plugin-ibm",
+   "pkgs": [
+    "quark-plugin-ibm"
+   ],
+   "first": "2025-10-02",
+   "last": "2025-11-11",
+   "required": true
+  },
+  {
+   "repo": "QUARK-framework/QUARK-plugin-mqss",
+   "pkgs": [
+    "quark-plugin-mqss"
+   ],
+   "first": "2025-09-24",
+   "last": "2025-10-02",
+   "required": true
+  },
+  {
+   "repo": "QUARK-framework/QUARK-plugin-qrisp",
+   "pkgs": [
+    "quark-plugin-qrisp"
+   ],
+   "first": "2025-06-24",
+   "last": "2025-07-23",
+   "required": true
+  },
+  {
+   "repo": "CQCL/QUARK-plugin-quantinuum",
+   "pkgs": [
+    "quark-plugin-quantinuum"
+   ],
+   "first": "2026-03-25",
+   "last": "2026-06-24",
+   "required": true
+  },
+  {
+   "repo": "CharlesCNorton/qubasic",
+   "pkgs": [
+    "qubasic"
+   ],
+   "first": "2026-03-28",
+   "last": "2026-10-14",
+   "required": true
+  },
+  {
+   "repo": "GiulianoWasHere/QuL",
+   "pkgs": [
+    "qubitcooling"
+   ],
+   "first": "2024-07-19",
+   "last": "2025-03-26",
+   "required": true
+  },
+  {
+   "repo": "Qubitra/q-platform",
+   "pkgs": [
+    "qubitra-sdk"
+   ],
+   "first": "2026-08-29",
+   "last": "2026-10-29",
+   "required": false
+  },
+  {
+   "repo": "Simula-COMPLEX/qucat-tool",
+   "pkgs": [
+    "qucat-cover",
+    "qucat-cover-gpu"
+   ],
+   "first": "2023-09-22",
+   "last": "2024-09-23",
+   "required": true
+  },
+  {
+   "repo": "GabrielPontolillo/qucheck",
+   "pkgs": [
+    "qucheck"
+   ],
+   "first": "2026-03-23",
+   "last": "2026-03-23",
+   "required": true
+  },
+  {
+   "repo": "devel-system/qudas",
+   "pkgs": [
+    "qudas"
+   ],
+   "first": "2024-12-11",
+   "last": "2026-09-18",
+   "required": false
+  },
+  {
+   "repo": "satwiksps/qudet-dev",
+   "pkgs": [
+    "qudet"
+   ],
+   "first": "2026-06-20",
+   "last": "2026-06-20",
+   "required": true
+  },
+  {
+   "repo": "stockfish-soup/query-complexity",
+   "pkgs": [
+    "query-complexity"
+   ],
+   "first": "2026-06-29",
+   "last": "2026-11-23",
+   "required": false
+  },
+  {
+   "repo": "kurianuthuppu/quetsal",
+   "pkgs": [
+    "quetsal"
+   ],
+   "first": "2026-06-01",
+   "last": "2026-06-01",
+   "required": true
+  },
+  {
+   "repo": "anonymousAAK/qufin",
+   "pkgs": [
+    "qufin"
+   ],
+   "first": "2026-05-12",
+   "last": "2026-06-18",
+   "required": true
+  },
+  {
+   "repo": "TravisCao/qugrid",
+   "pkgs": [
+    "qugrid"
+   ],
+   "first": "2026-08-13",
+   "last": "2026-08-13",
+   "required": false
+  },
+  {
+   "repo": "qualition/quick",
+   "pkgs": [
+    "quick-core"
+   ],
+   "first": "2025-01-19",
+   "last": "2025-01-19",
+   "required": true
+  },
+  {
+   "repo": "QUICK-JKU/QuickQudits",
+   "pkgs": [
+    "quickqudits"
+   ],
+   "first": "2026-03-07",
+   "last": "2026-03-07",
+   "required": false
+  },
+  {
+   "repo": "Mc-Zen/quilled",
+   "pkgs": [
+    "quilled"
+   ],
+   "first": "2025-06-18",
+   "last": "2025-06-19",
+   "required": true
+  },
+  {
+   "repo": "Simula-COMPLEX/quito",
+   "pkgs": [
+    "quito",
+    "quito-gpu"
+   ],
+   "first": "2022-12-14",
+   "last": "2024-09-20",
+   "required": true
+  },
+  {
+   "repo": "andrasfe/quiver",
+   "pkgs": [
+    "quivercirc"
+   ],
+   "first": "2026-04-28",
+   "last": "2026-04-30",
+   "required": false
+  },
+  {
+   "repo": "oimeitei/qumeas",
+   "pkgs": [
+    "qumeas"
+   ],
+   "first": "2024-11-08",
+   "last": "2024-11-09",
+   "required": false
+  },
+  {
+   "repo": "echo724/qcb",
+   "pkgs": [
+    "qunix-tools"
+   ],
+   "first": "2021-02-18",
+   "last": "2021-02-24",
+   "required": true
+  },
+  {
+   "repo": "quobly-sw/Quobly-alloy",
+   "pkgs": [
+    "quobly-alloy"
+   ],
+   "first": "2026-04-29",
+   "last": "2026-07-02",
+   "required": true
+  },
+  {
+   "repo": "ChrisLee0721/QuoNic",
+   "pkgs": [
+    "quonic"
+   ],
+   "first": "2026-08-16",
+   "last": "2026-09-04",
+   "required": false
+  },
+  {
+   "repo": "positivetechnologylab/Quorus",
+   "pkgs": [
+    "quorus"
+   ],
+   "first": "2025-09-27",
+   "last": "2025-09-27",
+   "required": true
+  },
+  {
+   "repo": "PhysicsQoo/QuPRS",
+   "pkgs": [
+    "quprs"
+   ],
+   "first": "2025-06-12",
+   "last": "2026-11-30",
+   "required": true
+  },
+  {
+   "repo": "QunaSys/quri-sdk",
+   "pkgs": [
+    "quri-parts-qiskit"
+   ],
+   "first": "2022-11-24",
+   "last": "2026-10-29",
+   "required": true
+  },
+  {
+   "repo": "qurrium/qurrium",
+   "pkgs": [
+    "qurrium"
+   ],
+   "first": "2024-06-27",
+   "last": "2026-09-16",
+   "required": true
+  },
+  {
+   "repo": "Simula-COMPLEX/qusbt-tool",
+   "pkgs": [
+    "qusbt",
+    "qusbt-gpu"
+   ],
+   "first": "2023-03-27",
+   "last": "2024-09-23",
+   "required": true
+  },
+  {
+   "repo": "QuScope/QuScope",
+   "pkgs": [
+    "quscope"
+   ],
+   "first": "2026-01-22",
+   "last": "2026-07-16",
+   "required": true
+  },
+  {
+   "repo": "tShivam25/Quantum-Channel-Monitoring-System",
+   "pkgs": [
+    "qusec"
+   ],
+   "first": "2026-09-28",
+   "last": "2026-10-31",
+   "required": true
+  },
+  {
+   "repo": "QuSpect/quspect",
+   "pkgs": [
+    "quspect"
+   ],
+   "first": "2026-10-28",
+   "last": "2026-11-13",
+   "required": false
+  },
+  {
+   "repo": "qutip/qutip-qip",
+   "pkgs": [
+    "qutip-qip"
+   ],
+   "first": "2021-05-14",
+   "last": "2026-06-23",
+   "required": false
+  },
+  {
+   "repo": "maninresearch/qutop",
+   "pkgs": [
+    "qutop"
+   ],
+   "first": "2026-11-23",
+   "last": "2026-11-23",
+   "required": true
+  },
+  {
+   "repo": "Ahmed-Samir11/QuYAML",
+   "pkgs": [
+    "quyaml"
+   ],
+   "first": "2025-11-25",
+   "last": "2025-11-25",
+   "required": true
+  },
+  {
+   "repo": "fsantibanezleal/CAOS_QVersus",
+   "pkgs": [
+    "qversus"
+   ],
+   "first": "2026-10-07",
+   "last": "2026-10-08",
+   "required": false
+  },
+  {
+   "repo": "Minhal128/qvest",
+   "pkgs": [
+    "qvest"
+   ],
+   "first": "2025-08-14",
+   "last": "2025-08-14",
+   "required": true
+  },
+  {
+   "repo": "vinitX/Quantum-Sampling",
+   "pkgs": [
+    "qvmc"
+   ],
+   "first": "2026-04-18",
+   "last": "2026-04-18",
+   "required": false
+  },
+  {
+   "repo": "SupertechLabs/cirq-superstaq",
+   "pkgs": [
+    "qvspy"
+   ],
+   "first": "2022-04-01",
+   "last": "2022-04-01",
+   "required": true
+  },
+  {
+   "repo": "Quantumx-fn/Quark",
+   "pkgs": [
+    "qx-quark"
+   ],
+   "first": "2026-06-25",
+   "last": "2026-06-25",
+   "required": true
+  },
+  {
+   "repo": "TuguiDragos/qxlint",
+   "pkgs": [
+    "qxlint"
+   ],
+   "first": "2026-08-09",
+   "last": "2026-10-07",
+   "required": false
+  },
+  {
+   "repo": "kenya-sk/qxmt",
+   "pkgs": [
+    "qxmt"
+   ],
+   "first": "2024-09-10",
+   "last": "2026-06-12",
+   "required": false
+  },
+  {
+   "repo": "r08222011/Qympy",
+   "pkgs": [
+    "qympy"
+   ],
+   "first": "2022-11-25",
+   "last": "2023-01-13",
+   "required": true
+  },
+  {
+   "repo": "catrozier08-gif/rozier-quantum",
+   "pkgs": [
+    "rozier-quantum"
+   ],
+   "first": "2026-04-22",
+   "last": "2026-08-21",
+   "required": false
+  },
+  {
+   "repo": "RQM-Technologies-dev/rqm-qiskit",
+   "pkgs": [
+    "rqm-qiskit"
+   ],
+   "first": "2026-03-18",
+   "last": "2026-11-08",
+   "required": true
+  },
+  {
+   "repo": "anulum/scpn-quantum-control",
+   "pkgs": [
+    "scpn-quantum-control"
+   ],
+   "first": "2026-02-28",
+   "last": "2026-10-29",
+   "required": true
+  },
+  {
+   "repo": "Jaspersands/quantum-simulator-qec",
+   "pkgs": [
+    "stabilizer-qec"
+   ],
+   "first": "2026-09-30",
+   "last": "2026-10-30",
+   "required": false
+  },
+  {
+   "repo": "MichaelCrowe11/synapse-lang",
+   "pkgs": [
+    "synapse-quantum-net",
+    "synapse-qubit-flow"
+   ],
+   "first": "2025-09-09",
+   "last": "2025-09-09",
+   "required": true
+  },
+  {
+   "repo": "TNO-Quantum/devices",
+   "pkgs": [
+    "tno-quantum-devices"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "required": false
+  },
+  {
+   "repo": "TNO-Quantum/documentation",
+   "pkgs": [
+    "tno-quantum-problems-n-minus-1"
+   ],
+   "first": "2025-05-26",
+   "last": "2025-05-26",
+   "required": true
+  },
+  {
+   "repo": "krish567366/TQC",
+   "pkgs": [
+    "topological-quantum-compiler"
+   ],
+   "first": "2025-08-29",
+   "last": "2025-08-29",
+   "required": true
+  },
+  {
+   "repo": "Agony5757/torchquantum",
+   "pkgs": [
+    "torchquantum-ng"
+   ],
+   "first": "2026-06-05",
+   "last": "2026-06-05",
+   "required": true
+  },
+  {
+   "repo": "brodkemd/UCQ_tools",
+   "pkgs": [
+    "u-cincy-quantum-tools"
+   ],
+   "first": "2022-10-24",
+   "last": "2022-10-27",
+   "required": true
+  },
+  {
+   "repo": "IAI-USTC-Quantum/UnifiedQuantum",
+   "pkgs": [
+    "unified-quantum"
+   ],
+   "first": "2026-04-18",
+   "last": "2026-11-10",
+   "required": true
+  },
+  {
+   "repo": "Yosefnoorani/veriq",
+   "pkgs": [
+    "veriq-quantum"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "required": true
+  },
+  {
+   "repo": "samvardhan03/vikshep-quantum",
+   "pkgs": [
+    "vikshep-quantum"
+   ],
+   "first": "2026-11-22",
+   "last": "2026-11-23",
+   "required": false
+  },
+  {
+   "repo": "javinoram/VqePy",
+   "pkgs": [
+    "vqepy"
+   ],
+   "first": "2024-01-02",
+   "last": "2024-02-23",
+   "required": true
+  },
+  {
+   "repo": "sciencemaths-collab/vqpu",
+   "pkgs": [
+    "vqpu-sdk"
+   ],
+   "first": "2026-04-17",
+   "last": "2026-04-17",
+   "required": false
+  },
+  {
+   "repo": "Nzivsqm618/verifiable-qrng",
+   "pkgs": [
+    "vqrng"
+   ],
+   "first": "2026-09-28",
+   "last": "2026-09-28",
+   "required": true
+  },
+  {
+   "repo": "WestQuantOpen/westquant-bluequbit",
+   "pkgs": [
+    "westquant-bluequbit"
+   ],
+   "first": "2026-09-27",
+   "last": "2026-09-27",
+   "required": false
+  },
+  {
+   "repo": "WestQuantOpen/westquant-qiskit",
+   "pkgs": [
+    "westquant-qiskit"
+   ],
+   "first": "2026-09-25",
+   "last": "2026-10-27",
+   "required": true
+  },
+  {
+   "repo": "jmcourtneyuga/wings",
+   "pkgs": [
+    "wings-quantum"
+   ],
+   "first": "2026-02-04",
+   "last": "2026-04-19",
+   "required": true
+  },
+  {
+   "repo": "bitdessin/xqubit",
+   "pkgs": [
+    "xqubit"
+   ],
+   "first": "2026-06-17",
+   "last": "2026-11-06",
+   "required": false
+  }
+ ],
+ "known": [
+  "carstenblank/acquantum_qiskit",
+  "arlineq/arline_quantum",
+  "qiskit/qiskit",
+  "conradhaupt/asdf-qiskit",
+  "ronaldoengenhariadacomputacao/autoq-qec",
+  "c2qa/bosonic-qiskit",
+  "infleqtion/client-superstaq",
+  "nvidia/cuquantum",
+  "carstenblank/dc-quantum-scheduling",
+  "turingq/deepquantum",
+  "sevetseh28/enhanced_quantum_backend_selector",
+  "munich-quantum-toolkit/qecc",
+  "entropicalabs/openqaoa",
+  "qutech-delft/pennylane-quantuminspire",
+  "qiskit-community/prefect-qiskit",
+  "pyriemann/pyriemann-qiskit",
+  "quantinuum/pytket-qiskit",
+  "viny2030/qang",
+  "oqc-community/qat",
+  "ntu-lads-ii/qatg",
+  "mwpwalshe/qb-compiler",
+  "neuralsorcerer/qbalance",
+  "qiskit-community/qbiocode",
+  "qbraid/qbraid",
+  "philippaltmann/qcd",
+  "qclib/qclib",
+  "baqis-quantum/qcover",
+  "pk8868/qc-random",
+  "qiskit-community/qcsc-prefect",
+  "qdsvquantum-afk/qdsv-bridge",
+  "qiskit/qiskit-aer",
+  "qiskit-community/qiskit-algorithms",
+  "alice-bob-sw/qiskit-alice-bob-provider",
+  "qiskit-community/qiskit-aqt-provider",
+  "carstenblank/qiskit-aws-braket-provider",
+  "qiskit/qiskit-bosons",
+  "rexrowan/qiskit-cayley-codes",
+  "kmu-quantum-classroom/qiskit-classroom",
+  "kmu-quantum-classroom/qiskit-classroom-converter",
+  "qiskit/qiskit-code-assistant-jupyterlab",
+  "qiskit-community/qiskit-cold-atom",
+  "carlosandp/qiskit-data-reuploading",
+  "qiskit-community/qiskit-dynamics",
+  "qiskit-community/qiskit-experiments",
+  "qiskit/qiskit-fermions",
+  "qiskit-community/qiskit-finance",
+  "rexrowan/qiskit-graph-walks",
+  "qiskit/mcp-servers",
+  "qiskit/qiskit-ibm-catalog",
+  "qiskit/qiskit-ibm-runtime",
+  "qiskit/qiskit-ibm-transpiler",
+  "neuralsorcerer/qiskit-inspect",
+  "qiskit-community/qiskit-ionq",
+  "iqm-finland/qiskit-on-iqm",
+  "qoroquantum/qiskit-maestro",
+  "qiskit-community/qiskit-nature-pyscf",
+  "qiskit/qiskit-noise-learning",
+  "markomalezic/qiskit-omelyan",
+  "qiskit-community/qiskit-optimization",
+  "qiskit-community/qiskit-pasqal-provider",
+  "qiskit/qiskit-qasm3-import",
+  "rexrowan/qiskit-qkd-lab",
+  "vm6502q/qiskit-qrack-provider",
+  "qiskit-community/qiskit-quantinuum-provider",
+  "rexrowan/qiskit-quantum-backend-selector",
+  "qutech-delft/qiskit-quantuminspire",
+  "rexrowan/qiskit-qubit-mapping-toolkit",
+  "qiskit-community/qiskit-quimb",
+  "gopal-dahale/qiskit-qulacs",
+  "rigetti/qiskit-rigetti",
+  "qiskit-community/qiskit-sat-synthesis",
+  "scaleway/qiskit-scaleway",
+  "rexrowan/spacetime-bridge",
+  "rexrowan/qiskit-sqd-dashboard",
+  "rexrowan/qiskit-stateviz",
+  "rexrowan/qiskit-transpile-verify",
+  "keunjunpark/qiskit-trev",
+  "pratuldeshpande/qiskit-waveform-sim",
+  "official-dvl/qiskit-zksf",
+  "qlemma/qleet",
+  "garymooney/qmuvi",
+  "ace07-sev/qoin",
+  "pedrorrivero/qrand",
+  "qiskit-community/qrmi",
+  "veriq-toolkit/qseqsim",
+  "mohsin-0/qsp",
+  "zihao96/qtrlb",
+  "quantestpy/quantestpy",
+  "themagicnacho/quantum-dice",
+  "cern-it-innovation/quantum-gates",
+  "abhishekagarwal2301/isl",
+  "davidelanz/quantum-robot",
+  "nozidoali/quantum-xyz",
+  "gecrooks/quantumflow",
+  "lirandepira/qlime",
+  "ocatak/quantumuq",
+  "westoun/quasim",
+  "quprep/quprep",
+  "frankharkins/qupython",
+  "cogu92/qvoting",
+  "mit-han-lab/torchquantum",
+  "brunorosendo/vrp-quantum-solver"
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "advisories": {
+  "GHSA-6m2c-76ff-6vrf": {
+   "aliases": [
+    "CVE-2025-2000",
+    "PYSEC-2026-510",
+    "PYSEC-2026-511"
+   ],
+   "details": "### Impact\n\nA maliciously crafted QPY file can potentially execute arbitrary-code embedded in the payload without privilege escalation when deserializing QPY formats < 13. A python process calling Qiskit's `qiskit.qpy.load()` function could potentially execute any arbitrary Python code embedded in the correct place in the binary file as part of a specially constructed payload.\n\n### Patches\n\nFixed in Qiskit 1.4.2 and in Qiskit 2.0.0rc2",
+   "fixed_in": [],
+   "link": "https://osv.dev/vulnerability/GHSA-6m2c-76ff-6vrf",
+   "summary": null,
+   "withdrawn": null
+  },
+  "PYSEC-2026-1859": {
+   "aliases": [
+    "CVE-2025-1403",
+    "GHSA-fpmr-m242-xm7x"
+   ],
+   "details": "### Impact\n\nA maliciously crafted QPY file containing a malformed `symengine` serialization stream as part of the larger QPY serialization of a `ParameterExpression` object can cause a segfault within the `symengine` library, allowing an attacker to terminate the hosting process deserializing the QPY payload.\n\n### Patches\n\nThis issue is addressed in 1.3.0 when using QPY format version 13. QPY format versions 10, 11, and 12 are all still inherently vulnerable if they are using symengine symbolic encoding and `symengine <= 0.13.0` is installed in the deserializing environment (as of publishing t",
+   "fixed_in": [],
+   "link": "https://osv.dev/vulnerability/PYSEC-2026-1859",
+   "summary": null,
+   "withdrawn": null
+  },
+  "PYSEC-2026-511": {
+   "aliases": [
+    "CVE-2025-2000",
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-510"
+   ],
+   "details": "### Impact\n\nA maliciously crafted QPY file can potentially execute arbitrary-code embedded in the payload without privilege escalation when deserializing QPY formats < 13. A python process calling Qiskit's `qiskit.qpy.load()` function could potentially execute any arbitrary Python code embedded in the correct place in the binary file as part of a specially constructed payload.\n\n### Patches\n\nFixed in Qiskit 1.4.2 and in Qiskit 2.0.0rc2",
+   "fixed_in": [],
+   "link": "https://osv.dev/vulnerability/PYSEC-2026-511",
+   "summary": null,
+   "withdrawn": null
+  }
+ },
+ "fetched": "2026-11-30",
+ "package": "qiskit-terra",
+ "releases": {
+  "0.10.0": {
+   "upload": "2019-10-16",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.11.0": {
+   "upload": "2019-12-10",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.11.1": {
+   "upload": "2020-01-07",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.12.0": {
+   "upload": "2020-02-06",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.13.0": {
+   "upload": "2020-04-09",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.14.0": {
+   "upload": "2020-04-30",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.14.1": {
+   "upload": "2020-05-01",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.14.2": {
+   "upload": "2020-06-15",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.15.0": {
+   "upload": "2020-08-06",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.15.1": {
+   "upload": "2020-08-10",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.15.2": {
+   "upload": "2020-09-08",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.16.0": {
+   "upload": "2020-10-15",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.16.1": {
+   "upload": "2020-11-12",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.16.2": {
+   "upload": "2021-01-26",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.16.3": {
+   "upload": "2021-01-28",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.16.4": {
+   "upload": "2021-02-08",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.17.0": {
+   "upload": "2021-04-01",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.17.1": {
+   "upload": "2021-04-15",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.17.2": {
+   "upload": "2021-05-05",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.17.3": {
+   "upload": "2021-05-10",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.17.4": {
+   "upload": "2021-05-18",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.18.0": {
+   "upload": "2021-07-12",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.18.1": {
+   "upload": "2021-08-02",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.18.2": {
+   "upload": "2021-09-09",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.18.3": {
+   "upload": "2021-09-29",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.19.0": {
+   "upload": "2021-12-06",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.19.1": {
+   "upload": "2021-12-10",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.19.2": {
+   "upload": "2022-02-02",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.20.0": {
+   "upload": "2022-03-31",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.20.1": {
+   "upload": "2022-04-21",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.20.2": {
+   "upload": "2022-05-18",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.21.0": {
+   "upload": "2022-06-30",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.21.0rc1": {
+   "upload": "2022-06-23",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.21.1": {
+   "upload": "2022-07-28",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.21.2": {
+   "upload": "2022-08-23",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.0": {
+   "upload": "2022-10-13",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.0rc1": {
+   "upload": "2022-10-07",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.1": {
+   "upload": "2022-11-02",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.2": {
+   "upload": "2022-11-03",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.3": {
+   "upload": "2022-11-23",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.22.4": {
+   "upload": "2023-01-17",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.23.0": {
+   "upload": "2023-01-26",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.23.0rc1": {
+   "upload": "2023-01-19",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.23.1": {
+   "upload": "2023-01-31",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.23.2": {
+   "upload": "2023-02-23",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.23.3": {
+   "upload": "2023-03-21",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.24.0": {
+   "upload": "2023-05-04",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.24.0rc1": {
+   "upload": "2023-04-20",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.24.1": {
+   "upload": "2023-06-02",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.24.2": {
+   "upload": "2023-07-19",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.0": {
+   "upload": "2023-07-27",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.0rc1": {
+   "upload": "2023-07-21",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.1": {
+   "upload": "2023-08-17",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.2": {
+   "upload": "2023-10-02",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.2.1": {
+   "upload": "2023-10-04",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.25.3": {
+   "upload": "2023-10-25",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.45.0": {
+   "upload": "2023-11-03",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.45.0rc1": {
+   "upload": "2023-10-19",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.45.1": {
+   "upload": "2023-11-29",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.45.2": {
+   "upload": "2024-01-18",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.45.3": {
+   "upload": "2024-02-01",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.46.0": {
+   "upload": "2024-02-01",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.46.1": {
+   "upload": "2024-03-08",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.46.2": {
+   "upload": "2024-06-20",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.46.3": {
+   "upload": "2024-09-22",
+   "vulns": [
+    "GHSA-6m2c-76ff-6vrf",
+    "PYSEC-2026-1859",
+    "PYSEC-2026-511"
+   ],
+   "yanked": false
+  },
+  "0.7.0": {
+   "upload": "2018-12-19",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.7.1": {
+   "upload": "2019-03-04",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.7.2": {
+   "upload": "2019-05-01",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.8.0": {
+   "upload": "2019-05-02",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.8.1": {
+   "upload": "2019-05-29",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.8.2": {
+   "upload": "2019-06-14",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.9.0": {
+   "upload": "2019-08-22",
+   "vulns": [],
+   "yanked": false
+  },
+  "0.9.1": {
+   "upload": "2019-10-11",
+   "vulns": [],
+   "yanked": false
+  }
+ }
+}

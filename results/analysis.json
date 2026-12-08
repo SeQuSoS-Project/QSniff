@@ -1,0 +1,5207 @@
+{
+ "QS1": {
+  "N": {
+   "by_api": {
+    "IonQProvider": 1,
+    "QiskitRuntimeService": 26,
+    "lexical:argument": 1,
+    "lexical:comment": 1,
+    "save_account": 7
+   },
+   "by_form": {
+    "kw": 27,
+    "lexical": 2,
+    "pos": 7
+   },
+   "by_gen": {
+    "ibmq": 7,
+    "none": 2,
+    "other_vendor": 1,
+    "runtime": 26
+   },
+   "by_kind": {
+    "ipynb": 14,
+    "py": 22
+   },
+   "by_role": {
+    "docs": 14,
+    "src": 21,
+    "test": 1
+   },
+   "by_subtype": {
+    "ibm_cloud": 23,
+    "ibm_legacy": 12,
+    "other_secret": 1
+   },
+   "changed_before_sunset": 11,
+   "dated_files": 33,
+   "files": 33,
+   "files_by_format": {
+    "ibm_cloud": 22,
+    "ibm_legacy": 12,
+    "other_secret": 1
+   },
+   "files_nb": 11,
+   "last_changed_years": {
+    "2023": 7,
+    "2024": 2,
+    "2025": 3,
+    "2026": 21
+   },
+   "median_age_months": 2.628336755646817,
+   "nt_occ": 35,
+   "nt_repos": 7,
+   "occ": 36,
+   "repos": 8,
+   "repos_by_format": {
+    "ibm_cloud": 3,
+    "ibm_legacy": 6,
+    "other_secret": 1
+   },
+   "repos_with_files_after_sunset": 3,
+   "tokens": 14,
+   "tokens_by_format": {
+    "ibm_cloud": 6,
+    "ibm_legacy": 7,
+    "other_secret": 1
+   },
+   "tokens_multi_repo": 1
+  },
+  "all": {
+   "by_api": {
+    "IBMProvider": 3,
+    "IonQProvider": 1,
+    "QiskitRuntimeService": 30,
+    "assign": 1,
+    "enable_account": 5,
+    "lexical:argument": 4,
+    "lexical:assignment": 2,
+    "lexical:comment": 7,
+    "lexical:magic": 1,
+    "save_account": 42
+   },
+   "by_form": {
+    "assign": 1,
+    "kw": 38,
+    "lexical": 14,
+    "pos": 43
+   },
+   "by_gen": {
+    "ibm_provider": 5,
+    "ibmq": 44,
+    "none": 15,
+    "other_vendor": 1,
+    "runtime": 31
+   },
+   "by_kind": {
+    "ipynb": 63,
+    "py": 33
+   },
+   "by_role": {
+    "docs": 63,
+    "src": 31,
+    "test": 2
+   },
+   "by_subtype": {
+    "ibm_cloud": 23,
+    "ibm_legacy": 72,
+    "other_secret": 1
+   },
+   "changed_before_sunset": 53,
+   "dated_files": 85,
+   "files": 85,
+   "files_by_format": {
+    "ibm_cloud": 22,
+    "ibm_legacy": 64,
+    "other_secret": 1
+   },
+   "files_nb": 54,
+   "last_changed_years": {
+    "2017": 1,
+    "2021": 1,
+    "2022": 8,
+    "2023": 27,
+    "2024": 11,
+    "2025": 6,
+    "2026": 31
+   },
+   "median_age_months": 31.1129363449692,
+   "nt_occ": 94,
+   "nt_repos": 24,
+   "occ": 96,
+   "repos": 25,
+   "repos_by_format": {
+    "ibm_cloud": 3,
+    "ibm_legacy": 23,
+    "other_secret": 1
+   },
+   "repos_with_files_after_sunset": 5,
+   "tokens": 33,
+   "tokens_by_format": {
+    "ibm_cloud": 6,
+    "ibm_legacy": 26,
+    "other_secret": 1
+   },
+   "tokens_multi_repo": 4
+  },
+  "current": {
+   "by_kind": {
+    "ipynb": 3,
+    "py": 20
+   },
+   "by_list": {
+    "N": 23
+   },
+   "changed_2026": 22,
+   "changed_after_sunset": 22,
+   "files": 22,
+   "keys": 6,
+   "occ": 23,
+   "repos": 3,
+   "top_repo": 20
+  },
+  "dev": {
+   "by_api": {
+    "IBMProvider": 3,
+    "QiskitRuntimeService": 4,
+    "assign": 1,
+    "enable_account": 5,
+    "lexical:argument": 3,
+    "lexical:assignment": 2,
+    "lexical:comment": 6,
+    "lexical:magic": 1,
+    "save_account": 35
+   },
+   "by_form": {
+    "assign": 1,
+    "kw": 11,
+    "lexical": 12,
+    "pos": 36
+   },
+   "by_gen": {
+    "ibm_provider": 5,
+    "ibmq": 37,
+    "none": 13,
+    "runtime": 5
+   },
+   "by_kind": {
+    "ipynb": 49,
+    "py": 11
+   },
+   "by_role": {
+    "docs": 49,
+    "src": 10,
+    "test": 1
+   },
+   "by_subtype": {
+    "ibm_legacy": 60
+   },
+   "changed_before_sunset": 42,
+   "dated_files": 52,
+   "files": 52,
+   "files_by_format": {
+    "ibm_legacy": 52
+   },
+   "files_nb": 43,
+   "last_changed_years": {
+    "2017": 1,
+    "2021": 1,
+    "2022": 8,
+    "2023": 20,
+    "2024": 9,
+    "2025": 3,
+    "2026": 10
+   },
+   "median_age_months": 37.503080082135526,
+   "nt_occ": 59,
+   "nt_repos": 17,
+   "occ": 60,
+   "repos": 17,
+   "repos_by_format": {
+    "ibm_legacy": 17
+   },
+   "repos_with_files_after_sunset": 2,
+   "tokens": 22,
+   "tokens_by_format": {
+    "ibm_legacy": 22
+   },
+   "tokens_multi_repo": 3
+  },
+  "shared": {
+   "max_repos": 5,
+   "occ": 35,
+   "repos": 7,
+   "tokens": 4
+  },
+  "tokens_on_both": 3
+ },
+ "QS2": {
+  "N": {
+   "by_subtype": {
+    "bare128": 1,
+    "ibm_cloud": 1
+   },
+   "files": 1,
+   "occ": 2,
+   "repos": 1
+  },
+  "dev": {
+   "by_subtype": {
+    "bare128": 2,
+    "ibm_legacy": 3
+   },
+   "files": 4,
+   "occ": 5,
+   "repos": 3
+  }
+ },
+ "QS4": {
+  "by_arg": {
+   "file": 46,
+   "literal": 470,
+   "other": 249,
+   "param": 193,
+   "roundtrip": 102
+  },
+  "flagged": {
+   "N": 46,
+   "dev": 48
+  },
+  "flagged_nt": {
+   "N": 5,
+   "dev": 2
+  },
+  "nt_repos": {
+   "N": 1,
+   "dev": 2
+  },
+  "parse_calls": 1154,
+  "parse_calls_nt": 448,
+  "parse_repos_nt": 123,
+  "test_sdk": 45,
+  "top_test_repo": 45
+ },
+ "T": {
+  "accessible": 1112,
+  "listed": 1195,
+  "parents": 31,
+  "with_specific": 73
+ },
+ "account_files": {
+  "by_group": {
+   "N": 1
+  },
+  "dotenv": 76,
+  "files": 76,
+  "key_formats": {
+   "ibm_cloud": 1,
+   "ibm_legacy": 0
+  },
+  "non_template": 41,
+  "placeholder_only": 40,
+  "qiskit_json": 0,
+  "qiskitrc": 0,
+  "repos": 57,
+  "repos_scanned": 1932,
+  "with_key": 1,
+  "with_key_repo_has_qs1": 0,
+  "with_key_repos": 1
+ },
+ "apis": {
+  "N": {
+   "AQTProvider": 41,
+   "IBMExperimentService": 6,
+   "IBMProvider": 46,
+   "IBMRuntimeService": 2,
+   "IQMProvider": 8,
+   "IonQProvider": 20,
+   "QbraidProvider": 5,
+   "QiskitRuntimeService": 237,
+   "channel:default": 98,
+   "channel:ibm_cloud": 33,
+   "channel:ibm_quantum": 40,
+   "channel:ibm_quantum_platform": 79,
+   "channel:local": 1,
+   "channel:other": 14,
+   "deser:numpy": 5,
+   "deser:pickle": 87,
+   "deser:qpy": 44,
+   "deser:torch": 9,
+   "enable_account": 20,
+   "indirect:runtime_decoder": 30,
+   "install_exact": 7,
+   "install_pin_sdk": 5,
+   "qasm_file": 24,
+   "qasm_literal": 188,
+   "qasm_other": 126,
+   "qasm_param": 108,
+   "qasm_parse": 521,
+   "qasm_roundtrip": 29,
+   "save_account": 53
+  },
+  "dev": {
+   "AQTProvider": 28,
+   "IBMExperimentService": 6,
+   "IBMProvider": 64,
+   "IBMRuntimeService": 2,
+   "IBMServerlessClient": 12,
+   "IQMProvider": 28,
+   "IonQProvider": 64,
+   "QbraidProvider": 9,
+   "QiskitFunctionsCatalog": 2,
+   "QiskitRuntimeService": 667,
+   "ServerlessClient": 20,
+   "channel:default": 385,
+   "channel:ibm_cloud": 33,
+   "channel:ibm_quantum": 87,
+   "channel:ibm_quantum_platform": 174,
+   "channel:local": 2,
+   "channel:other": 18,
+   "deser:numpy": 37,
+   "deser:pickle": 246,
+   "deser:qpy": 331,
+   "deser:torch": 31,
+   "deser:yaml": 9,
+   "enable_account": 49,
+   "indirect:runtime_decoder": 44,
+   "install_exact": 41,
+   "install_pin_sdk": 40,
+   "install_pin_sdk_clear": 8,
+   "qasm_file": 22,
+   "qasm_literal": 282,
+   "qasm_other": 123,
+   "qasm_param": 85,
+   "qasm_parse": 633,
+   "qasm_roundtrip": 73,
+   "save_account": 109
+  }
+ },
+ "apis_nt": {
+  "N": {
+   "AQTProvider": 19,
+   "IBMExperimentService": 2,
+   "IBMProvider": 22,
+   "IBMRuntimeService": 1,
+   "IQMProvider": 8,
+   "IonQProvider": 18,
+   "QbraidProvider": 5,
+   "QiskitRuntimeService": 217,
+   "channel:default": 89,
+   "channel:ibm_cloud": 33,
+   "channel:ibm_quantum": 34,
+   "channel:ibm_quantum_platform": 73,
+   "channel:local": 1,
+   "channel:other": 14,
+   "deser:numpy": 5,
+   "deser:pickle": 61,
+   "deser:qpy": 37,
+   "deser:torch": 9,
+   "enable_account": 4,
+   "indirect:runtime_decoder": 4,
+   "install_exact": 7,
+   "install_pin_sdk": 5,
+   "qasm_file": 21,
+   "qasm_literal": 10,
+   "qasm_other": 68,
+   "qasm_param": 88,
+   "qasm_parse": 211,
+   "qasm_roundtrip": 19,
+   "save_account": 41
+  },
+  "dev": {
+   "AQTProvider": 10,
+   "IBMExperimentService": 2,
+   "IBMProvider": 61,
+   "IBMRuntimeService": 1,
+   "IBMServerlessClient": 3,
+   "IQMProvider": 22,
+   "IonQProvider": 28,
+   "QbraidProvider": 3,
+   "QiskitFunctionsCatalog": 1,
+   "QiskitRuntimeService": 382,
+   "ServerlessClient": 8,
+   "channel:default": 166,
+   "channel:ibm_cloud": 28,
+   "channel:ibm_quantum": 82,
+   "channel:ibm_quantum_platform": 127,
+   "channel:other": 10,
+   "deser:numpy": 37,
+   "deser:pickle": 153,
+   "deser:qpy": 81,
+   "deser:torch": 31,
+   "deser:yaml": 5,
+   "enable_account": 24,
+   "indirect:runtime_decoder": 7,
+   "install_exact": 41,
+   "install_pin_sdk": 40,
+   "install_pin_sdk_clear": 8,
+   "qasm_file": 20,
+   "qasm_literal": 3,
+   "qasm_other": 86,
+   "qasm_param": 75,
+   "qasm_parse": 237,
+   "qasm_roundtrip": 51,
+   "save_account": 92
+  }
+ },
+ "auth": {
+  "N": {
+   "chan": {
+    "classic": {
+     "hardcoded": 2,
+     "runtime_read": 12,
+     "stored": 14,
+     "unresolved": 6
+    },
+    "current": {
+     "hardcoded": 23,
+     "placeholder": 7,
+     "runtime_read": 33,
+     "stored": 23,
+     "unresolved": 20
+    },
+    "default": {
+     "runtime_read": 1,
+     "stored": 85,
+     "unresolved": 3
+    },
+    "other": {
+     "placeholder": 2,
+     "runtime_read": 4,
+     "stored": 1,
+     "unresolved": 8
+    }
+   },
+   "current": {
+    "hard": 23,
+    "passing": 83,
+    "repos": 29,
+    "sites": 106,
+    "upper": 30.45973208948769,
+    "upper_passing": 38.1618971432763
+   },
+   "files": 259,
+   "repos": 96,
+   "sites": {
+    "ibm_provider": {
+     "runtime_read": 6,
+     "stored": 17,
+     "unresolved": 1
+    },
+    "ibmq": {
+     "hardcoded": 7,
+     "placeholder": 4,
+     "runtime_read": 2,
+     "stored": 31,
+     "unresolved": 2
+    },
+    "other_vendor": {
+     "hardcoded": 1,
+     "placeholder": 16,
+     "runtime_read": 8,
+     "stored": 11,
+     "unresolved": 14
+    },
+    "runtime": {
+     "hardcoded": 25,
+     "placeholder": 9,
+     "runtime_read": 50,
+     "stored": 126,
+     "unresolved": 37
+    },
+    "unresolved_receiver": {
+     "stored": 1
+    }
+   },
+   "sites_nb": {
+    "ibmq": {
+     "hardcoded": 7,
+     "placeholder": 4,
+     "stored": 12
+    },
+    "other_vendor": {
+     "hardcoded": 1,
+     "placeholder": 1,
+     "stored": 2
+    },
+    "runtime": {
+     "hardcoded": 5,
+     "placeholder": 7,
+     "runtime_read": 2,
+     "stored": 15
+    },
+    "unresolved_receiver": {
+     "stored": 1
+    }
+   },
+   "sites_py": {
+    "ibm_provider": {
+     "runtime_read": 6,
+     "stored": 17,
+     "unresolved": 1
+    },
+    "ibmq": {
+     "runtime_read": 2,
+     "stored": 19,
+     "unresolved": 2
+    },
+    "other_vendor": {
+     "placeholder": 15,
+     "runtime_read": 8,
+     "stored": 9,
+     "unresolved": 14
+    },
+    "runtime": {
+     "hardcoded": 20,
+     "placeholder": 2,
+     "runtime_read": 48,
+     "stored": 111,
+     "unresolved": 37
+    }
+   },
+   "totals": {
+    "hardcoded": 33,
+    "placeholder": 29,
+    "runtime_read": 66,
+    "stored": 186,
+    "unresolved": 54
+   }
+  },
+  "all": {
+   "chan": {
+    "classic": {
+     "hardcoded": 7,
+     "placeholder": 7,
+     "runtime_read": 26,
+     "stored": 62,
+     "unresolved": 14
+    },
+    "current": {
+     "hardcoded": 23,
+     "placeholder": 12,
+     "runtime_read": 125,
+     "stored": 61,
+     "unresolved": 40
+    },
+    "default": {
+     "placeholder": 3,
+     "runtime_read": 5,
+     "stored": 241,
+     "unresolved": 6
+    },
+    "other": {
+     "placeholder": 2,
+     "runtime_read": 7,
+     "stored": 3,
+     "unresolved": 13
+    }
+   },
+   "current": {
+    "hard": 23,
+    "passing": 200,
+    "repos": 51,
+    "sites": 261,
+    "upper": 12.87566864090939,
+    "upper_passing": 16.664825233886393
+   },
+   "files": 962,
+   "repos": 258,
+   "sites": {
+    "ibm_provider": {
+     "hardcoded": 4,
+     "runtime_read": 10,
+     "stored": 71,
+     "unresolved": 3
+    },
+    "ibmq": {
+     "hardcoded": 44,
+     "placeholder": 26,
+     "runtime_read": 11,
+     "stored": 281,
+     "unresolved": 9
+    },
+    "other_vendor": {
+     "hardcoded": 1,
+     "placeholder": 19,
+     "runtime_read": 19,
+     "stored": 46,
+     "unresolved": 28
+    },
+    "runtime": {
+     "hardcoded": 30,
+     "placeholder": 24,
+     "runtime_read": 171,
+     "stored": 375,
+     "unresolved": 75
+    },
+    "unresolved_receiver": {
+     "runtime_read": 1,
+     "stored": 3,
+     "unresolved": 3
+    }
+   },
+   "sites_nb": {
+    "ibm_provider": {
+     "hardcoded": 3,
+     "stored": 23
+    },
+    "ibmq": {
+     "hardcoded": 37,
+     "placeholder": 18,
+     "runtime_read": 3,
+     "stored": 186,
+     "unresolved": 1
+    },
+    "other_vendor": {
+     "hardcoded": 1,
+     "placeholder": 1,
+     "runtime_read": 1,
+     "stored": 13
+    },
+    "runtime": {
+     "hardcoded": 9,
+     "placeholder": 18,
+     "runtime_read": 24,
+     "stored": 103,
+     "unresolved": 2
+    },
+    "unresolved_receiver": {
+     "stored": 2
+    }
+   },
+   "sites_py": {
+    "ibm_provider": {
+     "hardcoded": 1,
+     "runtime_read": 10,
+     "stored": 48,
+     "unresolved": 3
+    },
+    "ibmq": {
+     "hardcoded": 7,
+     "placeholder": 8,
+     "runtime_read": 8,
+     "stored": 95,
+     "unresolved": 8
+    },
+    "other_vendor": {
+     "placeholder": 18,
+     "runtime_read": 18,
+     "stored": 33,
+     "unresolved": 28
+    },
+    "runtime": {
+     "hardcoded": 21,
+     "placeholder": 6,
+     "runtime_read": 147,
+     "stored": 272,
+     "unresolved": 73
+    },
+    "unresolved_receiver": {
+     "runtime_read": 1,
+     "stored": 1,
+     "unresolved": 3
+    }
+   },
+   "totals": {
+    "hardcoded": 79,
+    "placeholder": 69,
+    "runtime_read": 212,
+    "stored": 776,
+    "unresolved": 118
+   }
+  },
+  "dev": {
+   "chan": {
+    "classic": {
+     "hardcoded": 5,
+     "placeholder": 7,
+     "runtime_read": 14,
+     "stored": 48,
+     "unresolved": 8
+    },
+    "current": {
+     "placeholder": 5,
+     "runtime_read": 92,
+     "stored": 38,
+     "unresolved": 20
+    },
+    "default": {
+     "placeholder": 3,
+     "runtime_read": 4,
+     "stored": 156,
+     "unresolved": 3
+    },
+    "other": {
+     "runtime_read": 3,
+     "stored": 2,
+     "unresolved": 5
+    }
+   },
+   "current": {
+    "hard": 0,
+    "passing": 117,
+    "repos": 22,
+    "sites": 155,
+    "upper": 2.4185100124904304,
+    "upper_passing": 3.179037682387522
+   },
+   "files": 703,
+   "repos": 162,
+   "sites": {
+    "ibm_provider": {
+     "hardcoded": 4,
+     "runtime_read": 4,
+     "stored": 54,
+     "unresolved": 2
+    },
+    "ibmq": {
+     "hardcoded": 37,
+     "placeholder": 22,
+     "runtime_read": 9,
+     "stored": 250,
+     "unresolved": 7
+    },
+    "other_vendor": {
+     "placeholder": 3,
+     "runtime_read": 11,
+     "stored": 35,
+     "unresolved": 14
+    },
+    "runtime": {
+     "hardcoded": 5,
+     "placeholder": 15,
+     "runtime_read": 121,
+     "stored": 249,
+     "unresolved": 38
+    },
+    "unresolved_receiver": {
+     "runtime_read": 1,
+     "stored": 2,
+     "unresolved": 3
+    }
+   },
+   "sites_nb": {
+    "ibm_provider": {
+     "hardcoded": 3,
+     "stored": 23
+    },
+    "ibmq": {
+     "hardcoded": 30,
+     "placeholder": 14,
+     "runtime_read": 3,
+     "stored": 174,
+     "unresolved": 1
+    },
+    "other_vendor": {
+     "runtime_read": 1,
+     "stored": 11
+    },
+    "runtime": {
+     "hardcoded": 4,
+     "placeholder": 11,
+     "runtime_read": 22,
+     "stored": 88,
+     "unresolved": 2
+    },
+    "unresolved_receiver": {
+     "stored": 1
+    }
+   },
+   "sites_py": {
+    "ibm_provider": {
+     "hardcoded": 1,
+     "runtime_read": 4,
+     "stored": 31,
+     "unresolved": 2
+    },
+    "ibmq": {
+     "hardcoded": 7,
+     "placeholder": 8,
+     "runtime_read": 6,
+     "stored": 76,
+     "unresolved": 6
+    },
+    "other_vendor": {
+     "placeholder": 3,
+     "runtime_read": 10,
+     "stored": 24,
+     "unresolved": 14
+    },
+    "runtime": {
+     "hardcoded": 1,
+     "placeholder": 4,
+     "runtime_read": 99,
+     "stored": 161,
+     "unresolved": 36
+    },
+    "unresolved_receiver": {
+     "runtime_read": 1,
+     "stored": 1,
+     "unresolved": 3
+    }
+   },
+   "totals": {
+    "hardcoded": 46,
+    "placeholder": 40,
+    "runtime_read": 146,
+    "stored": 590,
+    "unresolved": 64
+   }
+  }
+ },
+ "auth_all_code": {
+  "files": 1114,
+  "repos": 269,
+  "sites": 1826
+ },
+ "bandit": {
+  "errors": 28,
+  "files": 18612,
+  "results": 78814,
+  "rules": {
+   "B101": {
+    "files": 3663,
+    "hits": 73484
+   },
+   "B102": {
+    "files": 30,
+    "hits": 36
+   },
+   "B103": {
+    "files": 1,
+    "hits": 1
+   },
+   "B104": {
+    "files": 3,
+    "hits": 3
+   },
+   "B105": {
+    "files": 190,
+    "hits": 360
+   },
+   "B106": {
+    "files": 147,
+    "hits": 475
+   },
+   "B107": {
+    "files": 11,
+    "hits": 20
+   },
+   "B108": {
+    "files": 35,
+    "hits": 67
+   },
+   "B110": {
+    "files": 319,
+    "hits": 763
+   },
+   "B112": {
+    "files": 74,
+    "hits": 100
+   },
+   "B113": {
+    "files": 12,
+    "hits": 48
+   },
+   "B201": {
+    "files": 7,
+    "hits": 7
+   },
+   "B301": {
+    "files": 201,
+    "hits": 308
+   },
+   "B307": {
+    "files": 83,
+    "hits": 185
+   },
+   "B310": {
+    "files": 21,
+    "hits": 30
+   },
+   "B311": {
+    "files": 598,
+    "hits": 1600
+   },
+   "B314": {
+    "files": 3,
+    "hits": 3
+   },
+   "B324": {
+    "files": 25,
+    "hits": 32
+   },
+   "B403": {
+    "files": 268,
+    "hits": 284
+   },
+   "B404": {
+    "files": 305,
+    "hits": 324
+   },
+   "B405": {
+    "files": 3,
+    "hits": 3
+   },
+   "B506": {
+    "files": 9,
+    "hits": 9
+   },
+   "B602": {
+    "files": 7,
+    "hits": 11
+   },
+   "B603": {
+    "files": 287,
+    "hits": 437
+   },
+   "B604": {
+    "files": 1,
+    "hits": 2
+   },
+   "B605": {
+    "files": 10,
+    "hits": 13
+   },
+   "B607": {
+    "files": 105,
+    "hits": 150
+   },
+   "B608": {
+    "files": 9,
+    "hits": 20
+   },
+   "B610": {
+    "files": 2,
+    "hits": 2
+   },
+   "B614": {
+    "files": 20,
+    "hits": 31
+   },
+   "B615": {
+    "files": 3,
+    "hits": 5
+   },
+   "B701": {
+    "files": 1,
+    "hits": 1
+   }
+  }
+ },
+ "baseline": {
+  "QS1": {
+   "bandit": 44,
+   "ds": 69,
+   "ds_ibm": 22,
+   "n": 79,
+   "nt": 77,
+   "nt_bandit": 42,
+   "nt_ds": 67,
+   "smell": 79
+  },
+  "QS2": {
+   "bandit": 0,
+   "ds": 4,
+   "ds_ibm": 0,
+   "n": 7,
+   "nt": 7,
+   "nt_bandit": 0,
+   "nt_ds": 4,
+   "smell": 7
+  },
+  "QS3:numpy": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 37,
+   "nt": 37,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 16
+  },
+  "QS3:pickle": {
+   "bandit": 308,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 316,
+   "nt": 200,
+   "nt_bandit": 192,
+   "nt_ds": 0,
+   "smell": 97
+  },
+  "QS3:qpy": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 366,
+   "nt": 110,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 93
+  },
+  "QS3:torch": {
+   "bandit": 31,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 31,
+   "nt": 31,
+   "nt_bandit": 31,
+   "nt_ds": 0,
+   "smell": 5
+  },
+  "QS3:yaml": {
+   "bandit": 9,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 9,
+   "nt": 5,
+   "nt_bandit": 5,
+   "nt_ds": 0,
+   "smell": 9
+  },
+  "QS4": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 94,
+   "nt": 7,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 94
+  },
+  "QS5": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 1,
+   "nt": 0,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 1
+  },
+  "QS6:float": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 164,
+   "nt": 163,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 0
+  },
+  "QS6:pin": {
+   "bandit": 0,
+   "ds": 0,
+   "ds_ibm": 0,
+   "n": 21,
+   "nt": 21,
+   "nt_bandit": 0,
+   "nt_ds": 0,
+   "smell": 21
+  }
+ },
+ "baseline_noise": {
+  "bandit_cred_hits": 855,
+  "bandit_cred_in_tests": 595
+ },
+ "baseline_qs1_form": {
+  "assign": {
+   "bandit": 0,
+   "ds": 1,
+   "n": 1
+  },
+  "kw": {
+   "bandit": 37,
+   "ds": 32,
+   "n": 37
+  },
+  "lexical": {
+   "bandit": 6,
+   "ds": 9,
+   "n": 14
+  },
+  "pos": {
+   "bandit": 1,
+   "ds": 27,
+   "n": 27
+  }
+ },
+ "baseline_qs1_format": {
+  "ibm_cloud": {
+   "bandit": 23,
+   "ds": 22,
+   "ds_ibm": 22,
+   "n": 23
+  },
+  "ibm_legacy": {
+   "bandit": 20,
+   "ds": 46,
+   "ds_ibm": 0,
+   "n": 55
+  },
+  "other_secret": {
+   "bandit": 1,
+   "ds": 1,
+   "ds_ibm": 0,
+   "n": 1
+  }
+ },
+ "bulletins": {
+  "list_date": "2026-11-30",
+  "n": 7,
+  "qpy": 5,
+  "qpy_ce": 2
+ },
+ "concentration": {
+  "Any": {
+   "top": 36,
+   "top3": 80,
+   "total": 368
+  },
+  "AnyAll": {
+   "top": 61,
+   "top3": 141,
+   "total": 733
+  },
+  "AnyNoFloat": {
+   "top": 61,
+   "top3": 112,
+   "total": 564
+  },
+  "AnyQ": {
+   "top": 31,
+   "top3": 66,
+   "total": 229
+  },
+  "F": {
+   "top": 28,
+   "top3": 59,
+   "total": 169
+  },
+  "L": {
+   "top": 61,
+   "top3": 106,
+   "total": 419
+  },
+  "Lother": {
+   "top": 11,
+   "top3": 27,
+   "total": 87
+  },
+  "Lpickle": {
+   "top": 23,
+   "top3": 64,
+   "total": 214
+  },
+  "Lqpy": {
+   "top": 42,
+   "top3": 52,
+   "total": 118
+  },
+  "QS1": {
+   "top": 20,
+   "top3": 38,
+   "total": 94
+  },
+  "QS2": {
+   "top": 2,
+   "top3": 6,
+   "total": 7
+  },
+  "QS3": {
+   "top": 36,
+   "top3": 67,
+   "total": 223
+  },
+  "QS3other": {
+   "top": 6,
+   "top3": 16,
+   "total": 32
+  },
+  "QS3pickle": {
+   "top": 23,
+   "top3": 36,
+   "total": 107
+  },
+  "QS3qpy": {
+   "top": 31,
+   "top3": 40,
+   "total": 84
+  },
+  "QS4": {
+   "top": 5,
+   "top3": 7,
+   "total": 7
+  },
+  "QS6": {
+   "top": 10,
+   "top3": 18,
+   "total": 37
+  }
+ },
+ "conditional": {
+  "F": {
+   "All": {
+    "base": 43,
+    "hi": 93.44436573228604,
+    "hit": 37,
+    "lo": 72.73612340557432,
+    "outside": 0,
+    "pct": 86.04651162790698
+   },
+   "Dev": {
+    "base": 34,
+    "hi": 95.32862902656389,
+    "hit": 30,
+    "lo": 73.37882520370121,
+    "outside": 0,
+    "pct": 88.23529411764706
+   },
+   "E": {
+    "base": 11,
+    "hi": 98.3768247737174,
+    "hit": 10,
+    "lo": 62.26353745137963,
+    "outside": 0,
+    "pct": 90.9090909090909
+   },
+   "N": {
+    "base": 9,
+    "hi": 93.67762376877728,
+    "hit": 7,
+    "lo": 45.25833436728054,
+    "outside": 0,
+    "pct": 77.77777777777777
+   },
+   "P": {
+    "base": 22,
+    "hi": 95.25108273576373,
+    "hit": 19,
+    "lo": 66.66458812053,
+    "outside": 0,
+    "pct": 86.36363636363636
+   },
+   "T": {
+    "base": 3,
+    "hi": 100.0,
+    "hit": 3,
+    "lo": 43.84939195509823,
+    "outside": 0,
+    "pct": 100.0
+   }
+  },
+  "QS1": {
+   "All": {
+    "base": 258,
+    "hi": 12.572748608030604,
+    "hit": 22,
+    "lo": 5.698450468052039,
+    "outside": 2,
+    "pct": 8.527131782945736
+   },
+   "Dev": {
+    "base": 162,
+    "hi": 15.44090113857252,
+    "hit": 16,
+    "lo": 6.1710466477488835,
+    "outside": 1,
+    "pct": 9.876543209876543
+   },
+   "E": {
+    "base": 59,
+    "hi": 8.995937462385317,
+    "hit": 1,
+    "lo": 0.29981566929815284,
+    "outside": 0,
+    "pct": 1.694915254237288
+   },
+   "N": {
+    "base": 96,
+    "hi": 12.971104936160943,
+    "hit": 6,
+    "lo": 2.8956279687604516,
+    "outside": 1,
+    "pct": 6.25
+   },
+   "P": {
+    "base": 94,
+    "hi": 25.874741380794664,
+    "hit": 16,
+    "lo": 10.757529555085373,
+    "outside": 1,
+    "pct": 17.02127659574468
+   },
+   "T": {
+    "base": 18,
+    "hi": 17.58845505823749,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS2": {
+   "All": {
+    "base": 291,
+    "hi": 3.4804595335347104,
+    "hit": 4,
+    "lo": 0.5357986878288965,
+    "outside": 0,
+    "pct": 1.3745704467353952
+   },
+   "Dev": {
+    "base": 228,
+    "hi": 3.7964974754279277,
+    "hit": 3,
+    "lo": 0.4484697780761888,
+    "outside": 0,
+    "pct": 1.3157894736842106
+   },
+   "E": {
+    "base": 75,
+    "hi": 4.872554590470005,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "N": {
+    "base": 63,
+    "hi": 8.45872544616561,
+    "hit": 1,
+    "lo": 0.28074219075510876,
+    "outside": 0,
+    "pct": 1.5873015873015872
+   },
+   "P": {
+    "base": 131,
+    "hi": 6.5168076606848775,
+    "hit": 3,
+    "lo": 0.7818301484185438,
+    "outside": 0,
+    "pct": 2.2900763358778624
+   },
+   "T": {
+    "base": 35,
+    "hi": 9.890426758938869,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS3": {
+   "All": {
+    "base": 110,
+    "hi": 77.77023049197199,
+    "hit": 77,
+    "lo": 60.87996416446292,
+    "outside": 0,
+    "pct": 70.0
+   },
+   "Dev": {
+    "base": 79,
+    "hi": 73.07286872618222,
+    "hit": 50,
+    "lo": 52.27671409211199,
+    "outside": 0,
+    "pct": 63.29113924050633
+   },
+   "E": {
+    "base": 34,
+    "hi": 76.10003514839121,
+    "hit": 21,
+    "lo": 45.040719999382674,
+    "outside": 0,
+    "pct": 61.76470588235294
+   },
+   "N": {
+    "base": 31,
+    "hi": 94.86579883535524,
+    "hit": 27,
+    "lo": 71.14724304561464,
+    "outside": 0,
+    "pct": 87.09677419354838
+   },
+   "P": {
+    "base": 51,
+    "hi": 79.67249033221485,
+    "hit": 35,
+    "lo": 54.97274248374967,
+    "outside": 0,
+    "pct": 68.62745098039215
+   },
+   "T": {
+    "base": 1,
+    "hi": 79.34567085261071,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS3pickle": {
+   "All": {
+    "base": 59,
+    "hi": 78.31258917034755,
+    "hit": 40,
+    "lo": 55.104764939032215,
+    "outside": 0,
+    "pct": 67.79661016949153
+   },
+   "Dev": {
+    "base": 45,
+    "hi": 74.89211470165014,
+    "hit": 28,
+    "lo": 47.62967000646754,
+    "outside": 0,
+    "pct": 62.22222222222222
+   },
+   "E": {
+    "base": 13,
+    "hi": 82.2905534187632,
+    "hit": 8,
+    "lo": 35.52248097226855,
+    "outside": 0,
+    "pct": 61.53846153846154
+   },
+   "N": {
+    "base": 14,
+    "hi": 95.99069262620787,
+    "hit": 12,
+    "lo": 60.0580922361363,
+    "outside": 0,
+    "pct": 85.71428571428571
+   },
+   "P": {
+    "base": 34,
+    "hi": 80.86854867354143,
+    "hit": 23,
+    "lo": 50.84258404811939,
+    "outside": 0,
+    "pct": 67.6470588235294
+   },
+   "T": {
+    "base": 1,
+    "hi": 79.34567085261071,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS3qpy": {
+   "All": {
+    "base": 43,
+    "hi": 90.25836441989402,
+    "hit": 35,
+    "lo": 67.38270676469403,
+    "outside": 0,
+    "pct": 81.3953488372093
+   },
+   "Dev": {
+    "base": 26,
+    "hi": 86.29572447493261,
+    "hit": 19,
+    "lo": 53.91659658023868,
+    "outside": 0,
+    "pct": 73.07692307692308
+   },
+   "E": {
+    "base": 19,
+    "hi": 80.85072762372616,
+    "hit": 12,
+    "lo": 41.03915749815672,
+    "outside": 0,
+    "pct": 63.1578947368421
+   },
+   "N": {
+    "base": 17,
+    "hi": 98.95398693548358,
+    "hit": 16,
+    "lo": 73.01745479643719,
+    "outside": 0,
+    "pct": 94.11764705882354
+   },
+   "P": {
+    "base": 11,
+    "hi": 98.3768247737174,
+    "hit": 10,
+    "lo": 62.26353745137963,
+    "outside": 0,
+    "pct": 90.9090909090909
+   },
+   "T": {
+    "base": 0,
+    "hi": 0.0,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS4": {
+   "All": {
+    "base": 123,
+    "hi": 6.926077317951848,
+    "hit": 3,
+    "lo": 0.832891348479355,
+    "outside": 0,
+    "pct": 2.4390243902439024
+   },
+   "Dev": {
+    "base": 60,
+    "hi": 11.363987528925378,
+    "hit": 2,
+    "lo": 0.9189126490150246,
+    "outside": 0,
+    "pct": 3.3333333333333335
+   },
+   "E": {
+    "base": 22,
+    "hi": 14.865952572596125,
+    "hit": 0,
+    "lo": 1.3877787807814457e-15,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "N": {
+    "base": 63,
+    "hi": 8.45872544616561,
+    "hit": 1,
+    "lo": 0.28074219075510876,
+    "outside": 0,
+    "pct": 1.5873015873015872
+   },
+   "P": {
+    "base": 40,
+    "hi": 16.5041708179252,
+    "hit": 2,
+    "lo": 1.3820377146101097,
+    "outside": 0,
+    "pct": 5.0
+   },
+   "T": {
+    "base": 0,
+    "hi": 0.0,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS5": {
+   "All": {
+    "base": 258,
+    "hi": 1.467146549669724,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "Dev": {
+    "base": 162,
+    "hi": 2.3164272414159055,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "E": {
+    "base": 59,
+    "hi": 6.113147978409207,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "N": {
+    "base": 96,
+    "hi": 3.8476947484815947,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "P": {
+    "base": 94,
+    "hi": 3.926346257624569,
+    "hit": 0,
+    "lo": 3.469446951953614e-16,
+    "outside": 0,
+    "pct": 0.0
+   },
+   "T": {
+    "base": 18,
+    "hi": 17.58845505823749,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  },
+  "QS6": {
+   "All": {
+    "base": 12,
+    "hi": 98.51352905492264,
+    "hit": 11,
+    "lo": 64.61140782014047,
+    "outside": 0,
+    "pct": 91.66666666666667
+   },
+   "Dev": {
+    "base": 10,
+    "hi": 98.21242504842787,
+    "hit": 9,
+    "lo": 59.58436145024278,
+    "outside": 0,
+    "pct": 90.0
+   },
+   "E": {
+    "base": 3,
+    "hi": 100.0,
+    "hit": 3,
+    "lo": 43.84939195509823,
+    "outside": 0,
+    "pct": 100.0
+   },
+   "N": {
+    "base": 2,
+    "hi": 100.0,
+    "hit": 2,
+    "lo": 34.23719528896193,
+    "outside": 0,
+    "pct": 100.0
+   },
+   "P": {
+    "base": 9,
+    "hi": 98.01096286728695,
+    "hit": 8,
+    "lo": 56.49937852319399,
+    "outside": 0,
+    "pct": 88.88888888888889
+   },
+   "T": {
+    "base": 0,
+    "hi": 0.0,
+    "hit": 0,
+    "lo": 0.0,
+    "outside": 0,
+    "pct": 0.0
+   }
+  }
+ },
+ "copies": {
+  "copies": 4,
+  "family_repos": 5,
+  "family_tokens": 3,
+  "lists": {
+   "N": 1,
+   "dev": 4
+  },
+  "old_pins": 24,
+  "old_pins_in_family": 20,
+  "other_groups": 1,
+  "shared_tokens": 4
+ },
+ "corpus": {
+  "All": {
+   "accessible": 1938,
+   "files_indexed": 77603,
+   "head_2026": 461,
+   "head_after_sunset": 513,
+   "head_max": "2026-11-30",
+   "head_median": "2023-04-18",
+   "head_min": "2017-07-15",
+   "kloc": 5309,
+   "listed": 2085,
+   "q_docs": 2999,
+   "q_nb": 1891,
+   "q_nt": 13837,
+   "q_py": 18355,
+   "q_src": 10838,
+   "q_test": 6409,
+   "qfiles": 20246,
+   "repos_q": 791,
+   "repos_q_nt": 780,
+   "status": {
+    "empty": 1,
+    "gone": 138,
+    "ok": 1938,
+    "parent_missing": 8
+   }
+  },
+  "Dev": {
+   "accessible": 1634,
+   "files_indexed": 42942,
+   "head_2026": 251,
+   "head_after_sunset": 276,
+   "head_max": "2026-11-13",
+   "head_median": "2022-11-24",
+   "head_min": "2017-07-15",
+   "kloc": 3819,
+   "listed": 1735,
+   "q_docs": 2224,
+   "q_nb": 1590,
+   "q_nt": 9757,
+   "q_py": 12703,
+   "q_src": 7533,
+   "q_test": 4536,
+   "qfiles": 14293,
+   "repos_q": 505,
+   "repos_q_nt": 501,
+   "status": {
+    "gone": 93,
+    "ok": 1634,
+    "parent_missing": 8
+   }
+  },
+  "E": {
+   "accessible": 224,
+   "files_indexed": 16010,
+   "head_2026": 184,
+   "head_after_sunset": 197,
+   "head_max": "2026-11-13",
+   "head_median": "2026-09-29",
+   "head_min": "2024-03-10",
+   "kloc": 2077,
+   "listed": 225,
+   "q_docs": 775,
+   "q_nb": 411,
+   "q_nt": 4237,
+   "q_py": 6433,
+   "q_src": 3462,
+   "q_test": 2607,
+   "qfiles": 6844,
+   "repos_q": 205,
+   "repos_q_nt": 203,
+   "status": {
+    "gone": 1,
+    "ok": 224
+   }
+  },
+  "N": {
+   "accessible": 304,
+   "files_indexed": 34661,
+   "head_2026": 210,
+   "head_after_sunset": 237,
+   "head_max": "2026-11-30",
+   "head_median": "2026-07-20",
+   "head_min": "2020-03-17",
+   "kloc": 1490,
+   "listed": 350,
+   "q_docs": 775,
+   "q_nb": 301,
+   "q_nt": 4080,
+   "q_py": 5652,
+   "q_src": 3305,
+   "q_test": 1873,
+   "qfiles": 5953,
+   "repos_q": 286,
+   "repos_q_nt": 279,
+   "status": {
+    "empty": 1,
+    "gone": 45,
+    "ok": 304
+   }
+  },
+  "P": {
+   "accessible": 322,
+   "files_indexed": 29998,
+   "head_2026": 71,
+   "head_after_sunset": 82,
+   "head_max": "2026-11-13",
+   "head_median": "2024-05-26",
+   "head_min": "2017-07-15",
+   "kloc": 1977,
+   "listed": 339,
+   "q_docs": 1499,
+   "q_nb": 1185,
+   "q_nt": 6096,
+   "q_py": 7422,
+   "q_src": 4597,
+   "q_test": 2511,
+   "qfiles": 8607,
+   "repos_q": 281,
+   "repos_q_nt": 279,
+   "status": {
+    "gone": 17,
+    "ok": 322
+   }
+  },
+  "T": {
+   "accessible": 1112,
+   "files_indexed": 226,
+   "head_2026": 11,
+   "head_after_sunset": 14,
+   "head_max": "2026-10-29",
+   "head_median": "2022-04-20",
+   "head_min": "2018-01-26",
+   "kloc": 23,
+   "listed": 1195,
+   "q_docs": 81,
+   "q_nb": 81,
+   "q_nt": 90,
+   "q_py": 9,
+   "q_src": 9,
+   "q_test": 0,
+   "qfiles": 90,
+   "repos_q": 42,
+   "repos_q_nt": 42,
+   "status": {
+    "gone": 75,
+    "ok": 1112,
+    "parent_missing": 8
+   }
+  }
+ },
+ "decoder": {
+  "calls": 74,
+  "calls_nt": 11,
+  "repos_nt": 7
+ },
+ "deps": {
+  "N": {
+   "any_old": 34,
+   "best": {
+    "clear": 148,
+    "old": 24,
+    "recent": 22
+   },
+   "declaring": 194,
+   "held_back": 46,
+   "held_back_old": 24,
+   "held_back_recent": 22,
+   "qpy_declaring": 15,
+   "qpy_held_back": 1,
+   "qpy_held_back_old": 0,
+   "qpy_repos": 17,
+   "qpy_smell_declaring": 14,
+   "qpy_smell_held_back": 1,
+   "qpy_smell_held_back_old": 0,
+   "qpy_smell_repos": 16,
+   "repos_q": 279
+  },
+  "all": {
+   "any_old": 152,
+   "best": {
+    "clear": 423,
+    "old": 117,
+    "recent": 51
+   },
+   "declaring": 591,
+   "held_back": 168,
+   "held_back_old": 117,
+   "held_back_recent": 51,
+   "qpy_declaring": 37,
+   "qpy_held_back": 5,
+   "qpy_held_back_old": 1,
+   "qpy_repos": 43,
+   "qpy_smell_declaring": 29,
+   "qpy_smell_held_back": 5,
+   "qpy_smell_held_back_old": 1,
+   "qpy_smell_repos": 35,
+   "repos_q": 738
+  },
+  "dev": {
+   "any_old": 118,
+   "best": {
+    "clear": 275,
+    "old": 93,
+    "recent": 29
+   },
+   "declaring": 397,
+   "held_back": 122,
+   "held_back_old": 93,
+   "held_back_recent": 29,
+   "qpy_declaring": 22,
+   "qpy_held_back": 4,
+   "qpy_held_back_old": 1,
+   "qpy_repos": 26,
+   "qpy_smell_declaring": 15,
+   "qpy_smell_held_back": 4,
+   "qpy_smell_held_back_old": 1,
+   "qpy_smell_repos": 19,
+   "repos_q": 459
+  },
+  "manifests_parsed": 1982,
+  "spec_shapes": {
+   "capped": 215,
+   "exact": 317,
+   "floating": 183,
+   "lower_bound": 256
+  }
+ },
+ "detect_secrets": {
+  "files": 179,
+  "hits": 324,
+  "types": {
+   "Base64 High Entropy String": 96,
+   "Basic Auth Credentials": 4,
+   "Hex High Entropy String": 130,
+   "IBM Cloud IAM Key": 21,
+   "Secret Keyword": 73
+  },
+  "version": "1.5.0"
+ },
+ "ds_other": {
+  "groups": {
+   "digest or identifier": 67,
+   "encoded data": 65,
+   "keyword and high-entropy value": 10,
+   "keyword and placeholder": 71,
+   "other": 18,
+   "rejected finding": 2
+  },
+  "keyword_high_entropy_nt": 3,
+  "total": 233
+ },
+ "files_all": {
+  "code": 77603,
+  "indexed": 79268,
+  "manifests": 1665,
+  "parse": {
+   "fail": 328,
+   "nonpython": 2,
+   "ok": 77145,
+   "partial": 128
+  },
+  "unique_q_blobs": 18611
+ },
+ "funnel": {
+  "N": {
+   "already_on_P_or_E": 102,
+   "candidates_found": 9567,
+   "distinct_repositories": 452,
+   "index_date": "2026-11-30",
+   "index_projects": 953392,
+   "last_serial": 44372336,
+   "name_candidates": 9826,
+   "new": 350,
+   "new_first_upload_2026": 167,
+   "new_first_upload_after_2024_10_15": 246,
+   "new_first_upload_after_2025_07_01": 210,
+   "new_qiskit_only_as_extra": 103,
+   "unconditional": 504,
+   "with_github_link": 484,
+   "with_qiskit_requirement": 660
+  },
+  "P": {
+   "categories": {
+    "": 18,
+    "Algorithm Implementation": 72,
+    "Benchmarking Tools": 11,
+    "Circuit Optimization": 26,
+    "Compiler/Transpiler": 11,
+    "Education/Tutorials": 61,
+    "Quantum Chemistry": 12,
+    "Quantum Machine Learning": 42,
+    "Quantum Simulation": 19,
+    "SDK/API": 67
+   },
+   "dataset_repositories": 24106,
+   "dataset_rows": 24122,
+   "newest_created": "2024-10-15",
+   "non_fork": 952,
+   "non_fork_with_qiskit_package": 339
+  },
+  "T": {
+   "forks_with_qiskit_package": 8491,
+   "of_these_education": 1195
+  }
+ },
+ "installs": {
+  "N": {
+   "cmds": 39,
+   "files": 34,
+   "floating": 32,
+   "floating_repos": 8,
+   "head_after_advisory": 5,
+   "pin_class": {
+    "old": 5
+   },
+   "pin_class_repos": {
+    "dos_only": 0,
+    "old": 2,
+    "recent": 0
+   },
+   "pin_repos": 2,
+   "pin_same_file_qpy": 0,
+   "pin_uniq": 5,
+   "pin_versions": {
+    "0.32.1": 4,
+    "1.0.2": 1
+   },
+   "pins": 5,
+   "repos": 10,
+   "sdk_pins": 5,
+   "sdk_pins_clear": 0
+  },
+  "all": {
+   "cmds": 218,
+   "files": 179,
+   "floating": 170,
+   "floating_repos": 38,
+   "head_after_advisory": 10,
+   "pin_class": {
+    "old": 24,
+    "recent": 13
+   },
+   "pin_class_repos": {
+    "dos_only": 0,
+    "old": 8,
+    "recent": 3
+   },
+   "pin_repos": 11,
+   "pin_same_file_qpy": 0,
+   "pin_uniq": 21,
+   "pin_versions": {
+    "0.32.1": 20,
+    "0.35.0": 2,
+    "0.36.2": 1,
+    "1.0.2": 1,
+    "2.2.3": 1,
+    "2.3.1": 10,
+    "2.4.1": 2
+   },
+   "pins": 37,
+   "repos": 44,
+   "sdk_pins": 45,
+   "sdk_pins_clear": 8
+  },
+  "dev": {
+   "cmds": 179,
+   "files": 145,
+   "floating": 138,
+   "floating_repos": 30,
+   "head_after_advisory": 5,
+   "pin_class": {
+    "old": 19,
+    "recent": 13
+   },
+   "pin_class_repos": {
+    "dos_only": 0,
+    "old": 6,
+    "recent": 3
+   },
+   "pin_repos": 9,
+   "pin_same_file_qpy": 0,
+   "pin_uniq": 20,
+   "pin_versions": {
+    "0.32.1": 16,
+    "0.35.0": 2,
+    "0.36.2": 1,
+    "2.2.3": 1,
+    "2.3.1": 10,
+    "2.4.1": 2
+   },
+   "pins": 32,
+   "repos": 34,
+   "sdk_pins": 40,
+   "sdk_pins_clear": 8
+  }
+ },
+ "lintq": {
+  "corpus": 7568,
+  "programs": 151,
+  "warnings": 153,
+  "writers": 453,
+  "writers_flagged": 145
+ },
+ "loaders": {
+  "N": {
+   "by_loader": {
+    "numpy": {
+     "calls": 5,
+     "origin": {
+      "caller": 5
+     },
+     "repos": 1,
+     "smell": 5,
+     "smell_repos": 1
+    },
+    "pickle": {
+     "calls": 61,
+     "origin": {
+      "caller": 48,
+      "literal": 4,
+      "unresolved": 9
+     },
+     "repos": 14,
+     "smell": 48,
+     "smell_repos": 12
+    },
+    "qpy": {
+     "calls": 37,
+     "origin": {
+      "caller": 28,
+      "literal": 2,
+      "memory": 1,
+      "unresolved": 6
+     },
+     "repos": 17,
+     "smell": 28,
+     "smell_repos": 16
+    },
+    "torch": {
+     "calls": 9,
+     "origin": {
+      "caller": 1,
+      "literal": 6,
+      "unresolved": 2
+     },
+     "repos": 5,
+     "smell": 1,
+     "smell_repos": 1
+    },
+    "yaml": {
+     "calls": 0,
+     "origin": {},
+     "repos": 0,
+     "smell": 0,
+     "smell_repos": 0
+    }
+   },
+   "calls": 112,
+   "origin": {
+    "caller": 82,
+    "literal": 12,
+    "memory": 1,
+    "unresolved": 17
+   },
+   "repos": 31,
+   "smell_by_kind": {
+    "py": 82
+   },
+   "smell_by_role": {
+    "docs": 5,
+    "src": 77
+   },
+   "smell_src_repos": 26
+  },
+  "all": {
+   "by_loader": {
+    "numpy": {
+     "calls": 42,
+     "origin": {
+      "caller": 21,
+      "literal": 14,
+      "unresolved": 7
+     },
+     "repos": 14,
+     "smell": 21,
+     "smell_repos": 8
+    },
+    "pickle": {
+     "calls": 214,
+     "origin": {
+      "caller": 107,
+      "literal": 62,
+      "memory": 2,
+      "unresolved": 43
+     },
+     "repos": 59,
+     "smell": 107,
+     "smell_repos": 40
+    },
+    "qpy": {
+     "calls": 118,
+     "origin": {
+      "caller": 84,
+      "literal": 21,
+      "memory": 3,
+      "unresolved": 10
+     },
+     "repos": 43,
+     "smell": 84,
+     "smell_repos": 35
+    },
+    "torch": {
+     "calls": 40,
+     "origin": {
+      "caller": 6,
+      "literal": 32,
+      "unresolved": 2
+     },
+     "repos": 14,
+     "smell": 6,
+     "smell_repos": 5
+    },
+    "yaml": {
+     "calls": 5,
+     "origin": {
+      "caller": 5
+     },
+     "repos": 2,
+     "smell": 5,
+     "smell_repos": 2
+    }
+   },
+   "calls": 419,
+   "origin": {
+    "caller": 223,
+    "literal": 129,
+    "memory": 5,
+    "unresolved": 62
+   },
+   "repos": 110,
+   "smell_by_kind": {
+    "py": 223
+   },
+   "smell_by_role": {
+    "docs": 17,
+    "src": 206
+   },
+   "smell_src_repos": 73
+  },
+  "dev": {
+   "by_loader": {
+    "numpy": {
+     "calls": 37,
+     "origin": {
+      "caller": 16,
+      "literal": 14,
+      "unresolved": 7
+     },
+     "repos": 13,
+     "smell": 16,
+     "smell_repos": 7
+    },
+    "pickle": {
+     "calls": 153,
+     "origin": {
+      "caller": 59,
+      "literal": 58,
+      "memory": 2,
+      "unresolved": 34
+     },
+     "repos": 45,
+     "smell": 59,
+     "smell_repos": 28
+    },
+    "qpy": {
+     "calls": 81,
+     "origin": {
+      "caller": 56,
+      "literal": 19,
+      "memory": 2,
+      "unresolved": 4
+     },
+     "repos": 26,
+     "smell": 56,
+     "smell_repos": 19
+    },
+    "torch": {
+     "calls": 31,
+     "origin": {
+      "caller": 5,
+      "literal": 26
+     },
+     "repos": 9,
+     "smell": 5,
+     "smell_repos": 4
+    },
+    "yaml": {
+     "calls": 5,
+     "origin": {
+      "caller": 5
+     },
+     "repos": 2,
+     "smell": 5,
+     "smell_repos": 2
+    }
+   },
+   "calls": 307,
+   "origin": {
+    "caller": 141,
+    "literal": 117,
+    "memory": 4,
+    "unresolved": 45
+   },
+   "repos": 79,
+   "smell_by_kind": {
+    "py": 141
+   },
+   "smell_by_role": {
+    "docs": 12,
+    "src": 129
+   },
+   "smell_src_repos": 47
+  }
+ },
+ "loaders_test": {
+  "calls": 380,
+  "origin": {
+   "caller": 22,
+   "literal": 24,
+   "memory": 302,
+   "unresolved": 32
+  }
+ },
+ "newest_release": "2.6.2",
+ "notebooks_with_output": {
+  "files": 1592,
+  "notebooks": 1857
+ },
+ "org": {
+  "nt_smell_occ": 21,
+  "nt_smell_repos": 10,
+  "repos": 48,
+  "repos_nt": 47,
+  "sdk_nt": 4,
+  "sdk_nt_smell": 3,
+  "sdk_test": 257
+ },
+ "overlap_PE": 24,
+ "placeholder_sites": {
+  "docs:ipynb": 37,
+  "docs:py": 16,
+  "src:py": 16,
+  "test:py": 232
+ },
+ "placeholder_sites_nt": {
+  "docs": 16,
+  "nb": 37,
+  "src": 16
+ },
+ "prevalence": {
+  "Any": {
+   "all": {
+    "files": 313,
+    "nb": 108,
+    "occ": 480,
+    "repos": 113,
+    "uniq": 422
+   },
+   "all_All": {
+    "files": 313,
+    "nb": 108,
+    "occ": 480,
+    "repos": 113,
+    "uniq": 422
+   },
+   "all_Dev": {
+    "files": 203,
+    "nb": 86,
+    "occ": 308,
+    "repos": 73,
+    "uniq": 278
+   },
+   "all_E": {
+    "files": 81,
+    "nb": 26,
+    "occ": 111,
+    "repos": 26,
+    "uniq": 104
+   },
+   "all_N": {
+    "files": 110,
+    "nb": 22,
+    "occ": 172,
+    "repos": 40,
+    "uniq": 170
+   },
+   "all_P": {
+    "files": 140,
+    "nb": 76,
+    "occ": 224,
+    "repos": 54,
+    "uniq": 201
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 281,
+    "nb": 107,
+    "occ": 368,
+    "repos": 103,
+    "uniq": 310
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 281,
+    "hi": 15.762375073931413,
+    "lo": 11.008543948483322,
+    "nb": 107,
+    "occ": 368,
+    "pct": 13.205128205128204,
+    "repos": 103,
+    "uniq": 310
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 182,
+    "hi": 17.28293657490334,
+    "lo": 11.209485602666813,
+    "nb": 85,
+    "occ": 239,
+    "pct": 13.972055888223553,
+    "repos": 70,
+    "uniq": 209
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 73,
+    "hi": 16.42713060046053,
+    "lo": 7.669376098385349,
+    "nb": 26,
+    "occ": 96,
+    "pct": 11.330049261083744,
+    "repos": 23,
+    "uniq": 89
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 99,
+    "hi": 16.14556947031662,
+    "lo": 8.54726213578375,
+    "nb": 22,
+    "occ": 129,
+    "pct": 11.827956989247312,
+    "repos": 33,
+    "uniq": 127
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 126,
+    "hi": 24.394191524793882,
+    "lo": 15.147940891371201,
+    "nb": 75,
+    "occ": 169,
+    "pct": 19.35483870967742,
+    "repos": 54,
+    "uniq": 146
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 265,
+    "nb": 106,
+    "occ": 347,
+    "repos": 93,
+    "uniq": 297
+   },
+   "test": {
+    "files": 32,
+    "nb": 1,
+    "occ": 112,
+    "repos": 18,
+    "uniq": 112
+   }
+  },
+  "AnyAll": {
+   "all": {
+    "files": 629,
+    "nb": 376,
+    "occ": 1204,
+    "repos": 185,
+    "uniq": 1125
+   },
+   "all_All": {
+    "files": 629,
+    "nb": 376,
+    "occ": 1204,
+    "repos": 185,
+    "uniq": 1125
+   },
+   "all_Dev": {
+    "files": 460,
+    "nb": 326,
+    "occ": 938,
+    "repos": 129,
+    "uniq": 896
+   },
+   "all_E": {
+    "files": 209,
+    "nb": 90,
+    "occ": 301,
+    "repos": 56,
+    "uniq": 294
+   },
+   "all_N": {
+    "files": 169,
+    "nb": 50,
+    "occ": 266,
+    "repos": 56,
+    "uniq": 264
+   },
+   "all_P": {
+    "files": 266,
+    "nb": 255,
+    "occ": 669,
+    "repos": 76,
+    "uniq": 636
+   },
+   "all_T": {
+    "files": 5,
+    "nb": 7,
+    "occ": 7,
+    "repos": 4,
+    "uniq": 7
+   },
+   "nt": {
+    "files": 492,
+    "nb": 374,
+    "occ": 733,
+    "repos": 154,
+    "uniq": 658
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 492,
+    "hi": 22.68254827235913,
+    "lo": 17.101203955131727,
+    "nb": 374,
+    "occ": 733,
+    "pct": 19.743589743589745,
+    "repos": 154,
+    "uniq": 658
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 355,
+    "hi": 26.624887807561805,
+    "lo": 19.298744476307032,
+    "nb": 325,
+    "occ": 543,
+    "pct": 22.75449101796407,
+    "repos": 114,
+    "uniq": 503
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 158,
+    "hi": 26.781304724535794,
+    "lo": 15.686748123634006,
+    "nb": 90,
+    "occ": 210,
+    "pct": 20.689655172413794,
+    "repos": 42,
+    "uniq": 203
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 137,
+    "hi": 18.934142815459456,
+    "lo": 10.70845572732915,
+    "nb": 49,
+    "occ": 190,
+    "pct": 14.336917562724015,
+    "repos": 40,
+    "uniq": 188
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 211,
+    "hi": 32.37209983366386,
+    "lo": 22.01933339256593,
+    "nb": 254,
+    "occ": 364,
+    "pct": 26.881720430107528,
+    "repos": 75,
+    "uniq": 331
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 5,
+    "hi": 22.06539522505333,
+    "lo": 3.7661638828312096,
+    "nb": 7,
+    "occ": 7,
+    "pct": 9.523809523809524,
+    "repos": 4,
+    "uniq": 7
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 473,
+    "nb": 372,
+    "occ": 709,
+    "repos": 144,
+    "uniq": 642
+   },
+   "test": {
+    "files": 137,
+    "nb": 2,
+    "occ": 471,
+    "repos": 47,
+    "uniq": 467
+   }
+  },
+  "AnyNoFloat": {
+   "all": {
+    "files": 535,
+    "nb": 216,
+    "occ": 1034,
+    "repos": 162,
+    "uniq": 961
+   },
+   "all_All": {
+    "files": 535,
+    "nb": 216,
+    "occ": 1034,
+    "repos": 162,
+    "uniq": 961
+   },
+   "all_Dev": {
+    "files": 391,
+    "nb": 188,
+    "occ": 800,
+    "repos": 111,
+    "uniq": 762
+   },
+   "all_E": {
+    "files": 169,
+    "nb": 37,
+    "occ": 248,
+    "repos": 49,
+    "uniq": 241
+   },
+   "all_N": {
+    "files": 144,
+    "nb": 28,
+    "occ": 234,
+    "repos": 51,
+    "uniq": 232
+   },
+   "all_P": {
+    "files": 240,
+    "nb": 172,
+    "occ": 586,
+    "repos": 68,
+    "uniq": 557
+   },
+   "all_T": {
+    "files": 1,
+    "nb": 1,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt": {
+    "files": 399,
+    "nb": 215,
+    "occ": 564,
+    "repos": 132,
+    "uniq": 495
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 399,
+    "hi": 19.71514206795892,
+    "lo": 14.45523112989126,
+    "nb": 215,
+    "occ": 564,
+    "pct": 16.923076923076923,
+    "repos": 132,
+    "uniq": 495
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 286,
+    "hi": 22.837589732577147,
+    "lo": 15.955092962351324,
+    "nb": 187,
+    "occ": 405,
+    "pct": 19.161676646706585,
+    "repos": 96,
+    "uniq": 369
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 118,
+    "hi": 23.03351881174632,
+    "lo": 12.66606966561994,
+    "nb": 37,
+    "occ": 157,
+    "pct": 17.24137931034483,
+    "repos": 35,
+    "uniq": 150
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 113,
+    "hi": 17.346356691614755,
+    "lo": 9.467803601637714,
+    "nb": 28,
+    "occ": 159,
+    "pct": 12.903225806451612,
+    "repos": 36,
+    "uniq": 157
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 185,
+    "hi": 29.358125119991556,
+    "lo": 19.376431607165966,
+    "nb": 171,
+    "occ": 281,
+    "pct": 24.014336917562723,
+    "repos": 67,
+    "uniq": 252
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 1,
+    "hi": 12.321481165248253,
+    "lo": 0.421529549910029,
+    "nb": 1,
+    "occ": 1,
+    "pct": 2.380952380952381,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 381,
+    "nb": 214,
+    "occ": 541,
+    "repos": 122,
+    "uniq": 480
+   },
+   "test": {
+    "files": 136,
+    "nb": 1,
+    "occ": 470,
+    "repos": 46,
+    "uniq": 466
+   }
+  },
+  "AnyQ": {
+   "all": {
+    "files": 209,
+    "nb": 108,
+    "occ": 336,
+    "repos": 79,
+    "uniq": 295
+   },
+   "all_All": {
+    "files": 209,
+    "nb": 108,
+    "occ": 336,
+    "repos": 79,
+    "uniq": 295
+   },
+   "all_Dev": {
+    "files": 134,
+    "nb": 86,
+    "occ": 218,
+    "repos": 48,
+    "uniq": 193
+   },
+   "all_E": {
+    "files": 64,
+    "nb": 26,
+    "occ": 86,
+    "repos": 18,
+    "uniq": 79
+   },
+   "all_N": {
+    "files": 75,
+    "nb": 22,
+    "occ": 118,
+    "repos": 31,
+    "uniq": 116
+   },
+   "all_P": {
+    "files": 84,
+    "nb": 76,
+    "occ": 152,
+    "repos": 35,
+    "uniq": 134
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 182,
+    "nb": 107,
+    "occ": 229,
+    "repos": 67,
+    "uniq": 188
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 182,
+    "hi": 10.764851275398309,
+    "lo": 6.820538425786217,
+    "nb": 107,
+    "occ": 229,
+    "pct": 8.58974358974359,
+    "repos": 67,
+    "uniq": 188
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 118,
+    "hi": 11.361714489245472,
+    "lo": 6.43428330491412,
+    "nb": 85,
+    "occ": 154,
+    "pct": 8.582834331337326,
+    "repos": 43,
+    "uniq": 129
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 56,
+    "hi": 11.832393421988495,
+    "lo": 4.528725424510468,
+    "nb": 26,
+    "occ": 71,
+    "pct": 7.389162561576355,
+    "repos": 15,
+    "uniq": 64
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 64,
+    "hi": 12.480246941833393,
+    "lo": 5.848598602810675,
+    "nb": 22,
+    "occ": 75,
+    "pct": 8.602150537634408,
+    "repos": 24,
+    "uniq": 73
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 75,
+    "hi": 16.14556947031662,
+    "lo": 8.54726213578375,
+    "nb": 75,
+    "occ": 102,
+    "pct": 11.827956989247312,
+    "repos": 33,
+    "uniq": 84
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 173,
+    "nb": 106,
+    "occ": 216,
+    "repos": 58,
+    "uniq": 177
+   },
+   "test": {
+    "files": 27,
+    "nb": 1,
+    "occ": 107,
+    "repos": 17,
+    "uniq": 107
+   }
+  },
+  "F": {
+   "all": {
+    "files": 133,
+    "nb": 160,
+    "occ": 170,
+    "repos": 38,
+    "uniq": 164
+   },
+   "all_All": {
+    "files": 133,
+    "nb": 160,
+    "occ": 170,
+    "repos": 38,
+    "uniq": 164
+   },
+   "all_Dev": {
+    "files": 105,
+    "nb": 138,
+    "occ": 138,
+    "repos": 30,
+    "uniq": 134
+   },
+   "all_E": {
+    "files": 43,
+    "nb": 53,
+    "occ": 53,
+    "repos": 10,
+    "uniq": 53
+   },
+   "all_N": {
+    "files": 28,
+    "nb": 22,
+    "occ": 32,
+    "repos": 8,
+    "uniq": 32
+   },
+   "all_P": {
+    "files": 62,
+    "nb": 83,
+    "occ": 83,
+    "repos": 19,
+    "uniq": 79
+   },
+   "all_T": {
+    "files": 4,
+    "nb": 6,
+    "occ": 6,
+    "repos": 3,
+    "uniq": 6
+   },
+   "nt": {
+    "files": 132,
+    "nb": 159,
+    "occ": 169,
+    "repos": 37,
+    "uniq": 163
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 132,
+    "hi": 6.469965369093128,
+    "lo": 3.4608165643995576,
+    "nb": 159,
+    "occ": 169,
+    "pct": 4.743589743589744,
+    "repos": 37,
+    "uniq": 163
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 105,
+    "hi": 8.41957647647576,
+    "lo": 4.226291059004675,
+    "nb": 138,
+    "occ": 138,
+    "pct": 5.9880239520958085,
+    "repos": 30,
+    "uniq": 134
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 43,
+    "hi": 8.829063752741936,
+    "lo": 2.697437686040204,
+    "nb": 53,
+    "occ": 53,
+    "pct": 4.926108374384237,
+    "repos": 10,
+    "uniq": 53
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 27,
+    "hi": 5.087454004222894,
+    "lo": 1.2205289798925958,
+    "nb": 21,
+    "occ": 31,
+    "pct": 2.5089605734767026,
+    "repos": 7,
+    "uniq": 31
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 62,
+    "hi": 10.390596184159177,
+    "lo": 4.40270154856472,
+    "nb": 83,
+    "occ": 83,
+    "pct": 6.810035842293907,
+    "repos": 19,
+    "uniq": 79
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 4,
+    "hi": 19.009713288525166,
+    "lo": 2.458996355117286,
+    "nb": 6,
+    "occ": 6,
+    "pct": 7.142857142857143,
+    "repos": 3,
+    "uniq": 6
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 131,
+    "nb": 158,
+    "occ": 168,
+    "repos": 36,
+    "uniq": 162
+   },
+   "test": {
+    "files": 1,
+    "nb": 1,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   }
+  },
+  "L": {
+   "all": {
+    "files": 421,
+    "nb": 108,
+    "occ": 799,
+    "repos": 136,
+    "uniq": 759
+   },
+   "all_All": {
+    "files": 421,
+    "nb": 108,
+    "occ": 799,
+    "repos": 136,
+    "uniq": 759
+   },
+   "all_Dev": {
+    "files": 323,
+    "nb": 102,
+    "occ": 654,
+    "repos": 94,
+    "uniq": 637
+   },
+   "all_E": {
+    "files": 151,
+    "nb": 11,
+    "occ": 221,
+    "repos": 48,
+    "uniq": 219
+   },
+   "all_N": {
+    "files": 98,
+    "nb": 6,
+    "occ": 145,
+    "repos": 42,
+    "uniq": 144
+   },
+   "all_P": {
+    "files": 182,
+    "nb": 96,
+    "occ": 450,
+    "repos": 52,
+    "uniq": 437
+   },
+   "all_T": {
+    "files": 1,
+    "nb": 1,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt": {
+    "files": 300,
+    "nb": 108,
+    "occ": 419,
+    "repos": 110,
+    "uniq": 383
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 300,
+    "hi": 16.721422581750097,
+    "lo": 11.8355715864594,
+    "nb": 108,
+    "occ": 419,
+    "pct": 14.102564102564102,
+    "repos": 110,
+    "uniq": 383
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 224,
+    "hi": 19.2187487136886,
+    "lo": 12.839148258351738,
+    "nb": 102,
+    "occ": 307,
+    "pct": 15.768463073852296,
+    "repos": 79,
+    "uniq": 292
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 101,
+    "hi": 22.49256762034256,
+    "lo": 12.24009737548033,
+    "nb": 11,
+    "occ": 131,
+    "pct": 16.748768472906406,
+    "repos": 34,
+    "uniq": 129
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 76,
+    "hi": 15.339775072537144,
+    "lo": 7.93883740879516,
+    "nb": 6,
+    "occ": 112,
+    "pct": 11.11111111111111,
+    "repos": 31,
+    "uniq": 111
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 133,
+    "hi": 23.235315335152624,
+    "lo": 14.185488393860362,
+    "nb": 96,
+    "occ": 193,
+    "pct": 18.27956989247312,
+    "repos": 51,
+    "uniq": 180
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 1,
+    "hi": 12.321481165248253,
+    "lo": 0.421529549910029,
+    "nb": 1,
+    "occ": 1,
+    "pct": 2.380952380952381,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 283,
+    "nb": 108,
+    "occ": 397,
+    "repos": 100,
+    "uniq": 369
+   },
+   "test": {
+    "files": 121,
+    "nb": 0,
+    "occ": 380,
+    "repos": 39,
+    "uniq": 376
+   }
+  },
+  "Lother": {
+   "all": {
+    "files": 59,
+    "nb": 49,
+    "occ": 91,
+    "repos": 27,
+    "uniq": 77
+   },
+   "all_All": {
+    "files": 59,
+    "nb": 49,
+    "occ": 91,
+    "repos": 27,
+    "uniq": 77
+   },
+   "all_Dev": {
+    "files": 48,
+    "nb": 43,
+    "occ": 77,
+    "repos": 22,
+    "uniq": 73
+   },
+   "all_E": {
+    "files": 9,
+    "nb": 7,
+    "occ": 18,
+    "repos": 7,
+    "uniq": 18
+   },
+   "all_N": {
+    "files": 11,
+    "nb": 6,
+    "occ": 14,
+    "repos": 5,
+    "uniq": 14
+   },
+   "all_P": {
+    "files": 42,
+    "nb": 42,
+    "occ": 65,
+    "repos": 16,
+    "uniq": 61
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 55,
+    "nb": 49,
+    "occ": 87,
+    "repos": 27,
+    "uniq": 73
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 55,
+    "hi": 4.989543881639747,
+    "lo": 2.389702129288993,
+    "nb": 49,
+    "occ": 87,
+    "pct": 3.4615384615384617,
+    "repos": 27,
+    "uniq": 73
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 44,
+    "hi": 6.559053490857855,
+    "lo": 2.917503116204637,
+    "nb": 43,
+    "occ": 73,
+    "pct": 4.391217564870259,
+    "repos": 22,
+    "uniq": 69
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 9,
+    "hi": 6.945552838807084,
+    "lo": 1.6801781553449615,
+    "nb": 7,
+    "occ": 18,
+    "pct": 3.4482758620689653,
+    "repos": 7,
+    "uniq": 18
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 11,
+    "hi": 4.125922603050386,
+    "lo": 0.7678412562970357,
+    "nb": 6,
+    "occ": 14,
+    "pct": 1.7921146953405018,
+    "repos": 5,
+    "uniq": 14
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 38,
+    "hi": 9.111562131338477,
+    "lo": 3.5604069142333197,
+    "nb": 42,
+    "occ": 61,
+    "pct": 5.734767025089606,
+    "repos": 16,
+    "uniq": 57
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 48,
+    "nb": 49,
+    "occ": 80,
+    "repos": 25,
+    "uniq": 72
+   },
+   "test": {
+    "files": 4,
+    "nb": 0,
+    "occ": 4,
+    "repos": 1,
+    "uniq": 4
+   }
+  },
+  "Lpickle": {
+   "all": {
+    "files": 213,
+    "nb": 54,
+    "occ": 333,
+    "repos": 83,
+    "uniq": 316
+   },
+   "all_All": {
+    "files": 213,
+    "nb": 54,
+    "occ": 333,
+    "repos": 83,
+    "uniq": 316
+   },
+   "all_Dev": {
+    "files": 165,
+    "nb": 54,
+    "occ": 246,
+    "repos": 58,
+    "uniq": 237
+   },
+   "all_E": {
+    "files": 60,
+    "nb": 0,
+    "occ": 84,
+    "repos": 25,
+    "uniq": 84
+   },
+   "all_N": {
+    "files": 48,
+    "nb": 0,
+    "occ": 87,
+    "repos": 25,
+    "uniq": 87
+   },
+   "all_P": {
+    "files": 108,
+    "nb": 53,
+    "occ": 169,
+    "repos": 35,
+    "uniq": 162
+   },
+   "all_T": {
+    "files": 1,
+    "nb": 1,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt": {
+    "files": 146,
+    "nb": 54,
+    "occ": 214,
+    "repos": 59,
+    "uniq": 200
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 146,
+    "hi": 9.634874281176788,
+    "lo": 5.909286681956577,
+    "nb": 54,
+    "occ": 214,
+    "pct": 7.564102564102564,
+    "repos": 59,
+    "uniq": 200
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 115,
+    "hi": 11.807806474069432,
+    "lo": 6.780519052194645,
+    "nb": 54,
+    "occ": 153,
+    "pct": 8.982035928143713,
+    "repos": 45,
+    "uniq": 146
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 36,
+    "hi": 10.646966421575376,
+    "lo": 3.780305461836859,
+    "nb": 0,
+    "occ": 44,
+    "pct": 6.403940886699507,
+    "repos": 13,
+    "uniq": 44
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 31,
+    "hi": 8.245493605856414,
+    "lo": 3.012256314947314,
+    "nb": 0,
+    "occ": 61,
+    "pct": 5.017921146953405,
+    "repos": 14,
+    "uniq": 61
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 82,
+    "hi": 16.54684653908577,
+    "lo": 8.853094629398637,
+    "nb": 53,
+    "occ": 116,
+    "pct": 12.186379928315413,
+    "repos": 34,
+    "uniq": 109
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 1,
+    "hi": 12.321481165248253,
+    "lo": 0.421529549910029,
+    "nb": 1,
+    "occ": 1,
+    "pct": 2.380952380952381,
+    "repos": 1,
+    "uniq": 1
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 145,
+    "nb": 54,
+    "occ": 212,
+    "repos": 58,
+    "uniq": 198
+   },
+   "test": {
+    "files": 67,
+    "nb": 0,
+    "occ": 119,
+    "repos": 27,
+    "uniq": 116
+   }
+  },
+  "Lqpy": {
+   "all": {
+    "files": 157,
+    "nb": 5,
+    "occ": 375,
+    "repos": 54,
+    "uniq": 366
+   },
+   "all_All": {
+    "files": 157,
+    "nb": 5,
+    "occ": 375,
+    "repos": 54,
+    "uniq": 366
+   },
+   "all_Dev": {
+    "files": 117,
+    "nb": 5,
+    "occ": 331,
+    "repos": 33,
+    "uniq": 327
+   },
+   "all_E": {
+    "files": 85,
+    "nb": 4,
+    "occ": 119,
+    "repos": 25,
+    "uniq": 117
+   },
+   "all_N": {
+    "files": 40,
+    "nb": 0,
+    "occ": 44,
+    "repos": 21,
+    "uniq": 43
+   },
+   "all_P": {
+    "files": 36,
+    "nb": 1,
+    "occ": 216,
+    "repos": 12,
+    "uniq": 214
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 105,
+    "nb": 5,
+    "occ": 118,
+    "repos": 43,
+    "uniq": 110
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 105,
+    "hi": 7.343433097733272,
+    "lo": 4.118270389297781,
+    "nb": 5,
+    "occ": 118,
+    "pct": 5.512820512820513,
+    "repos": 43,
+    "uniq": 110
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 71,
+    "hi": 7.495391067662756,
+    "lo": 3.5658210036087072,
+    "nb": 5,
+    "occ": 81,
+    "pct": 5.189620758483034,
+    "repos": 26,
+    "uniq": 77
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 59,
+    "hi": 14.154950975647928,
+    "lo": 6.073861797024491,
+    "nb": 4,
+    "occ": 69,
+    "pct": 9.35960591133005,
+    "repos": 19,
+    "uniq": 67
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 34,
+    "hi": 9.540370155203467,
+    "lo": 3.8387084527523605,
+    "nb": 0,
+    "occ": 37,
+    "pct": 6.093189964157706,
+    "repos": 17,
+    "uniq": 36
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 16,
+    "hi": 6.92090457063983,
+    "lo": 2.215516663011796,
+    "nb": 1,
+    "occ": 16,
+    "pct": 3.942652329749104,
+    "repos": 11,
+    "uniq": 14
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 96,
+    "nb": 5,
+    "occ": 105,
+    "repos": 34,
+    "uniq": 99
+   },
+   "test": {
+    "files": 52,
+    "nb": 0,
+    "occ": 257,
+    "repos": 18,
+    "uniq": 256
+   }
+  },
+  "QS1": {
+   "all": {
+    "files": 85,
+    "nb": 63,
+    "occ": 96,
+    "repos": 25,
+    "uniq": 79
+   },
+   "all_All": {
+    "files": 85,
+    "nb": 63,
+    "occ": 96,
+    "repos": 25,
+    "uniq": 79
+   },
+   "all_Dev": {
+    "files": 52,
+    "nb": 49,
+    "occ": 60,
+    "repos": 17,
+    "uniq": 51
+   },
+   "all_E": {
+    "files": 8,
+    "nb": 11,
+    "occ": 11,
+    "repos": 1,
+    "uniq": 11
+   },
+   "all_N": {
+    "files": 33,
+    "nb": 14,
+    "occ": 36,
+    "repos": 8,
+    "uniq": 35
+   },
+   "all_P": {
+    "files": 52,
+    "nb": 49,
+    "occ": 60,
+    "repos": 17,
+    "uniq": 51
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 83,
+    "nb": 62,
+    "occ": 94,
+    "repos": 24,
+    "uniq": 77
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 83,
+    "hi": 4.537535971920844,
+    "lo": 2.0762492622387114,
+    "nb": 62,
+    "occ": 94,
+    "pct": 3.076923076923077,
+    "repos": 24,
+    "uniq": 77
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 51,
+    "hi": 5.366582994957227,
+    "lo": 2.1291542818440514,
+    "nb": 48,
+    "occ": 59,
+    "pct": 3.3932135728542914,
+    "repos": 17,
+    "uniq": 50
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 8,
+    "hi": 2.737181443648894,
+    "lo": 0.08700866124296512,
+    "nb": 11,
+    "occ": 11,
+    "pct": 0.49261083743842365,
+    "repos": 1,
+    "uniq": 11
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 32,
+    "hi": 5.087454004222894,
+    "lo": 1.2205289798925958,
+    "nb": 14,
+    "occ": 35,
+    "pct": 2.5089605734767026,
+    "repos": 7,
+    "uniq": 34
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 51,
+    "hi": 9.540370155203467,
+    "lo": 3.8387084527523605,
+    "nb": 48,
+    "occ": 59,
+    "pct": 6.093189964157706,
+    "repos": 17,
+    "uniq": 50
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 83,
+    "nb": 62,
+    "occ": 94,
+    "repos": 24,
+    "uniq": 77
+   },
+   "test": {
+    "files": 2,
+    "nb": 1,
+    "occ": 2,
+    "repos": 2,
+    "uniq": 2
+   }
+  },
+  "QS2": {
+   "all": {
+    "files": 5,
+    "nb": 7,
+    "occ": 7,
+    "repos": 4,
+    "uniq": 7
+   },
+   "all_All": {
+    "files": 5,
+    "nb": 7,
+    "occ": 7,
+    "repos": 4,
+    "uniq": 7
+   },
+   "all_Dev": {
+    "files": 4,
+    "nb": 5,
+    "occ": 5,
+    "repos": 3,
+    "uniq": 5
+   },
+   "all_E": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "all_N": {
+    "files": 1,
+    "nb": 2,
+    "occ": 2,
+    "repos": 1,
+    "uniq": 2
+   },
+   "all_P": {
+    "files": 4,
+    "nb": 5,
+    "occ": 5,
+    "repos": 3,
+    "uniq": 5
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 5,
+    "nb": 7,
+    "occ": 7,
+    "repos": 4,
+    "uniq": 7
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 5,
+    "hi": 1.3111154046518407,
+    "lo": 0.19959798437982085,
+    "nb": 7,
+    "occ": 7,
+    "pct": 0.5128205128205128,
+    "repos": 4,
+    "uniq": 7
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 4,
+    "hi": 1.7455953289651303,
+    "lo": 0.20384782310474658,
+    "nb": 5,
+    "occ": 5,
+    "pct": 0.5988023952095808,
+    "repos": 3,
+    "uniq": 5
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 0,
+    "hi": 1.8572666233484942,
+    "lo": 1.734723475976807e-16,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 1,
+    "hi": 2.002028744496657,
+    "lo": 0.06329686531462951,
+    "nb": 2,
+    "occ": 2,
+    "pct": 0.35842293906810035,
+    "repos": 1,
+    "uniq": 2
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 4,
+    "hi": 3.113201868872096,
+    "lo": 0.36634286570725855,
+    "nb": 5,
+    "occ": 5,
+    "pct": 1.075268817204301,
+    "repos": 3,
+    "uniq": 5
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 5,
+    "nb": 7,
+    "occ": 7,
+    "repos": 4,
+    "uniq": 7
+   },
+   "test": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   }
+  },
+  "QS3": {
+   "all": {
+    "files": 188,
+    "nb": 0,
+    "occ": 245,
+    "repos": 80,
+    "uniq": 220
+   },
+   "all_All": {
+    "files": 188,
+    "nb": 0,
+    "occ": 245,
+    "repos": 80,
+    "uniq": 220
+   },
+   "all_Dev": {
+    "files": 127,
+    "nb": 0,
+    "occ": 162,
+    "repos": 53,
+    "uniq": 153
+   },
+   "all_E": {
+    "files": 60,
+    "nb": 0,
+    "occ": 84,
+    "repos": 24,
+    "uniq": 82
+   },
+   "all_N": {
+    "files": 61,
+    "nb": 0,
+    "occ": 83,
+    "repos": 27,
+    "uniq": 82
+   },
+   "all_P": {
+    "files": 74,
+    "nb": 0,
+    "occ": 88,
+    "repos": 35,
+    "uniq": 81
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 173,
+    "nb": 0,
+    "occ": 223,
+    "repos": 77,
+    "uniq": 198
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 173,
+    "hi": 12.165895131917212,
+    "lo": 7.97103049183126,
+    "nb": 0,
+    "occ": 223,
+    "pct": 9.871794871794872,
+    "repos": 77,
+    "uniq": 198
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 113,
+    "hi": 12.916900310390139,
+    "lo": 7.652244546135152,
+    "nb": 0,
+    "occ": 141,
+    "pct": 9.980039920159681,
+    "repos": 50,
+    "uniq": 132
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 53,
+    "hi": 15.29653760080797,
+    "lo": 6.86612213495118,
+    "nb": 0,
+    "occ": 70,
+    "pct": 10.344827586206897,
+    "repos": 21,
+    "uniq": 68
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 60,
+    "hi": 13.713921262158621,
+    "lo": 6.736252969637549,
+    "nb": 0,
+    "occ": 82,
+    "pct": 9.67741935483871,
+    "repos": 27,
+    "uniq": 81
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 67,
+    "hi": 16.947096774233323,
+    "lo": 9.159953956635114,
+    "nb": 0,
+    "occ": 81,
+    "pct": 12.544802867383513,
+    "repos": 35,
+    "uniq": 74
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 158,
+    "nb": 0,
+    "occ": 203,
+    "repos": 68,
+    "uniq": 186
+   },
+   "test": {
+    "files": 15,
+    "nb": 0,
+    "occ": 22,
+    "repos": 8,
+    "uniq": 22
+   }
+  },
+  "QS3other": {
+   "all": {
+    "files": 32,
+    "nb": 0,
+    "occ": 36,
+    "repos": 12,
+    "uniq": 30
+   },
+   "all_All": {
+    "files": 32,
+    "nb": 0,
+    "occ": 36,
+    "repos": 12,
+    "uniq": 30
+   },
+   "all_Dev": {
+    "files": 26,
+    "nb": 0,
+    "occ": 30,
+    "repos": 11,
+    "uniq": 30
+   },
+   "all_E": {
+    "files": 4,
+    "nb": 0,
+    "occ": 8,
+    "repos": 4,
+    "uniq": 8
+   },
+   "all_N": {
+    "files": 6,
+    "nb": 0,
+    "occ": 6,
+    "repos": 1,
+    "uniq": 6
+   },
+   "all_P": {
+    "files": 22,
+    "nb": 0,
+    "occ": 22,
+    "repos": 7,
+    "uniq": 22
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 28,
+    "nb": 0,
+    "occ": 32,
+    "repos": 12,
+    "uniq": 26
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 28,
+    "hi": 2.669732379562549,
+    "lo": 0.8822097475202703,
+    "nb": 0,
+    "occ": 32,
+    "pct": 1.5384615384615385,
+    "repos": 12,
+    "uniq": 26
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 22,
+    "hi": 3.8884353852367113,
+    "lo": 1.2303186952511087,
+    "nb": 0,
+    "occ": 26,
+    "pct": 2.1956087824351296,
+    "repos": 11,
+    "uniq": 26
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 4,
+    "hi": 4.956103315219801,
+    "lo": 0.7688572343021526,
+    "nb": 0,
+    "occ": 8,
+    "pct": 1.9704433497536946,
+    "repos": 4,
+    "uniq": 8
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 6,
+    "hi": 2.002028744496657,
+    "lo": 0.06329686531462951,
+    "nb": 0,
+    "occ": 6,
+    "pct": 0.35842293906810035,
+    "repos": 1,
+    "uniq": 6
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 18,
+    "hi": 5.087454004222894,
+    "lo": 1.2205289798925958,
+    "nb": 0,
+    "occ": 18,
+    "pct": 2.5089605734767026,
+    "repos": 7,
+    "uniq": 18
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 22,
+    "nb": 0,
+    "occ": 26,
+    "repos": 11,
+    "uniq": 26
+   },
+   "test": {
+    "files": 4,
+    "nb": 0,
+    "occ": 4,
+    "repos": 1,
+    "uniq": 4
+   }
+  },
+  "QS3pickle": {
+   "all": {
+    "files": 76,
+    "nb": 0,
+    "occ": 108,
+    "repos": 40,
+    "uniq": 97
+   },
+   "all_All": {
+    "files": 76,
+    "nb": 0,
+    "occ": 108,
+    "repos": 40,
+    "uniq": 97
+   },
+   "all_Dev": {
+    "files": 47,
+    "nb": 0,
+    "occ": 60,
+    "repos": 28,
+    "uniq": 55
+   },
+   "all_E": {
+    "files": 14,
+    "nb": 0,
+    "occ": 17,
+    "repos": 8,
+    "uniq": 17
+   },
+   "all_N": {
+    "files": 29,
+    "nb": 0,
+    "occ": 48,
+    "repos": 12,
+    "uniq": 48
+   },
+   "all_P": {
+    "files": 37,
+    "nb": 0,
+    "occ": 50,
+    "repos": 23,
+    "uniq": 45
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 75,
+    "nb": 0,
+    "occ": 107,
+    "repos": 40,
+    "uniq": 96
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 75,
+    "hi": 6.9078658288904915,
+    "lo": 3.788376881371378,
+    "nb": 0,
+    "occ": 107,
+    "pct": 5.128205128205129,
+    "repos": 40,
+    "uniq": 96
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 46,
+    "hi": 7.958849839644467,
+    "lo": 3.8946899637314827,
+    "nb": 0,
+    "occ": 59,
+    "pct": 5.588822355289421,
+    "repos": 28,
+    "uniq": 54
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 14,
+    "hi": 7.582473576627724,
+    "lo": 2.0101808990676866,
+    "nb": 0,
+    "occ": 17,
+    "pct": 3.9408866995073892,
+    "repos": 8,
+    "uniq": 17
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 29,
+    "hi": 7.366307466880803,
+    "lo": 2.477223329154858,
+    "nb": 0,
+    "occ": 48,
+    "pct": 4.301075268817204,
+    "repos": 12,
+    "uniq": 48
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 36,
+    "hi": 12.065922627969826,
+    "lo": 5.555813354290208,
+    "nb": 0,
+    "occ": 49,
+    "pct": 8.243727598566307,
+    "repos": 23,
+    "uniq": 44
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 74,
+    "nb": 0,
+    "occ": 105,
+    "repos": 39,
+    "uniq": 94
+   },
+   "test": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   }
+  },
+  "QS3qpy": {
+   "all": {
+    "files": 82,
+    "nb": 0,
+    "occ": 101,
+    "repos": 39,
+    "uniq": 93
+   },
+   "all_All": {
+    "files": 82,
+    "nb": 0,
+    "occ": 101,
+    "repos": 39,
+    "uniq": 93
+   },
+   "all_Dev": {
+    "files": 56,
+    "nb": 0,
+    "occ": 72,
+    "repos": 23,
+    "uniq": 68
+   },
+   "all_E": {
+    "files": 43,
+    "nb": 0,
+    "occ": 59,
+    "repos": 15,
+    "uniq": 57
+   },
+   "all_N": {
+    "files": 26,
+    "nb": 0,
+    "occ": 29,
+    "repos": 16,
+    "uniq": 28
+   },
+   "all_P": {
+    "files": 16,
+    "nb": 0,
+    "occ": 16,
+    "repos": 11,
+    "uniq": 14
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 72,
+    "nb": 0,
+    "occ": 84,
+    "repos": 35,
+    "uniq": 76
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 72,
+    "hi": 6.176605927110173,
+    "lo": 3.2438688218697243,
+    "nb": 0,
+    "occ": 84,
+    "pct": 4.487179487179487,
+    "repos": 35,
+    "uniq": 76
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 47,
+    "hi": 5.846981644247293,
+    "lo": 2.4410833646584704,
+    "nb": 0,
+    "occ": 56,
+    "pct": 3.7924151696606785,
+    "repos": 19,
+    "uniq": 52
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 36,
+    "hi": 10.046862577044383,
+    "lo": 3.4134858248244866,
+    "nb": 0,
+    "occ": 45,
+    "pct": 5.911330049261084,
+    "repos": 12,
+    "uniq": 43
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 25,
+    "hi": 9.111562131338477,
+    "lo": 3.5604069142333197,
+    "nb": 0,
+    "occ": 28,
+    "pct": 5.734767025089606,
+    "repos": 16,
+    "uniq": 27
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 14,
+    "hi": 6.471004530583188,
+    "lo": 1.9583071406844035,
+    "nb": 0,
+    "occ": 14,
+    "pct": 3.5842293906810037,
+    "repos": 10,
+    "uniq": 12
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 64,
+    "nb": 0,
+    "occ": 72,
+    "repos": 27,
+    "uniq": 66
+   },
+   "test": {
+    "files": 10,
+    "nb": 0,
+    "occ": 17,
+    "repos": 7,
+    "uniq": 17
+   }
+  },
+  "QS4": {
+   "all": {
+    "files": 21,
+    "nb": 1,
+    "occ": 94,
+    "repos": 11,
+    "uniq": 94
+   },
+   "all_All": {
+    "files": 21,
+    "nb": 1,
+    "occ": 94,
+    "repos": 11,
+    "uniq": 94
+   },
+   "all_Dev": {
+    "files": 7,
+    "nb": 0,
+    "occ": 48,
+    "repos": 4,
+    "uniq": 48
+   },
+   "all_E": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "all_N": {
+    "files": 14,
+    "nb": 1,
+    "occ": 46,
+    "repos": 7,
+    "uniq": 46
+   },
+   "all_P": {
+    "files": 7,
+    "nb": 0,
+    "occ": 48,
+    "repos": 4,
+    "uniq": 48
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 7,
+    "nb": 1,
+    "occ": 7,
+    "repos": 3,
+    "uniq": 7
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 7,
+    "hi": 1.124673856176468,
+    "lo": 0.13088594059879896,
+    "nb": 1,
+    "occ": 7,
+    "pct": 0.38461538461538464,
+    "repos": 3,
+    "uniq": 7
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 2,
+    "hi": 1.4437377521110806,
+    "lo": 0.10954153390655333,
+    "nb": 0,
+    "occ": 2,
+    "pct": 0.3992015968063872,
+    "repos": 2,
+    "uniq": 2
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 0,
+    "hi": 1.8572666233484942,
+    "lo": 1.734723475976807e-16,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 5,
+    "hi": 2.002028744496657,
+    "lo": 0.06329686531462951,
+    "nb": 1,
+    "occ": 5,
+    "pct": 0.35842293906810035,
+    "repos": 1,
+    "uniq": 5
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 2,
+    "hi": 2.575633670073632,
+    "lo": 0.19680150212168807,
+    "nb": 0,
+    "occ": 2,
+    "pct": 0.7168458781362007,
+    "repos": 2,
+    "uniq": 2
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 7,
+    "nb": 1,
+    "occ": 7,
+    "repos": 3,
+    "uniq": 7
+   },
+   "test": {
+    "files": 14,
+    "nb": 0,
+    "occ": 87,
+    "repos": 8,
+    "uniq": 87
+   }
+  },
+  "QS5": {
+   "all": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "all_All": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "all_Dev": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "all_E": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "all_N": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "all_P": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 0,
+    "hi": 0.4900990200060828,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 0,
+    "hi": 0.7609515539131481,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 0,
+    "hi": 1.8572666233484942,
+    "lo": 1.734723475976807e-16,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 0,
+    "hi": 1.3582160474272524,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 0,
+    "hi": 1.3582160474272524,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "test": {
+    "files": 1,
+    "nb": 0,
+    "occ": 1,
+    "repos": 1,
+    "uniq": 1
+   }
+  },
+  "QS6": {
+   "all": {
+    "files": 37,
+    "nb": 37,
+    "occ": 37,
+    "repos": 11,
+    "uniq": 21
+   },
+   "all_All": {
+    "files": 37,
+    "nb": 37,
+    "occ": 37,
+    "repos": 11,
+    "uniq": 21
+   },
+   "all_Dev": {
+    "files": 32,
+    "nb": 32,
+    "occ": 32,
+    "repos": 9,
+    "uniq": 20
+   },
+   "all_E": {
+    "files": 15,
+    "nb": 15,
+    "occ": 15,
+    "repos": 3,
+    "uniq": 10
+   },
+   "all_N": {
+    "files": 5,
+    "nb": 5,
+    "occ": 5,
+    "repos": 2,
+    "uniq": 5
+   },
+   "all_P": {
+    "files": 22,
+    "nb": 22,
+    "occ": 22,
+    "repos": 8,
+    "uniq": 15
+   },
+   "all_T": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt": {
+    "files": 37,
+    "nb": 37,
+    "occ": 37,
+    "repos": 11,
+    "uniq": 21
+   },
+   "nt_All": {
+    "den": 780,
+    "files": 37,
+    "hi": 2.5075378647840587,
+    "lo": 0.789250670042365,
+    "nb": 37,
+    "occ": 37,
+    "pct": 1.4102564102564104,
+    "repos": 11,
+    "uniq": 21
+   },
+   "nt_Dev": {
+    "den": 501,
+    "files": 32,
+    "hi": 3.3785192946873153,
+    "lo": 0.947907053696018,
+    "nb": 32,
+    "occ": 32,
+    "pct": 1.7964071856287425,
+    "repos": 9,
+    "uniq": 20
+   },
+   "nt_E": {
+    "den": 203,
+    "files": 15,
+    "hi": 4.254199258118513,
+    "lo": 0.5038378098600752,
+    "nb": 15,
+    "occ": 15,
+    "pct": 1.477832512315271,
+    "repos": 3,
+    "uniq": 10
+   },
+   "nt_N": {
+    "den": 279,
+    "files": 5,
+    "hi": 2.575633670073632,
+    "lo": 0.19680150212168807,
+    "nb": 5,
+    "occ": 5,
+    "pct": 0.7168458781362007,
+    "repos": 2,
+    "uniq": 5
+   },
+   "nt_P": {
+    "den": 279,
+    "files": 22,
+    "hi": 5.5551457594817,
+    "lo": 1.459946787017824,
+    "nb": 22,
+    "occ": 22,
+    "pct": 2.867383512544803,
+    "repos": 8,
+    "uniq": 15
+   },
+   "nt_T": {
+    "den": 42,
+    "files": 0,
+    "hi": 8.380161250916197,
+    "lo": 0.0,
+    "nb": 0,
+    "occ": 0,
+    "pct": 0.0,
+    "repos": 0,
+    "uniq": 0
+   },
+   "nt_noorg": {
+    "den": 733,
+    "files": 36,
+    "nb": 36,
+    "occ": 36,
+    "repos": 10,
+    "uniq": 20
+   },
+   "test": {
+    "files": 0,
+    "nb": 0,
+    "occ": 0,
+    "repos": 0,
+    "uniq": 0
+   }
+  }
+ },
+ "rejected": 3,
+ "reported": {
+  "N": 269,
+  "all": 1207,
+  "dev": 938
+ },
+ "subtypes_nt": {
+  "N:QS1:ibm_cloud:smell": 23,
+  "N:QS1:ibm_legacy:smell": 11,
+  "N:QS1:other_secret:smell": 1,
+  "N:QS2:bare128:smell": 1,
+  "N:QS2:ibm_cloud:smell": 1,
+  "N:QS3:numpy:smell": 5,
+  "N:QS3:pickle:indicator": 13,
+  "N:QS3:pickle:smell": 48,
+  "N:QS3:qpy:indicator": 9,
+  "N:QS3:qpy:smell": 28,
+  "N:QS3:torch:indicator": 8,
+  "N:QS3:torch:smell": 1,
+  "N:QS4:formatted:smell": 5,
+  "N:QS6:advisory_pin:smell": 5,
+  "N:QS6:unpinned:indicator": 31,
+  "dev:QS1:ibm_legacy:smell": 11,
+  "dev:QS2:bare128:smell": 2,
+  "dev:QS2:ibm_legacy:smell": 3,
+  "dev:QS3:numpy:indicator": 18,
+  "dev:QS3:numpy:smell": 10,
+  "dev:QS3:pickle:indicator": 1,
+  "dev:QS3:pickle:smell": 7,
+  "dev:QS3:qpy:indicator": 1,
+  "dev:QS3:qpy:smell": 3,
+  "dev:QS3:torch:indicator": 6,
+  "dev:QS3:torch:smell": 3,
+  "dev:QS3:yaml:smell": 5,
+  "dev:QS4:formatted:smell": 2,
+  "dev:QS6:advisory_pin:smell": 5,
+  "dev:QS6:range:indicator": 3,
+  "dev:QS6:unpinned:indicator": 6,
+  "dev:QS6:vcs_url:indicator": 1
+ },
+ "sweep": {
+  "N": {
+   "hex": {
+    "lexical": 2,
+    "lines": 13,
+    "miss": 0,
+    "rejected": 1,
+    "sink": 10,
+    "tokens": 8
+   },
+   "key": {
+    "lexical": 0,
+    "lines": 51,
+    "miss_keyword": 0,
+    "miss_keyword_nt": 0,
+    "miss_other": 28,
+    "miss_other_nt": 0,
+    "sink": 23
+   }
+  },
+  "dev": {
+   "hex": {
+    "lexical": 12,
+    "lines": 59,
+    "miss": 0,
+    "rejected": 0,
+    "sink": 47,
+    "tokens": 21
+   },
+   "key": {
+    "lexical": 0,
+    "lines": 0,
+    "miss_keyword": 0,
+    "miss_keyword_nt": 0,
+    "miss_other": 0,
+    "miss_other_nt": 0,
+    "sink": 0
+   }
+  }
+ },
+ "teaching": {
+  "edu": {
+   "Any": {
+    "k": 9,
+    "n": 48,
+    "pct": 18.75
+   },
+   "AnyAll": {
+    "k": 13,
+    "n": 48,
+    "pct": 27.083333333333332
+   },
+   "F": {
+    "k": 6,
+    "n": 48,
+    "pct": 12.5
+   },
+   "QS1": {
+    "k": 4,
+    "n": 48,
+    "pct": 8.333333333333334
+   },
+   "QS3": {
+    "k": 4,
+    "n": 48,
+    "pct": 8.333333333333334
+   },
+   "QS6": {
+    "k": 2,
+    "n": 48,
+    "pct": 4.166666666666667
+   }
+  },
+  "listed": 61,
+  "parents": {
+   "Any": {
+    "k": 3,
+    "n": 27,
+    "pct": 11.11111111111111
+   },
+   "AnyAll": {
+    "k": 7,
+    "n": 27,
+    "pct": 25.925925925925927
+   },
+   "F": {
+    "k": 4,
+    "n": 27,
+    "pct": 14.814814814814815
+   },
+   "QS1": {
+    "k": 2,
+    "n": 27,
+    "pct": 7.407407407407407
+   },
+   "QS3": {
+    "k": 1,
+    "n": 27,
+    "pct": 3.7037037037037037
+   },
+   "QS6": {
+    "k": 0,
+    "n": 27,
+    "pct": 0.0
+   },
+   "listed": 31,
+   "with_programs": 27
+  },
+  "rest": {
+   "Any": {
+    "k": 45,
+    "n": 231,
+    "pct": 19.48051948051948
+   },
+   "AnyAll": {
+    "k": 62,
+    "n": 231,
+    "pct": 26.83982683982684
+   },
+   "F": {
+    "k": 13,
+    "n": 231,
+    "pct": 5.627705627705628
+   },
+   "QS1": {
+    "k": 13,
+    "n": 231,
+    "pct": 5.627705627705628
+   },
+   "QS3": {
+    "k": 31,
+    "n": 231,
+    "pct": 13.41991341991342
+   },
+   "QS6": {
+    "k": 6,
+    "n": 231,
+    "pct": 2.5974025974025974
+   }
+  },
+  "with_programs": 48
+ },
+ "validation": {
+  "author": {
+   "n": 427,
+   "origin_overturned": 0,
+   "overturned": 0,
+   "total": 427
+  },
+  "dev": {
+   "F": {
+    "fp": 0,
+    "n": 30,
+    "tp": 30,
+    "unsure": 0
+   },
+   "L": {
+    "fp": 0,
+    "n": 49,
+    "tp": 49,
+    "uncontrolled": 0,
+    "unsure": 0
+   },
+   "QS1": {
+    "fp": 0,
+    "n": 60,
+    "tp": 60,
+    "unsure": 0
+   },
+   "QS2": {
+    "fp": 0,
+    "n": 5,
+    "tp": 5,
+    "unsure": 0
+   },
+   "QS3": {
+    "fp": 0,
+    "n": 30,
+    "tp": 29,
+    "unsure": 1
+   },
+   "QS4": {
+    "fp": 0,
+    "n": 48,
+    "tp": 48,
+    "unsure": 0
+   },
+   "QS5": {
+    "fp": 0,
+    "n": 1,
+    "tp": 1,
+    "unsure": 0
+   },
+   "QS6": {
+    "fp": 0,
+    "n": 32,
+    "tp": 32,
+    "unsure": 0
+   },
+   "Smells": {
+    "fp": 0,
+    "n": 176,
+    "tp": 175,
+    "unsure": 1
+   },
+   "Total": {
+    "fp": 0,
+    "n": 255,
+    "tp": 254,
+    "unsure": 1
+   },
+   "origin_agree": 77,
+   "origin_n": 79,
+   "origin_unsure": 2
+  },
+  "heldout": {
+   "F": {
+    "fp": 0,
+    "n": 10,
+    "tp": 10,
+    "unsure": 0
+   },
+   "L": {
+    "fp": 0,
+    "n": 30,
+    "tp": 30,
+    "uncontrolled": 5,
+    "unsure": 0
+   },
+   "QS1": {
+    "fp": 1,
+    "n": 37,
+    "tp": 36,
+    "unsure": 0
+   },
+   "QS2": {
+    "fp": 0,
+    "n": 2,
+    "tp": 2,
+    "unsure": 0
+   },
+   "QS3": {
+    "fp": 0,
+    "n": 40,
+    "tp": 40,
+    "unsure": 0
+   },
+   "QS4": {
+    "fp": 0,
+    "n": 46,
+    "tp": 46,
+    "unsure": 0
+   },
+   "QS5": {
+    "fp": 2,
+    "n": 2,
+    "tp": 0,
+    "unsure": 0
+   },
+   "QS6": {
+    "fp": 0,
+    "n": 5,
+    "tp": 5,
+    "unsure": 0
+   },
+   "Smells": {
+    "fp": 3,
+    "n": 132,
+    "tp": 129,
+    "unsure": 0
+   },
+   "Total": {
+    "fp": 3,
+    "n": 172,
+    "tp": 169,
+    "unsure": 0
+   },
+   "origin_agree": 64,
+   "origin_n": 70,
+   "origin_unsure": 1
+  },
+  "second": {
+   "n": 0
+  }
+ },
+ "writers": {
+  "N": {
+   "files": 51,
+   "hardcoded": 7
+  },
+  "dev": {
+   "files": 126,
+   "hardcoded": 38
+  }
+ }
+}

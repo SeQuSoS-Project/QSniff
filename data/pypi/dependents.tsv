@@ -1,0 +1,661 @@
+package	version	first_upload	last_upload	required	qiskit_requirements	repository
+acquantum-qiskit	0.0.3	2019-02-27	2019-02-28	yes	qiskit	carstenblank/acquantum_qiskit
+amazon-braket-algorithm-library	1.8.0.post0	2022-11-26	2026-11-23	yes	qiskit-braket-provider	amazon-braket/amazon-braket-algorithm-library
+amazon-braket-qrack-cpu-simulator	0.4.0	2025-02-19	2025-03-02	yes	qiskit,qiskit-qasm3-import	amazon-braket/amazon-braket-qrack-simulator-python
+amazon-braket-qrack-cuda-simulator	0.4.0	2024-02-27	2025-03-02	yes	qiskit,qiskit-qasm3-import	amazon-braket/amazon-braket-qrack-simulator-python
+amazon-braket-qrack-simulator	0.4.0	2024-02-23	2025-03-02	yes	qiskit,qiskit-qasm3-import	amazon-braket/amazon-braket-qrack-simulator-python
+amazon-braket-simulator-v2	0.4.1	2024-05-09	2026-06-26	extra	qiskit,qiskit-algorithms,qiskit-braket-provider	
+amplify-qaoa	0.6.0	2022-06-10	2026-02-26	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+amplify-quantum	1.3.1	2026-05-15	2026-08-31	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-ionq	
+aqmlator	0.2.0	2023-12-05	2025-03-15	yes	qiskit,qiskit-ibm-runtime	Tomev/AQMLator
+arline-quantum	0.1.8	2020-05-31	2020-06-16	yes	qiskit	ArlineQ/arline_quantum
+artur-qiskit	0.45.2	2024-01-19	2024-01-19	extra	qiskit-qasm3-import	Qiskit/qiskit
+artur-qiskit-terra	0.45.2	2024-01-19	2024-01-19	extra	qiskit-qasm3-import	Qiskit/qiskit
+asdf-qiskit	0.1.1	2026-07-10	2026-07-10	yes	qiskit	conradhaupt/asdf-qiskit
+autoq-qec	3.4.7	2026-07-12	2026-11-20	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Ronaldoengenhariadacomputacao/autoq-qec
+autqec	1.0.1	2024-12-05	2025-03-11	yes	qiskit	hsayginel/autqec
+bilinear-quantum	4.2.0	2026-09-17	2026-10-30	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	Thien-y1502/bilinear-quantum
+bluequbit	0.19.1b1	2023-01-17	2026-11-19	extra	qiskit,qiskit-aer,qiskit-algorithms	
+bosonic-qiskit	15.1	2022-09-15	2025-12-09	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	C2QA/bosonic-qiskit
+c2qa-qiskit	5.0.1	2021-07-28	2022-07-20	yes	qiskit	C2QA/c2qa-qiskit
+canopus-quantum	0.2.0	2026-05-16	2026-07-14	yes	qiskit	Youngcius/canopus
+cirq	1.7.0	2018-07-18	2026-11-25	extra	qiskit-aer	quantumlib/cirq
+cirq-dev	0.6.0.dev20191029234524	2019-08-16	2019-10-29	extra	qiskit	quantumlib/cirq
+cirq-superstaq	0.5.70	2021-08-09	2026-09-30	extra	qiskit-superstaq	Infleqtion/client-superstaq
+cirq-unstable	0.10.0.dev20201203005757	2019-10-30	2020-12-03	extra	qiskit	quantumlib/cirq
+clifft-qiskit	0.1.0	2026-07-06	2026-07-06	yes	qiskit,qiskit-aer	unitaryfoundation/clifft-qiskit
+cuquantum-python-cu11	25.6.0	2022-10-07	2025-07-10	extra	qiskit,qiskit-aer	NVIDIA/cuQuantum
+cuquantum-python-cu12	26.11.0	2023-02-16	2026-11-10	extra	qiskit,qiskit-aer	NVIDIA/cuQuantum
+cuquantum-python-cu13	26.11.0	2025-04-08	2026-11-10	extra	qiskit,qiskit-aer	NVIDIA/cuQuantum
+cvqe	0.0.2	2021-01-22	2021-01-23	yes	qiskit	gblazq/cVQE
+dc-qiskit-algorithms	0.0.14	2018-12-20	2022-05-04	yes	qiskit	
+dc-qiskit-qml	0.0.3	2019-01-19	2019-10-12	yes	qiskit	
+dc-quantum-scheduling	0.0.3	2022-05-09	2022-10-31	yes	qiskit	carstenblank/dc-quantum-scheduling
+deepquantum	4.5.0	2021-12-06	2026-04-24	yes	qiskit	TuringQ/deepquantum
+devqubit-qiskit	0.1.12	2026-01-07	2026-02-13	yes	qiskit,qiskit-aer,qiskit-qasm3-import	
+devqubit-qiskit-runtime	0.1.12	2026-01-07	2026-02-13	yes	qiskit-ibm-runtime	
+dsf-quantum-gps-sdk	2.0.1	2025-11-20	2025-11-20	yes	qiskit,qiskit-aer,qiskit-algorithms	jaimeajl/dsf-quantum-gps-sdk
+dsf-quantum-oracle-sdk	2.0.1	2025-11-20	2025-11-20	yes	qiskit,qiskit-aer	jaimeajl/dsf-quantum-oracle-sdk
+dwave-qiskit-plugin	0.2.0	2020-12-08	2026-09-14	yes	qiskit,qiskit-optimization	dwavesystems/dwave-qiskit-plugin
+easy-vqe	1.2.0	2025-04-26	2025-05-08	yes	qiskit,qiskit-aer	7Abdoman7/easy_vqe
+enhanced-quantum-backend-selector	1.0.0	2026-01-20	2026-10-27	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	sevetseh28/enhanced_quantum_backend_selector
+fedoriaka-quantum-constant-adder	1.0.1	2026-04-10	2026-05-18	yes	qiskit,qiskit-aer	ShreyanshBanerjee/Fedoriaka-Quantum-Constant-Adder
+flagquantum	0.3.1	2025-12-23	2026-10-16	extra	qiskit,qiskit-aer	flagos-ai/FlagQuantum
+fujitsu-quantum	2.5.2	2024-10-25	2026-11-26	extra	qiskit,qiskit-qasm3-import	
+generic-qaoa	0.1.3	2022-08-14	2022-10-15	yes	qiskit,qiskit-ibm-runtime	
+geqie-qml	0.4.0a1	2026-11-24	2026-11-24	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-machine-learning,qiskit-qasm3-import	
+gqnn	1.6.0	2025-01-03	2025-10-13	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-machine-learning,qiskit-quantum-kernel	gokulraj0906/GQNN
+hamiltonian-vqe-kit	0.1.2	2026-10-09	2026-10-09	extra	qiskit	aashiq-parinda/hamiltonian-vqe-kit
+hivqe-qiskit-function-utils	0.3.0	2026-03-30	2026-09-18	yes	qiskit-ibm-catalog	qunovacomputing/hivqe_qiskit_function_utils
+hlquantum	0.1.3	2026-02-18	2026-03-07	extra	qiskit,qiskit-aer,qiskit-ionq	
+ibm-quantum-schemas	0.13.20261016	2026-01-30	2026-10-16	yes	qiskit,qiskit-qasm3-import	Qiskit/ibm-quantum-schemas
+ingenii-quantum	0.1.1	2025-01-30	2025-02-07	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	ingenii-solutions/ingenii-quantum-hybrid-networks
+ingenii-quantum-hybrid-networks	0.3.2	2023-01-12	2024-11-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	ingenii-solutions/ingenii-quantum-hybrid-networks
+iqm-qaoa	3.1.0	2025-06-19	2026-11-11	yes	qiskit,qiskit-aer	
+iqm-qiskit-qir	0.10.0	2025-03-04	2026-06-25	yes	qiskit	iqm-finland/qiskit-qir
+iqm-qubit-selector	2.0.0	2026-03-04	2026-11-11	extra	qiskit,qiskit-aer	
+iqs-qec	0.1.0	2026-08-22	2026-08-22	yes	qiskit,qiskit-ibm-runtime	yourusername/iqs-qec
+jijmodeling-transpiler-quantum	0.0.0	2023-07-18	2023-12-13	extra	qiskit	
+jijmodeling-transpiler-quantum-qiskit	0.1.0rc2	2023-07-18	2023-07-18	yes	qiskit	
+jquantum	0.1.4	2025-09-21	2025-09-21	yes	qiskit	Jian-GitHub/Jian-Unified-System-Go
+kannaka-quantum	0.2.10	2026-11-13	2026-11-13	yes	qiskit	kannaka-labs/kannaka-quantum
+kronos-quantum	0.3.0	2026-09-29	2026-09-29	extra	qiskit-aer	KronosFE/kronos-quantum
+limbo-quantum	0.1.0	2026-05-29	2026-05-29	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	Jminding/limbo-quantum
+localqpu	0.3.0	2026-09-27	2026-09-28	yes	qiskit-aer,qiskit-ibm-runtime	ictechgy/localqpu
+lutech-quantum-cnn	0.1.1	2025-05-20	2025-05-20	yes	qiskit,qiskit-aer,qiskit-ibm-provider,qiskit-ibm-runtime	
+marqov-quantumflow	1.0.2	2026-06-26	2026-10-09	extra	qiskit,qiskit-aer	marqov-dev/marqov-quantumflow
+mcp-qiskit	0.1.1	2026-04-06	2026-04-06	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	daedalus/mcp-qiskit
+mimiq-qiskit	0.5.1	2026-06-14	2026-11-19	yes	qiskit	
+mlx-quantum	0.1.1	2026-07-06	2026-07-06	extra	qiskit,qiskit-aer,qiskit-algorithms,qiskit-machine-learning	UmarGit/mlx_quantum
+mqp-qiskit-provider	0.1.7	2024-07-26	2025-03-12	yes	qiskit,qiskit-qasm3-import	
+mqss-pennylane-adapter	1.2.1	2025-03-26	2026-06-29	yes	qiskit	
+mqss-qir-qiskit	0.1.0	2025-09-09	2025-09-09	yes	qiskit	
+mqss-qiskit	0.2.2	2025-05-13	2026-10-15	yes	qiskit,qiskit-qasm3-import	
+mqt-qecc	2.0.0	2022-10-19	2026-07-13	yes	qiskit	munich-quantum-toolkit/qecc
+ommx-qiskit-opt-mapper-adapter	0.1.0	2026-09-07	2026-09-07	yes	qiskit-addon-opt-mapper	Jij-Inc/ommx-qiskit-opt-mapper-adapter
+openqaoa-azure	0.2.6	2023-06-30	2024-07-10	yes	qiskit-ionq,qiskit-qir	entropicalabs/openqaoa
+openqaoa-qiskit	0.2.6	2023-06-30	2024-07-10	yes	qiskit,qiskit-aer,qiskit-ibm-provider	entropicalabs/openqaoa
+openqml	0.44.0	2026-11-29	2026-11-29	extra	qiskit,qiskit-aer	OpenQML-org/OpenQML
+openquantum-sdk-qiskit	1.1.2	2025-12-03	2026-11-09	yes	qiskit	
+orquestra-qiskit	0.14.0	2022-05-12	2023-12-18	yes	qiskit,qiskit-aer,qiskit-ibm-provider	zapatacomputing/orquestra-qiskit
+oxionics-qiskit-provider	0.1.1	2023-04-25	2023-04-26	yes	qiskit-terra	
+parityos-qiskit	0.3.0	2026-06-12	2026-10-02	yes	qiskit,qiskit-addon-opt-mapper,qiskit-aer,qiskit-ibm-runtime	
+pennylane-qiskit	0.45.1	2018-11-30	2026-10-29	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	XanaduAI/pennylane-qiskit
+pennylane-quantuminspire	0.15.6	2022-06-07	2026-10-19	yes	qiskit-quantuminspire	qutech-delft/pennylane-quantuminspire
+pennylane-scaleway	0.3.4	2025-11-05	2026-06-10	yes	qiskit-scaleway	scaleway/pennylane-scaleway
+phoenix-quantum	0.2.2	2026-04-17	2026-10-24	yes	qiskit	iqubit-org/phoenix
+planqk-quantum	3.1.2	2025-04-30	2026-03-02	yes	qiskit,qiskit-braket-provider,qiskit-ibm-runtime,qiskit-ionq	
+polyadicqml	0.1.0b4	2020-07-23	2020-07-23	yes	qiskit	entropicalabs/polyadicQML
+polypus-quantum	0.8.0	2026-09-17	2026-11-02	yes	qiskit,qiskit-aer	Bahia-Software/polypus
+prefect-qiskit	0.2.1	2025-05-12	2026-08-12	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	qiskit-community/prefect-qiskit
+probabilistic-quantum-reasoner	1.0.0	2025-07-14	2025-07-16	yes	qiskit	quantum-ai/probabilistic-quantum-reasoner
+py-quantum-verifier	0.2.0	2026-11-27	2026-11-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-ionq	Lokesh-2025/py-quantum-verifier
+pynq-quantum	0.1.1	2026-02-20	2026-02-20	extra	qiskit	The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum
+pyquantumkit	0.2.1	2026-04-15	2026-11-12	extra	qiskit,qiskit-aer	hiquarc/PyQuantumKit
+pyquantumkit-run	0.1.0	2026-11-30	2026-11-30	extra	qiskit,qiskit-aer	hiquarc/pyquantumkit-run
+pyriemann-qiskit	0.6.0	2023-01-23	2026-07-04	yes	qiskit,qiskit-aer,qiskit-aer-gpu,qiskit-algorithms,qiskit-ibm-runtime,qiskit-machine-learning,qiskit-optimization,qiskit-symb	pyRiemann/pyRiemann-qiskit
+pytest-quantum	1.0.0	2026-03-21	2026-03-22	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	qbench/pytest-quantum
+pytket-aqt	0.40.0	2020-04-17	2026-01-07	yes	qiskit-aqt-provider	Quantinuum/pytket-aqt
+pytket-qiskit	0.79.0	2019-06-10	2026-10-15	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Quantinuum/pytket-qiskit
+qaas	1.1.0	2026-05-13	2026-11-23	yes	qiskit,qiskit-qasm3-import	It4innovations/quantum-as-a-service
+qabpassgen	0.1.1	2025-11-22	2026-05-24	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	AdilDyer/qabpassgen
+qace	1.0.2	2026-08-20	2026-08-20	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qailab	0.1.2	2025-04-12	2025-04-30	yes	qiskit,qiskit-machine-learning	
+qamomile	0.16.0	2024-05-11	2026-11-24	extra	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	
+qang	0.21.0	2026-10-01	2026-11-29	extra	qiskit,qiskit-addon-cutting,qiskit-aer,qiskit-dynamics,qiskit-experiments,qiskit-ibm-runtime,qiskit-ionq,qiskit-machine-learning	Viny2030/qang
+qanimate	0.1.1	2026-08-14	2026-08-27	yes	qiskit	Tomek2008/QAnimate
+qaoa	2.1.0	2023-09-24	2026-09-04	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-finance	
+qaoakit	0.1.13	2021-08-24	2022-04-20	yes	qiskit,qiskit-optimization	QAOAKit/QAOAKit
+qaoalib	0.3.1	2021-12-08	2026-04-03	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-optimization	xenoicwyce/qaoalib
+qart-qiskit-provider	2.0.3	2026-07-05	2026-07-09	yes	qiskit	
+qasm2python	0.3.1	2026-02-06	2026-02-06	yes	qiskit	muyleanging/qasm2python
+qat-compiler	3.6.0	2023-08-25	2026-11-03	yes	qiskit,qiskit-aer,qiskit-experiments	oqc-community/qat
+qat-qiskit	0.1.4	2025-09-24	2026-10-30	yes	qiskit	myQLM/myqlm-issues
+qatg	0.8.3	2022-09-27	2025-06-09	yes	qiskit,qiskit-aer	NTU-LaDS-II/qATG
+qatrah	0.1.1	2023-04-30	2023-04-30	yes	qiskit	qcswat/qatrah
+qb-compiler	0.14.0	2026-03-13	2026-11-07	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import,qiskit-sphinx-theme	mwpwalshe/qb-compiler
+qbalance	0.2.2	2026-05-03	2026-11-20	yes	qiskit,qiskit-addon-cutting,qiskit-aer,qiskit-ibm-runtime	neuralsorcerer/qbalance
+qbiocode	0.2.0	2026-04-06	2026-09-10	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-ibm-transpiler,qiskit-machine-learning,qiskit-nature	qiskit-community/qbiocode
+qbit-reversal	0.1.0	2026-08-02	2026-08-02	yes	qiskit,qiskit-ibm-runtime	
+qblaze	0.1.0	2025-10-08	2025-10-08	extra	qiskit	
+qbmkit	0.12.1	2026-08-07	2026-08-07	extra	qiskit	Michele-Minervini/qbmkit
+qbraid	0.13.1	2023-05-11	2026-11-25	extra	qiskit,qiskit-ibm-runtime,qiskit-ionq,qiskit-qasm3-import	qBraid/qBraid
+qbraid-lex	0.1.54	2026-05-10	2026-11-29	extra	qiskit-ibm-runtime	qBraid/qbraid-lab
+qbraid-qir	0.6.1	2024-01-03	2026-08-27	extra	qiskit	qBraid/qbraid-qir
+qbridge	0.5.1	2026-07-03	2026-07-20	extra	qiskit,qiskit-aer,qiskit-ibm-provider	ProfessionalQwerty/qbridge
+qc-executor	0.2.1	2026-08-20	2026-10-26	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	flaqship/qc-executor
+qc-grader	2026.11.3	2026-06-18	2026-11-03	yes	qiskit,qiskit-ibm-runtime	
+qc-parallelizer	2.1.1	2025-05-09	2026-06-18	yes	qiskit	vttresearch/qc-parallelizer
+qc-simulator	0.1.2	2026-01-12	2026-01-12	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qc2pulse	0.1.0	2026-08-19	2026-08-19	yes	qiskit	PrabhavD/qc2pulse
+qca-compiler	0.1.0	2026-10-17	2026-10-17	yes	qiskit	11-qlab/qca-compiler
+qcanvas-sdk	1.0.6	2026-05-09	2026-05-09	extra	qiskit,qiskit-aer	
+qcbench	0.1.0	2026-11-18	2026-11-18	extra	qiskit,qiskit-ibm-runtime	qcbench-org/qcbench
+qcc-annealing-transpiler	0.1.0	2026-03-31	2026-03-31	yes	qiskit,qiskit-ibm-runtime,qiskit-optimization,qiskit-qasm3-import	
+qcc-circuit-cutter	0.1.0	2026-03-31	2026-03-31	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	
+qcc-circuit-transformer	0.1.0	2026-03-31	2026-03-31	yes	qiskit	
+qcc-classical	0.1.0	2026-03-31	2026-03-31	yes	qiskit	
+qcc-cut-locator	0.1.0	2026-03-31	2026-03-31	yes	qiskit,qiskit-addon-cutting	
+qcc-device-recommender	0.2.0.dev0	2026-03-31	2026-03-31	yes	qiskit,qiskit-ibm-runtime	QuantumCircuitCutting/qcc-device-recommender
+qcc-preprocess	0.1.0	2026-03-31	2026-03-31	yes	qiskit	
+qcc-treewidth-gate-cut	0.1.0	2026-03-31	2026-03-31	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qcd-gym	0.2.0	2024-01-09	2024-07-29	yes	qiskit	philippaltmann/qcd
+qcel-howmany	0.1.0	2026-05-09	2026-05-09	yes	qiskit	YuantianDing/qcel-howmany
+qcentroid-runtime-qiskit	0.1.4	2024-05-13	2024-06-21	yes	qiskit-ibm-runtime	QCentroid/qcentroid-runtime-qiskit
+qcge	2.0.3	2023-10-29	2026-06-20	extra	qiskit	ashmitjsg/Quantum-Circuit-Game-Engine
+qcheom	0.1.1	2026-08-19	2026-11-18	yes	qiskit	dehe1011/QCircuitHEOM
+qciconnect-alf	0.6.0	2026-05-03	2026-11-27	yes	qiskit,qiskit-qasm3-import	
+qciconnect-applib	0.6.0	2026-05-03	2026-11-27	yes	qiskit,qiskit-qasm3-import	
+qciconnect-client	1.6.0	2026-04-13	2026-11-27	extra	qiskit,qiskit-qasm3-import	
+qclatticeh	0.1.0	2025-05-28	2025-05-28	extra	qiskit	ariannacrippa/QC_lattice_H
+qclib	0.1.15	2020-03-17	2025-07-28	yes	qiskit	qclib/qclib
+qcloudsched	1.0.1	2026-10-30	2026-10-30	yes	qiskit,qiskit-algorithms	goutam-tech/qcloudsched
+qcnpy	0.0.1	2021-05-28	2021-05-28	yes	qiskit	KristianWold/qcnpy
+qcoder	0.6.0a24	2026-05-11	2026-08-30	extra	qiskit	QuantumReadySolutions/qCoder
+qcog	0.1.0	2026-10-11	2026-10-11	yes	qiskit,qiskit-aer,qiskit-ionq	WileQ/QCog
+qcoherence	1.0.0	2026-07-18	2026-07-18	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	bhu1satwik/qcoherence
+qcompile	0.1.25	2026-06-19	2026-07-01	yes	qiskit,qiskit-ibm-runtime	shaguntembhurne/qcompile
+qcompute-qep	1.1.0	2022-05-11	2023-03-24	yes	qiskit,qiskit-ibmq-provider	
+qcos-driver-sdk	1.2.0	2026-07-17	2026-07-28	extra	qiskit	
+qcover	2.6.0	2021-12-23	2023-11-21	yes	qiskit	BAQIS-Quantum/Qcover
+qcraft	0.1.6	2025-06-04	2025-06-11	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qcrandom	0.3.post1	2022-04-21	2022-05-05	yes	qiskit	pk8868/qc-random
+qcsc-prefect-dice	0.3.1	2026-05-18	2026-11-10	yes	qiskit-addon-sqd	qiskit-community/qcsc-prefect
+qcsc-prefect-fulqrum	0.3.1	2026-11-10	2026-11-10	yes	qiskit-addon-sqd	qiskit-community/qcsc-prefect
+qcsc-prefect-qiskit	0.3.1	2026-05-18	2026-11-10	yes	qiskit-ibm-runtime	qiskit-community/qcsc-prefect
+qctic	0.18.3	2020-04-23	2021-05-31	yes	qiskit	
+qctrl-fire-opal-riken-client	1.7.1	2025-10-18	2026-10-21	yes	qiskit,qiskit-ibm-runtime,qiskit-ibm-runtime-jhpcq,qiskit-sqc-runtime	qctrl/fire-opal-riken-client
+qctrl-fire-opal-riken-commons	1.7.1	2025-10-18	2026-10-21	extra	qiskit-ibm-runtime,qiskit-ibm-runtime-jhpcq	qctrl/fire-opal-riken-client
+qctrl-qiskit	0.0.4	2019-11-14	2021-11-26	yes	qiskit-ibmq-provider,qiskit-terra	qctrl/python-qiskit
+qcuit	0.1.0	2026-03-17	2026-03-17	yes	qiskit,qiskit-aer	qcuit/qcuit
+qcut	2.5.0	2024-07-22	2026-11-09	yes	qiskit	FiQCI/QCut
+qcw-qiskit	0.1.0	2026-07-07	2026-07-07	yes	qiskit	
+qcware-quasar	1.0.7	2020-06-11	2022-02-22	extra	qiskit-aer	qcware/quasar
+qcware-transpile	0.1.1a21	2021-02-04	2022-04-25	extra	qiskit-aer	
+qdap	0.1.0	2026-05-07	2026-05-07	extra	qiskit,qiskit-aer	bahadir-bakla/qdap-protocol
+qday-time-machine	1.0.1	2026-10-22	2026-10-22	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates
+qdd	0.4.2	2024-03-26	2026-10-29	yes	qiskit,qiskit-aer,qiskit-algorithms	Fujitsu-UTokyo-QDD/QDD
+qdd-mpi	0.4.2	2026-05-12	2026-10-29	yes	qiskit,qiskit-aer,qiskit-algorithms	Fujitsu-UTokyo-QDD/QDD
+qdislib	2.0.0	2025-05-02	2026-11-09	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	bsc-wdc/qdislib
+qdk	1.34.0	2019-09-04	2026-11-10	extra	qiskit	microsoft/qdk
+qdk-chemistry	2.3.1	2026-01-24	2026-10-29	extra	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-nature,qiskit-qasm3-import	microsoft/qdk-chemistry
+qdna-lib	0.0.3	2024-03-24	2024-03-24	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-machine-learning	qDNA-yonsei/qdna-lib
+qdsv-bridge	0.7.4	2026-06-01	2026-10-18	extra	qiskit,qiskit-aer,qiskit-qasm3-import,qiskit-sphinx-theme	qdsvquantum-afk/qdsv-bridge
+qec-diverse-circuits	0.1.0	2026-10-25	2026-10-25	yes	qiskit	
+qedma-api	0.25.9	2025-03-18	2026-11-26	yes	qiskit,qiskit-qasm3-import	
+qellaris	0.5.1	2026-10-17	2026-10-31	extra	qiskit,qiskit-aer	
+qelm	0.1.4	2025-07-08	2025-07-28	yes	qiskit,qiskit-aer	
+qemcmc	0.6.1	2026-03-20	2026-10-29	yes	qiskit,qiskit-aer	
+qemlib	0.1.0	2026-05-16	2026-05-16	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qentropia	0.1.0	2026-05-27	2026-05-27	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qermit	0.9.3	2021-05-27	2026-02-25	extra	qiskit-ibm-provider	
+qevedo-compiler	0.4.18	2026-10-09	2026-11-29	extra	qiskit	qevedo/qcc
+qevedo-simulator	0.1.19	2026-10-09	2026-11-30	extra	qiskit,qiskit-aer	qevedo/qevedo-simulator
+qfaas	0.2.3	2022-08-15	2022-09-27	yes	qiskit	
+qfast-qiskit	1.0.1	2020-11-18	2020-12-07	yes	qiskit	BQSKit/qfast-qiskit
+qfast-uq	2.0.0	2020-05-07	2020-10-09	yes	qiskit	BQSKit/qfast-uq
+qfest-grader	0.3.1	2026-10-18	2026-11-01	yes	qiskit,qiskit-addon-sqd,qiskit-ibm-runtime	wolfomania/qfest-grader
+qff-grader	0.1.0	2026-10-02	2026-10-02	yes	qiskit,qiskit-ibm-runtime	
+qff-grader-noorulain	1.0.3	2026-10-23	2026-10-23	yes	qiskit	
+qff-hackathon	1.0.2	2026-10-23	2026-10-23	yes	qiskit,qiskit-ibm-runtime	
+qff-hackathon-uet	1.0.0	2026-10-23	2026-10-23	yes	qiskit	
+qfie	1.2.2	2026-07-28	2026-09-08	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Quasar-UniNA/QFIE
+qflux	0.1.4	2025-05-14	2026-08-10	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime	batistagroup/qflux
+qforge	0.2.0	2026-01-24	2026-02-13	yes	qiskit,qiskit-aer,qiskit-metal	Ingenio17/qforge
+qft-quantum	1.0.0	2026-01-26	2026-01-26	extra	qiskit	WeaveITMeta/Quantum-Operating-System
+qgate	0.6.2	2026-02-26	2026-04-13	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	qgate-systems/qgate-shots-filter
+qgbx	0.1.1	2025-08-10	2025-08-10	yes	qiskit,qiskit-aer,qiskit-ibm-ai-local-transpiler,qiskit-ibm-runtime,qiskit-ibm-transpiler	AshrafBoussahi/QGBx
+qgear	1.1.2	2025-08-16	2025-08-28	yes	qiskit,qiskit-addon-sqd,qiskit-aer,qiskit-ibm-runtime	gzquse/qgear
+qgear-lightning	1.0.0	2025-09-13	2025-09-13	yes	qiskit	gzquse/qgear-lightning
+qhal	0.3.2	2021-09-02	2022-12-07	yes	qiskit	
+qham	1.0.0	2024-02-28	2024-02-28	yes	qiskit	yourusername/yourpackagename
+qharm-eigenbridge	0.0.3	2026-09-01	2026-09-25	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime	
+qhdopt	0.0.1	2024-08-12	2024-08-12	yes	qiskit	
+qhrf-backend-selector	1.1.0	2025-06-30	2025-06-30	yes	qiskit,qiskit-ibm-runtime	xs-es/qhrf-backend-selector
+qhub-quantum	1.20.2	2026-03-11	2026-11-27	yes	qiskit,qiskit-braket-provider,qiskit-ibm-runtime,qiskit-ionq	
+qhyper	0.4.0	2024-06-06	2026-10-12	yes	qiskit,qiskit-aer	
+qi-utilities	0.4.0	2026-01-20	2026-11-09	yes	qiskit-aer,qiskit-qasm3-import,qiskit-quantuminspire	DiCarloLab-Delft/QuantumInspireUtilities
+qia-check	1.0.3	2026-11-02	2026-11-14	extra	qiskit-ibm-runtime	Heuremen-LLC/indahl.ai
+qiberis	0.1.0	2026-08-08	2026-08-08	extra	qiskit,qiskit-aer	
+qibo	0.3.7	2020-08-24	2026-11-10	extra	qiskit	qiboteam/qibo
+qibo-cloud-backends	0.0.6	2024-03-04	2025-03-21	extra	qiskit-ionq	qiboteam/qibo-cloud-backends
+qickit	0.0.0rc0	2024-12-24	2024-12-24	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-transpiler-service	qualition/qickit
+qiclib	3.0.1	2020-09-01	2026-10-02	extra	qiskit,qiskit-aer	quantuminterface/qiclib
+qiea	1.0.0	2020-05-02	2020-05-02	yes	qiskit	adhishagc/qiea
+qindus	0.1.1	2025-12-03	2025-12-03	yes	qiskit,qiskit-aer	
+qip-lumina	0.2.1	2026-05-03	2026-07-11	yes	qiskit,qiskit-aer	Lumina-AI-Works/qip-lumina
+qirt	1.3.0	2024-07-26	2024-10-31	yes	qiskit	Slope86/QIRT
+qisdebug	1.1.0	2026-10-14	2026-11-30	yes	qiskit,qiskit-aer	kriss-u/QisDebug
+qiskit	2.6.2	2017-08-24	2026-11-05	extra	qiskit,qiskit-qasm3-import	Qiskit/qiskit
+qiskit-addon-aqc-tensor	0.3.1	2024-11-04	2026-07-16	yes	qiskit,qiskit-addon-utils,qiskit-aer,qiskit-ibm-runtime,qiskit-quimb,qiskit-sphinx-theme	Qiskit/qiskit-addon-aqc-tensor
+qiskit-addon-cutting	0.10.0	2024-09-10	2025-03-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-sphinx-theme	Qiskit/qiskit-addon-cutting
+qiskit-addon-mpf	0.3.0	2024-09-10	2025-03-20	yes	qiskit,qiskit-addon-utils,qiskit-quimb,qiskit-sphinx-theme	
+qiskit-addon-obp	0.3.0	2024-09-10	2025-05-22	yes	qiskit,qiskit-addon-utils,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-addon-opt-mapper	0.1.0	2025-11-03	2025-11-03	yes	qiskit,qiskit-sphinx-theme	
+qiskit-addon-pna	0.2.0	2025-11-07	2025-11-13	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-addon-slc	0.2.0	2025-11-06	2026-10-22	yes	qiskit,qiskit-addon-slc,qiskit-addon-utils,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-addon-sqd	0.14.1	2024-09-11	2026-11-06	yes	qiskit,qiskit-addon-utils,qiskit-aer,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-addon-utils	0.4.0	2024-09-06	2026-07-15	yes	qiskit,qiskit-ibm-runtime,qiskit-qasm3-import,qiskit-sphinx-theme	
+qiskit-aer	0.18.4	2018-12-19	2026-11-17	yes	qiskit	Qiskit/qiskit-aer
+qiskit-aer-gpu	0.18.4	2020-02-07	2026-11-17	yes	qiskit	Qiskit/qiskit-aer
+qiskit-aer-gpu-cu11	0.18.4	2023-07-12	2026-11-17	yes	qiskit	Qiskit/qiskit-aer
+qiskit-algorithms	0.4.0	2023-07-27	2025-08-29	yes	qiskit	qiskit-community/qiskit-algorithms
+qiskit-alice-bob-provider	3.4.0	2023-05-25	2026-11-25	yes	qiskit,qiskit-aer	Alice-Bob-SW/qiskit-alice-bob-provider
+qiskit-alt	0.1.13	2022-03-12	2022-04-04	yes	qiskit-nature,qiskit-terra	
+qiskit-aqt-provider	2.0.3	2019-09-25	2026-11-23	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-optimization	qiskit-community/qiskit-aqt-provider
+qiskit-aqt-provider-internal	0.12.0	2023-04-20	2023-04-20	yes	qiskit-aer,qiskit-terra	alpine-quantum-technologies/qiskit-aqt-provider-internal
+qiskit-aqt-provider-rc	0.16.0	2023-05-03	2023-07-26	yes	qiskit-aer,qiskit-optimization,qiskit-terra	alpine-quantum-technologies/qiskit-aqt-provider-rc
+qiskit-aqua	0.9.5	2018-07-27	2021-09-08	yes	qiskit-ignis,qiskit-terra	Qiskit/qiskit-aqua
+qiskit-aqua-interfaces	0.2.1	2019-05-03	2019-12-17	yes	qiskit-aqua	Qiskit/qiskit_aqua_interfaces
+qiskit-aws-braket-provider	0.0.2	2020-09-21	2020-09-24	yes	qiskit,qiskit-aer,qiskit-aqua,qiskit-ibmq-provider,qiskit-ignis,qiskit-terra	carstenblank/qiskit-aws-braket-provider
+qiskit-basis-constructor	0.1.0	2025-03-27	2025-03-27	yes	qiskit	
+qiskit-bip-mapper	0.1.0	2023-04-12	2023-04-12	yes	qiskit-terra	qiskit-community/qiskit-bip-mapper
+qiskit-bosons	0.1.0a1	2026-11-04	2026-11-04	yes	qiskit	Qiskit/qiskit-bosons
+qiskit-braket-provider	0.30.0	2022-05-09	2026-11-23	yes	qiskit,qiskit-algorithms,qiskit-ionq	
+qiskit-calculquebec	0.3.1	2025-12-02	2026-07-20	yes	qiskit	
+qiskit-cayley-codes	0.1.1	2026-08-21	2026-08-22	yes	qiskit	RexRowan/qiskit-cayley-codes
+qiskit-circuit-utils	1.0.0	2026-08-29	2026-08-29	yes	qiskit	1Aiden-K/qiskit-circuit-utils
+qiskit-classroom	0.3.0	2023-09-05	2023-10-15	yes	qiskit,qiskit-classroom-converter	KMU-quantum-classroom/qiskit-classroom
+qiskit-classroom-converter	0.6.0	2023-07-28	2025-01-01	yes	qiskit,qiskit-aer	KMU-quantum-classroom/qiskit-classroom-converter
+qiskit-code-assistant-jupyterlab	0.11.0	2024-06-05	2026-02-16	yes	qiskit-ibm-runtime	Qiskit/qiskit-code-assistant-jupyterlab
+qiskit-cold-atom	0.2.1	2022-04-01	2023-08-20	yes	qiskit-aer,qiskit-nature,qiskit-terra	qiskit-community/qiskit-cold-atom
+qiskit-connector	2.4.6	2025-04-24	2026-01-07	yes	qiskit,qiskit-ibm-runtime	schijioke-uche/qiskit-connector
+qiskit-data-reuploading	0.1.0	2026-05-29	2026-05-29	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-machine-learning	Carlosandp/qiskit-data-reuploading
+qiskit-debugger	0.1.2	2023-07-03	2023-07-06	yes	qiskit	salekinsirajus/quantum_circuit_debugger
+qiskit-dell-runtime	0.1.5	2021-09-24	2023-12-14	yes	qiskit,qiskit-aer,qiskit-ibmq-provider	Qiskit-Partners/qiskit-dell-runtime
+qiskit-dynamics	0.6.0	2021-10-21	2025-10-07	yes	qiskit	Qiskit-Community/qiskit-dynamics
+qiskit-eigenlight	0.1.0	2026-08-17	2026-08-17	extra	qiskit-stateviz	RexRowan/qiskit-eigenlight
+qiskit-emulator-helper	0.1.2	2025-07-18	2025-07-23	yes	qiskit-ibm-runtime	
+qiskit-experiments	0.14.2	2021-08-02	2026-08-25	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Qiskit-Community/qiskit-experiments
+qiskit-fermions	0.4.1	2026-08-14	2026-11-06	yes	qiskit,qiskit-fermions	Qiskit/qiskit-fermions
+qiskit-finance	0.4.1	2021-04-01	2024-02-29	yes	qiskit,qiskit-algorithms,qiskit-optimization	qiskit-community/qiskit-finance
+qiskit-graph-walks	0.1.0	2026-08-12	2026-08-12	yes	qiskit	RexRowan/qiskit-graph-walks
+qiskit-gridsynth-plugin	0.0.8	2024-07-30	2024-08-28	yes	qiskit	
+qiskit-gym	0.4.2	2025-10-28	2026-10-15	yes	qiskit	
+qiskit-gym-mcp-server	0.4.2	2026-01-22	2026-10-08	yes	qiskit,qiskit-gym,qiskit-ibm-runtime,qiskit-mcp-server	Qiskit/mcp-servers
+qiskit-han	0.6.0	2023-06-28	2023-07-11	yes	qiskit,qiskit-aermysql-connector-python	
+qiskit-hangyul	0.5.0	2023-07-11	2023-07-12	yes	qiskit,qiskit-aer	
+qiskit-honeywell-provider	0.2.1	2020-03-10	2022-10-27	yes	qiskit-terra	qiskit-community/qiskit-honeywell-provider
+qiskit-ibm-ai-local-transpiler	0.5.5	2024-12-12	2025-12-01	yes	qiskit,qiskit-ibm-runtime	
+qiskit-ibm-catalog	0.22.1	2024-08-30	2026-11-25	yes	qiskit-serverless	Qiskit/qiskit-ibm-catalog
+qiskit-ibm-experiment	0.4.8	2022-04-04	2024-09-05	yes	qiskit	Qiskit/qiskit-ibm-experiment
+qiskit-ibm-provider	0.11.0	2022-11-04	2024-04-17	yes	qiskit	Qiskit/qiskit-ibm-provider
+qiskit-ibm-runtime	0.52.1	2022-01-28	2026-11-12	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-mitigation,qiskit-noise-learning	Qiskit/qiskit-ibm-runtime
+qiskit-ibm-runtime-mcp-server	0.6.2	2025-10-20	2026-10-08	yes	qiskit-ibm-runtime,qiskit-mcp-server	Qiskit/mcp-servers
+qiskit-ibm-transpiler	0.18.0	2024-08-27	2026-03-10	yes	qiskit,qiskit-gym,qiskit-qasm3-import,qiskit-serverless	Qiskit/qiskit-ibm-transpiler
+qiskit-ibm-transpiler-mcp-server	0.4.1	2025-12-18	2026-07-13	yes	qiskit-ibm-transpiler,qiskit-mcp-server	Qiskit/mcp-servers
+qiskit-ibmq-provider	0.20.2	2019-01-21	2023-03-07	yes	qiskit-terra	Qiskit/qiskit-ibmq-provider
+qiskit-iceberg-transpiler	0.2.0	2024-11-15	2024-11-22	yes	qiskit	
+qiskit-ignis	0.7.1	2019-03-04	2022-05-18	yes	qiskit-terra	Qiskit/qiskit-ignis
+qiskit-ignis-rb	0.1.0	2023-08-23	2024-02-19	yes	qiskit	qruise-ai/qiskit-ignis-rb
+qiskit-inspect	0.1.1	2025-09-19	2025-09-23	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	neuralsorcerer/qiskit-inspect
+qiskit-ionq	1.1.1	2021-04-10	2026-06-05	yes	qiskit	qiskit-community/qiskit-ionq
+qiskit-iqm	18.2	2022-03-03	2025-09-16	yes	qiskit,qiskit-aer	iqm-finland/qiskit-on-iqm
+qiskit-jku-provider	1.0.1	2019-02-22	2019-05-06	yes	qiskit-terra	Qiskit/qiskit-jku-provider
+qiskit-leaky-init	0.2.4	2025-10-02	2026-04-17	yes	qiskit,qiskit-ibm-runtime	iyanmv/qiskit-leaky-init
+qiskit-leaky-layout	0.2.5	2025-10-02	2026-04-17	yes	qiskit,qiskit-ibm-runtime	iyanmv/qiskit-leaky-layout
+qiskit-leaky-scheduling	0.2.4	2025-10-02	2026-04-17	yes	qiskit,qiskit-ibm-runtime	iyanmv/qiskit-leaky-scheduling
+qiskit-lean-verify-game	0.1.1	2026-08-25	2026-08-25	yes	qiskit	RexRowan/CliffordGame
+qiskit-machine-learning	0.9.1	2021-04-01	2026-08-19	yes	qiskit	qiskit-community/qiskit-machine-learning
+qiskit-maestro	0.3.0	2026-11-01	2026-11-18	yes	qiskit,qiskit-aer,qiskit-sphinx-theme	QoroQuantum/qiskit-maestro
+qiskit-mcp-server	0.3.2	2025-12-18	2026-10-08	yes	qiskit,qiskit-qasm3-import	Qiskit/mcp-servers
+qiskit-mcp-servers	0.12.1	2025-12-08	2026-10-08	yes	qiskit-docs-mcp-server,qiskit-gym-mcp-server,qiskit-ibm-runtime-mcp-server,qiskit-ibm-transpiler-mcp-server,qiskit-mcp-server	Qiskit/mcp-servers
+qiskit-medusa	0.1.0	2026-01-06	2026-01-06	yes	qiskit	
+qiskit-mitigation	0.2.0	2026-09-13	2026-11-05	yes	qiskit,qiskit-addon-slc,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-mps-initializer	0.2.5	2025-06-03	2026-09-25	yes	qiskit,qiskit-aer	BlackWild/qiskit-mps-initializer
+qiskit-nature	0.8.0	2021-04-01	2026-06-01	yes	qiskit,qiskit-algorithms	Qiskit/qiskit-nature
+qiskit-nature-pyscf	0.4.0	2022-11-07	2024-02-23	yes	qiskit-nature	qiskit-community/qiskit-nature-pyscf
+qiskit-noise-analysis	0.1.5	2025-05-07	2025-05-10	yes	qiskit	joshicoding/qiskit_noise_analysis
+qiskit-noise-learning	0.2.0	2026-10-22	2026-11-02	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-noise-learning,qiskit-sphinx-theme	Qiskit/qiskit-noise-learning
+qiskit-omelyan	1.0.0	2026-04-24	2026-11-19	yes	qiskit	MarkoMalezic/qiskit-omelyan
+qiskit-optimization	0.7.0	2021-04-01	2025-08-20	yes	qiskit	qiskit-community/qiskit-optimization
+qiskit-pasqal-provider	0.5.0	2025-06-06	2026-09-30	yes	qiskit,qiskit-qasm3-import,qiskit-sphinx-theme	qiskit-community/qiskit-pasqal-provider
+qiskit-pauli	0.1.2	2026-07-11	2026-07-12	yes	qiskit	
+qiskit-paulice	0.3	2026-05-26	2026-10-30	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-paulice,qiskit-sphinx-theme	
+qiskit-peres-gate	0.1.0	2026-01-15	2026-01-15	yes	qiskit	arnabdevv/peres_gate_project
+qiskit-pqcee-provider	0.1.5	2023-10-23	2024-05-28	yes	qiskit,qiskit-aer	pqcee/qiskit-pqcee-provider
+qiskit-qaoa-knapsack-domi	0.4.2	2026-09-05	2026-09-06	yes	qiskit,qiskit-ibm-runtime	bluemoondom/qiskit-qaoa-knapsack-domi
+qiskit-qasm2	0.5.3.1	2023-01-08	2024-04-11	yes	qiskit-terra	jakelishman/qiskit-qasm2
+qiskit-qasm3-import	0.6.0	2022-11-10	2025-06-10	yes	qiskit	Qiskit/qiskit-qasm3-import
+qiskit-qcgpu-provider	0.2.0	2018-11-19	2018-12-24	yes	qiskit	
+qiskit-qcware	0.1.1a11	2021-02-05	2021-06-28	yes	qiskit-terra	
+qiskit-qir	0.5.0	2022-03-11	2024-03-05	yes	qiskit	microsoft/qiskit-qir
+qiskit-qir-alice-bob-fork	0.6.1	2023-05-25	2026-06-01	yes	qiskit	Alice-Bob-SW/qiskit-qir
+qiskit-qkd-lab	0.2.0	2026-08-08	2026-08-08	yes	qiskit,qiskit-aer	RexRowan/qiskit-qkd-lab
+qiskit-qm-provider	0.5.0	2026-03-08	2026-11-10	yes	qiskit,qiskit-qasm3-import,qiskit-sphinx-theme	
+qiskit-qrack-provider	1.25.0	2021-12-03	2026-11-18	yes	qiskit	vm6502q/qiskit-qrack-provider
+qiskit-qryd-provider	1.0.0	2022-04-25	2024-04-22	yes	qiskit	
+qiskit-quantier	0.9.5	2023-04-08	2023-12-19	yes	qiskit,qiskit-aer	
+qiskit-quantinuum-provider	0.4.1	2024-07-22	2024-07-22	yes	qiskit-terra	qiskit-community/qiskit-quantinuum-provider
+qiskit-quantum-backend-selector	0.1.0	2026-09-14	2026-09-14	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	RexRowan/Qiskit-Quantum-Backend-Selector
+qiskit-quantum-knn	1.0.1	2020-10-05	2020-12-22	yes	qiskit	GroenteLepel/qiskit-quantum-knn
+qiskit-quantum-loadbalancer	0.1.0	2026-09-03	2026-09-03	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	RexRowan/Qiskit-Quantum-Loadbalancer
+qiskit-quantuminspire	0.18.6	2024-10-16	2026-10-19	yes	qiskit	qutech-delft/qiskit-quantuminspire
+qiskit-qubit-mapping-toolkit	0.1.1	2026-08-15	2026-08-17	yes	qiskit	RexRowan/qiskit-qubit-mapping-toolkit
+qiskit-qubit-reuse	0.0.2	2023-07-20	2024-02-05	yes	qiskit	
+qiskit-qudits	1.0.0rc1	2026-08-23	2026-08-23	yes	qiskit	Frank995/qiskit-qudits
+qiskit-quimb	0.0.10	2024-07-31	2026-01-31	yes	qiskit,qiskit-sphinx-theme	qiskit-community/qiskit-quimb
+qiskit-qulacs	0.1.0	2023-07-19	2024-04-02	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-nature,qiskit-sphinx-theme	Gopal-Dahale/qiskit-qulacs
+qiskit-qutree-cloud-provider	0.4.1	2022-11-30	2023-02-08	yes	qiskit,qiskit-terra	
+qiskit-qutrit-calibration	0.1.4	2024-01-22	2024-02-02	yes	qiskit-experiments,qiskit-ibm-provider	
+qiskit-qward	0.31.1	2025-04-19	2026-11-17	yes	qiskit,qiskit-aer,qiskit-braket-provider,qiskit-ibm-runtime	xthecapx/qiskit-qward
+qiskit-research	0.0.4	2024-09-26	2024-09-26	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-sphinx-theme	
+qiskit-resume	0.2.1	2026-10-28	2026-10-28	yes	qiskit,qiskit-algorithms,qiskit-ibm-runtime	set3523/Qiskit-resume
+qiskit-rigetti	0.4.7	2021-07-19	2024-02-07	yes	qiskit	rigetti/qiskit-rigetti
+qiskit-rng	0.2.2	2020-09-16	2021-01-28	yes	qiskit-ibmq-provider,qiskit-terra	qiskit-community/qiskit_rng
+qiskit-sat-synthesis	0.0.3	2024-06-20	2026-11-06	yes	qiskit	qiskit-community/qiskit-sat-synthesis
+qiskit-scaleway	0.3.13	2024-03-26	2026-06-10	yes	qiskit,qiskit-aer	scaleway/qiskit-scaleway
+qiskit-scheduling-extension	0.2.0	2023-06-30	2023-10-17	yes	qiskit	qiskit-community/qiskit-scheduling-extension
+qiskit-serverless	0.38.1	2024-05-13	2026-11-25	yes	qiskit,qiskit-ibm-runtime	
+qiskit-spacetime-bridge	0.1.0	2026-09-01	2026-09-01	yes	qiskit	RexRowan/Spacetime-Bridge
+qiskit-sqd-dashboard	0.1.0	2026-08-08	2026-08-08	yes	qiskit-addon-sqd	RexRowan/qiskit-sqd-dashboard
+qiskit-state-evolution-recorder	1.0.6	2024-10-27	2026-11-23	yes	qiskit	sarumaj/qiskit-state-evolution-recorder
+qiskit-stateviz	0.1.0	2026-08-08	2026-08-08	yes	qiskit	RexRowan/qiskit-stateviz
+qiskit-superstaq	0.5.70	2021-08-09	2026-09-30	yes	qiskit	Infleqtion/client-superstaq
+qiskit-symb	0.6.0	2023-05-15	2026-02-24	yes	qiskit	
+qiskit-tensorflow	0.0.1	2020-12-24	2020-12-24	yes	qiskit	lazyoracle/qiskit-tensorflow
+qiskit-terra	0.46.3	2018-12-19	2024-09-27	extra	qiskit-qasm3-import	Qiskit/qiskit
+qiskit-toqm	0.1.0	2022-04-19	2022-10-28	yes	qiskit-terra	qiskit-toqm/qiskit-toqm
+qiskit-torch-module	1.0.1	2024-04-09	2024-04-09	yes	qiskit,qiskit-algorithms	nicomeyer96/qiskit-torch-module
+qiskit-transpile-verify	0.1.0	2026-08-20	2026-08-20	yes	qiskit,qiskit-qasm3-import	RexRowan/qiskit-transpile-verify
+qiskit-transpiler-service	0.4.14	2023-12-04	2024-11-12	yes	qiskit,qiskit-qasm3-import	Qiskit/qiskit-transpiler-service
+qiskit-trebugger	1.1.2	2022-12-14	2023-08-22	yes	qiskit,qiskit-ignis	TheGupta2012/qiskit-timeline-debugger
+qiskit-trev	0.2.1	2026-04-14	2026-04-24	yes	qiskit	keunjunpark/qiskit-trev
+qiskit-waveform-sim	0.3.0	2026-10-04	2026-10-24	yes	qiskit,qiskit-sphinx-theme	PratulDeshpande/qiskit-waveform-sim
+qiskit-zksf	0.3.2	2026-08-13	2026-10-28	yes	qiskit	official-dvl/qiskit-zksf
+qiskit2quafu	0.0.15	2023-08-28	2023-11-14	yes	qiskit	ladium493/qiskit2quafu
+qiskitextension	0.1.4	2023-01-13	2024-02-22	yes	qiskit,qiskit-aer	Slope86/QiskitExtension
+qisquick	0.0a8	2020-03-08	2020-03-17	yes	qiskit	ParanoydAndroid/qisquick
+qitker	1.0.0	2026-10-14	2026-10-14	extra	qiskit	nitayB14/Qitker
+qiu-hamiltonian-simulation	0.1.0	2026-09-25	2026-09-25	yes	qiskit	BlackWild/qiu
+qiu-mps-initializer	0.3.0	2026-09-25	2026-09-25	yes	qiskit	BlackWild/qiu
+qiu-qiskit-aer-encore	0.1.0	2026-09-25	2026-09-25	yes	qiskit-aer	BlackWild/qiu
+qiu-qiskit-encore	0.1.0	2026-09-25	2026-09-25	yes	qiskit	BlackWild/qiu
+qiu-quantum-computing	0.1.0	2026-09-25	2026-09-25	yes	qiskit	BlackWild/qiu
+qkan	0.2.3	2025-09-18	2026-07-10	extra	qiskit,qiskit-ibm-runtime	Jim137/qkan
+qkan-cheb	0.1.0	2026-09-04	2026-09-04	yes	qiskit,qiskit-aer	Akshat-911/qkan
+qkd-playground	0.6.0	2026-03-15	2026-03-18	yes	qiskit	taoq-ai/qkd-playground
+qkd-tandem	0.2.0	2025-11-09	2025-11-15	yes	qiskit,qiskit-aer	
+qkdpy	0.8.0	2025-08-11	2026-07-21	extra	qiskit,qiskit-aer	Pranava-Kumar/qkdpy
+qkdsec	0.3.0	2026-05-19	2026-07-02	extra	qiskit,qiskit-aer	John-Jepsen/qkdsec
+qknot	2.0.0	2026-08-11	2026-10-05	extra	qiskit,qiskit-ibm-runtime	adityasharma1307/qknot
+qlab-sdk	0.1.0	2026-06-29	2026-06-29	extra	qiskit	yasseennandally/Q-lab
+qlass	0.2.4	2025-04-15	2026-07-04	yes	qiskit,qiskit-aer	unitaryfoundation/qlass
+qlauncher	2.1.2	2025-07-15	2026-04-14	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-aqt-provider,qiskit-ibm-runtime,qiskit-machine-learning,qiskit-nature,qiskit-optimization	
+qlbm	0.0.6	2024-09-09	2025-09-04	yes	qiskit,qiskit-aer,qiskit-aer-gpu,qiskit-qasm3-import,qiskit-qulacs	
+qleap	0.1.4	2026-02-22	2026-04-18	yes	qiskit,qiskit-aer	LejoLevan/qleap
+qlearnkit	0.2.0	2022-01-12	2022-04-24	yes	qiskit-aer,qiskit-machine-learning,qiskit-terra	mspronesti/qlearnkit
+qledger	0.1.1	2026-06-07	2026-06-08	extra	qiskit,qiskit-aer	namashworks/qledger
+qleet	0.2.0.2	2021-11-06	2022-01-09	yes	qiskit	QLemma/qleet
+qlens	0.5.0	2026-08-08	2026-08-11	extra	qiskit	QLens/qlens
+qlep	0.1.2	2023-10-24	2023-10-24	yes	qiskit,qiskit-aer,qiskit-braket-provider,qiskit-ibm-provider,qiskit-pqcee-provider	sdcioc/QuantumLeaderElection
+qlro	0.20.1	2026-04-16	2026-06-22	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	linsletoh/qlro
+qly-sdk	0.2.0	2026-07-10	2026-07-10	extra	qiskit	alyabouzaid/qly-python
+qmatchatea	1.5.10	2024-01-16	2026-04-21	yes	qiskit	
+qmeans	0.1.2	2022-04-20	2023-03-06	yes	qiskit	
+qml-hcs	0.2.0	2025-10-26	2025-11-09	extra	qiskit	Neureonmindflux-Research-Lab/qml-hcs
+qml-observer	0.7.0	2026-07-26	2026-08-03	extra	qiskit,qiskit-machine-learning	insightlabs38-pixel/QML-Observer
+qml01c	0.0.2	2026-09-20	2026-09-20	extra	qiskit	
+qmlkit	0.3.0	2026-09-12	2026-09-19	extra	qiskit,qiskit-aer	Ziadt160/qmlkit
+qmuvi	0.3.0	2023-04-21	2025-09-04	yes	qiskit,qiskit-aer	garymooney/qmuvi
+qnas	1.0.0	2022-05-12	2022-05-25	yes	qiskit	isakwi/Kandidatarbete
+qndb	1.1.1	2025-04-03	2026-04-05	extra	qiskit,qiskit-ibm-runtime	abhishekpanthee/quantum-database
+qnmlab	0.1.1	2026-10-24	2026-10-24	extra	qiskit	abir-tech/qnmlab
+qnnlib	0.1.6	2024-09-11	2024-11-13	yes	qiskit-ibm-provider	chinnapongpsu/qnnlib
+qoai-qiskit	0.0.1	2023-03-29	2023-03-29	yes	qiskit	
+qobserva	0.1.11	2026-03-20	2026-11-10	extra	qiskit	BuildersArk/qobserva
+qobserva-agent	0.1.5	2026-03-20	2026-11-10	extra	qiskit	BuildersArk/qobserva
+qoin	1.0.7	2024-01-30	2024-04-18	yes	qiskit	ACE07-Sev/Qoin
+qokit	0.1.4	2023-10-10	2026-02-07	yes	qiskit	
+qonic	0.0.9	2022-09-25	2024-05-24	yes	qiskit	Qonic-Team/qonic
+qonscious	0.1.4	2025-09-08	2025-11-23	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-ionq	lifia-unlp/qonscious
+qontinuum	0.5.0	2026-07-12	2026-07-15	yes	qiskit,qiskit-aer,qiskit-braket-provider,qiskit-ibm-runtime,qiskit-qasm3-import	XTanishkX/quantum
+qoptct	0.8.0	2026-11-13	2026-11-24	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	seglovmaksim695-creator/qopt
+qopy-patch	0.1.0	2025-03-20	2025-03-20	yes	qiskit,qiskit-aer	
+qoqo-qiskit	0.14.0	2023-05-08	2026-10-13	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+qoqo-qiskit-devices	0.10.1	2023-06-01	2025-04-04	yes	qiskit,qiskit-ibm-runtime	HQSquantumsimulations/qoqo_qiskit
+qoqo-tket	0.2.0	2024-07-25	2025-08-05	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime	
+qoro-divi	0.16.2	2025-08-06	2026-11-29	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-nature	QoroQuantum/divi
+qpandalite	0.3.0	2023-09-22	2026-04-16	yes	qiskit,qiskit-aer	Agony5757/QPanda-Lite
+qpe	0.0.2	2022-02-03	2022-02-05	yes	qiskit	hjaleta/QPE
+qpe-toolbox	1.1.0	2026-03-18	2026-04-02	yes	qiskit,qiskit-aer	quobly-sw/qpe-toolbox
+qpi-client	0.4.3	2026-06-16	2026-10-30	yes	qiskit	sopherapps/qpi
+qpi-driver	0.4.3	2026-06-17	2026-10-30	yes	qiskit,qiskit-aer,qiskit-qasm3-import	sopherapps/qpi
+qpiai-ml	0.1.1	2024-03-20	2024-03-20	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-machine-learning	
+qprof-qiskit	1.0.1	2020-09-29	2021-01-17	yes	qiskit	
+qpu	0.0.4	2020-04-22	2020-05-29	yes	qiskit	sea212/qpu
+qpyth	0.4.0	2026-03-24	2026-03-27	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-nature	quantumdynamics927-dotcom/QPyth
+qrand	0.4.0	2020-10-14	2021-06-06	extra	qiskit-aer,qiskit-ibmq-provider,qiskit-terra	pedrorrivero/qrand
+qrandom	1.7	2025-03-04	2025-03-04	yes	qiskit	mr-ravin/QrandomSelection
+qrbsgen	0.0.2	2023-03-13	2023-03-13	yes	qiskit	kvcmarshall/qrbsgen
+qrem	0.2.0	2021-11-23	2024-01-20	yes	qiskit,qiskit-braket-provider,qiskit-ibm-provider,qiskit-ibm-runtime	cft-nisq/qrem
+qrig	1.1.0	2026-10-29	2026-10-29	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	ShashiQubit/qrig
+qrisp	0.9.10	2023-04-24	2026-10-17	yes	qiskit,qiskit-aer,qiskit-aqt-provider,qiskit-ibm-runtime	eclipse-qrisp/Qrisp
+qrmi	0.28.1	2026-04-14	2026-11-26	extra	qiskit-alice-bob-provider,qiskit-ibm-runtime,qiskit-pasqal-provider,qiskit-qasm3-import	qiskit-community/qrmi
+qrngtools	0.1.6	2025-08-27	2025-08-27	yes	qiskit,qiskit-aer,qiskit-ibm-provider	karthikeyadusi/qrngtools
+qs-dmss	0.14.0	2026-05-05	2026-10-09	extra	qiskit,qiskit-aer	AI-Bio-Synergy-Holdings-LLC/QS-DMSS
+qsafety-qae	0.1.3	2026-09-05	2026-10-09	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	lyullee/qsafety-qae
+qse	1.1.15	2026-05-12	2026-05-18	extra	qiskit	ICHEC/qse
+qseckey	0.1.2	2025-04-27	2025-04-27	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	azadprajapat/qseckey
+qsee	2.0	2024-01-09	2024-01-09	yes	qiskit,qiskit-aer,qiskit-ibmq-provider,qiskit-ignis,qiskit-nature,qiskit-terra	vutuanhai237/qsee
+qseqsim	0.1.2	2026-08-13	2026-08-19	yes	qiskit,qiskit-aer	veriq-toolkit/QSeqSim
+qserver-connect	0.0.22	2025-03-25	2025-04-30	yes	qiskit,qiskit-qasm3-import	Dpbm/qserver-connect
+qshield	1.7.0	2026-11-17	2026-11-22	extra	qiskit,qiskit-aer	katepallewarprathmesh-sketch/QShield
+qsim-sdk	0.13.5	2026-07-07	2026-10-28	yes	qiskit	official-dvl/zksf
+qsimkit	0.1.15	2025-11-16	2025-11-16	yes	qiskit,qiskit-aer	Jue-Xu/Qsimkit
+qsl-quantum	0.6.3	2026-07-17	2026-07-20	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	jacksong-sourse/qsl
+qslicer	0.2.0	2026-11-12	2026-11-20	yes	qiskit,qiskit-qasm3-import	TheLuminec/qslicer
+qsolve-sdk	1.1.1	2026-11-20	2026-11-20	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	santhosh-omlabs/qsolve-sdk
+qsp	0.0.5	2023-09-11	2023-09-12	yes	qiskit-aer,qiskit-terra	mohsin-0/qsp
+qsp-proc	0.1.0	2026-03-31	2026-03-31	yes	qiskit	
+qstvec	0.1.3	2026-07-07	2026-08-17	yes	qiskit	diogoff/qstvec
+qsvaps	0.1.0	2026-03-23	2026-03-23	yes	qiskit,qiskit-aer	vmore2/qsvaps
+qtest-quantum	0.1.0	2026-06-18	2026-06-18	yes	qiskit,qiskit-aer,qiskit-qasm3-import	metin-5115/qtest
+qtexture	0.1.2	2025-08-28	2025-08-28	extra	qiskit	
+qtiming	0.1.0	2026-11-20	2026-11-20	extra	qiskit,qiskit-qasm3-import	PratulDeshpande/QTiming
+qtranslifia	0.3.0	2026-10-20	2026-11-09	yes	qiskit,qiskit-aer,qiskit-qasm3-import	jose-manuel-suarez/QTransLIFIA
+qtrlb	0.2.1	2025-03-25	2025-03-25	yes	qiskit	Zihao96/qtrlb
+qts2d	0.1.0	2025-05-08	2025-05-08	yes	qiskit,qiskit-aer,qiskit-machine-learning	sokolmarek/qts2d
+quafel	0.1.0	2024-09-26	2024-09-26	yes	qiskit	
+quafu-sdk	0.3.0	2026-10-08	2026-11-25	extra	qiskit	QUAFU-Quantum/quafu-sdk
+quant-bvz-secure	0.1.1	2026-08-01	2026-08-01	extra	qiskit,qiskit-aer	Jokovexor/quant-bvz-secure
+quant-experiments	0.1.0	2026-04-24	2026-04-24	yes	qiskit,qiskit-aer	yourusername/quant-experiments
+quanta-lang	0.1.21	2026-01-15	2026-06-10	yes	qiskit,qiskit-qasm3-import	SayidBajrai/Quanta_Language
+quanta-thread	1.0.1	2025-08-03	2025-08-03	extra	qiskit	quantathread/quanta-thread
+quantaflow	0.0.2	2026-03-04	2026-03-04	yes	qiskit,qiskit-aer	NorthstarsIndustries/quantaflow
+quantag	0.5.0	2025-09-17	2025-09-26	yes	qiskit,qiskit-optimization	quantag/quantag-python
+quantagonia	0.15.0	2024-06-19	2026-03-04	extra	qiskit,qiskit-optimization	
+quantagonia-api-client	0.85	2022-08-04	2024-06-19	yes	qiskit,qiskit-optimization	
+quantar	1.4.0	2026-10-23	2026-11-30	extra	qiskit,qiskit-aer	systemic-speed/Quantar
+quantasight	0.1.2	2026-09-22	2026-09-22	extra	qiskit,qiskit-aer	
+quantastica-qiskit-forest	0.9.21	2019-12-19	2022-10-19	yes	qiskit	quantastica/qiskit-forest
+quantastica-qiskit-toaster	0.9.30	2019-12-19	2022-01-03	yes	qiskit-terra	quantastica/qiskit-toaster
+quantbom	0.6.0	2026-10-27	2026-10-27	extra	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	
+quantestpy	0.1.2	2023-02-02	2023-04-01	extra	qiskit	QuantestPy/quantestpy
+quantlof	0.1.5	2025-06-03	2025-06-08	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+quantlop	0.1.1	2026-07-14	2026-08-04	extra	qiskit	SimoneGasperini/quantlop
+quantpiler	0.3.5	2022-08-19	2023-12-23	yes	qiskit	averyanalex/quantpiler
+quantpy	0.0.2.dev12	2017-09-28	2019-07-31	yes	qiskit	
+quantum-adapter	0.1.1	2026-10-16	2026-10-16	extra	qiskit	aishwaryawambule/quantum-adapter
+quantum-agent-memory	0.1.0	2026-04-07	2026-04-07	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+quantum-al	0.2.0	2026-10-13	2026-10-13	extra	qiskit,qiskit-aer	arnavk23/quantum_al
+quantum-anomaly-detection	0.2.7	2025-05-08	2025-05-16	yes	qiskit	MalekAlFakih/SciPy
+quantum-attack-simulator	1.0.2	2024-12-15	2025-11-19	yes	qiskit,qiskit-aer	koraydns/quantum-attack-simulator
+quantum-automl	0.1.0	2026-04-15	2026-04-15	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-machine-learning	dex-os-c/quantum-automl
+quantum-backend-bench	0.2.15	2026-04-23	2026-08-09	extra	qiskit,qiskit-aer	SidRichardsQuantum/Quantum_Backend_Bench
+quantum-bb84simulator	1.2.1	2024-12-23	2025-12-14	yes	qiskit,qiskit-aer	
+quantum-bridge	1.0.0	2026-01-23	2026-01-23	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	quantum-bridge/quantum-bridge
+quantum-canary	0.9.1	2026-11-06	2026-11-12	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-ionq	singh-kishu257/quantum-canary
+quantum-circuit-cutting	0.1.0	2026-03-31	2026-03-31	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	
+quantum-circuit-drawer	1.1.2	2026-04-18	2026-06-23	extra	qiskit,qiskit-qasm3-import	DOKOS-TAYOS/quantum-circuit-drawer
+quantum-cli-sdk	0.3.7	2025-03-20	2025-04-27	yes	qiskit,qiskit-aer,qiskit-braket-provider,qiskit-ibm-provider,qiskit-ibm-runtime,qiskit-qasm3-import	extremecoder/quantum-cli-sdk
+quantum-cq	0.2.0	2026-07-09	2026-07-14	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	jyrikes/quantum-cq
+quantum-cryptocurrency-miner	1.0.0	2026-01-18	2026-01-18	extra	qiskit	quantum-miner/quantum-cryptocurrency-miner
+quantum-data-embedding-suite	1.0.1	2025-07-14	2025-07-16	yes	qiskit,qiskit-ibm-runtime	krish567366/quantum-data-embedding-suite
+quantum-debugger	1.2.0	2025-12-02	2026-11-10	extra	qiskit,qiskit-ibm-runtime	Raunakg2005/quantum-debugger
+quantum-decomp	1.1.3	2020-12-05	2026-09-20	extra	qiskit	fedimser/quantum_decomp
+quantum-dice	0.3.2	2019-04-13	2019-04-13	yes	qiskit	TheMagicNacho/quantum-dice
+quantum-docker-engine	1.0.4	2025-09-04	2025-10-21	extra	qiskit	quantum-docker/engine
+quantum-entangled-knowledge-graphs	1.1.0	2025-07-14	2025-07-16	extra	qiskit	krish567366/quantum-entangled-knowledge-graphs
+quantum-executor	0.1.2	2025-04-29	2026-05-22	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	GBisi/quantum-executor
+quantum-exercises	1.0.1	2026-08-12	2026-10-07	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	TuguiDragos/quantum-exercises
+quantum-finance	0.2.0	2025-04-25	2025-05-01	extra	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-provider,qiskit-ibm-runtime	
+quantum-flex	0.1.2	2026-04-17	2026-05-19	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	hinanohart/quantum-flex
+quantum-flows	0.1.30	2025-09-04	2026-03-16	yes	qiskit,qiskit-algorithms,qiskit-nature,qiskit-optimization	Transilvania-Quantum/quantum-flows
+quantum-gates	2.4.0	2023-02-02	2026-05-02	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	CERN-IT-INNOVATION/quantum-gates
+quantum-generative-adversarial-networks-pro	1.0.0	2025-07-14	2025-07-16	yes	qiskit	krish567366/quantum-generative-adversarial-networks-pro
+quantum-genesis	1.0.0	2026-06-25	2026-06-25	extra	qiskit-ibm-runtime	GenesisAeon/quantum-genesis
+quantum-isl	1.0.1	2022-04-13	2022-09-07	yes	qiskit	abhishekagarwal2301/isl
+quantum-language-optimizer	0.1.0	2024-09-01	2024-09-01	yes	qiskit	yourusername/quantum_language_optimizer
+quantum-lattice-models	0.2.2	2026-06-05	2026-08-26	extra	qiskit	SidRichardsQuantum/Quantum_Lattice_Models
+quantum-launcher	2.0.4	2025-04-02	2025-05-14	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-aqt-provider,qiskit-ibm-runtime,qiskit-optimization	
+quantum-learn	2.1.0	2025-02-17	2026-06-26	extra	qiskit	
+quantum-linear-solvers	0.1.1	2023-10-19	2023-10-19	yes	qiskit-aer,qiskit-ibmq-provider,qiskit-terra	
+quantum-linear-systems	0.1.0	2023-11-28	2023-11-28	yes	qiskit,qiskit-algorithms	SURFQuantum/qc-quantum-linear-systems
+quantum-mcp	0.1.0	2026-01-23	2026-01-23	yes	qiskit,qiskit-aer	
+quantum-memory-graph	1.3.0	2026-04-07	2026-06-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Dustin-a11y/quantum-memory-graph
+quantum-mind	3.1.0	2026-10-06	2026-10-12	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	yeshwanthguru/Quantum-mind
+quantum-otfs	0.1.0	2026-02-17	2026-02-17	yes	qiskit	
+quantum-pipeline	2.5.1	2025-01-25	2026-10-22	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-nature,qiskit-qasm3-import	straightchlorine/quantum-pipeline
+quantum-portfolio-opt	0.1.1	2025-12-02	2025-12-02	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-optimization	quantfolio/quantfolio
+quantum-robot	1.3.0	2020-07-01	2026-09-06	yes	qiskit	Davidelanz/quantum-robot
+quantum-scoring-sdk	0.3.4	2025-09-09	2025-09-11	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+quantum-serverless	0.10.1	2022-11-04	2024-04-29	yes	qiskit,qiskit-ibm-provider,qiskit-ibm-runtime	
+quantum-simulation-recipe	0.4.3	2024-07-01	2025-10-16	yes	qiskit,qiskit-aer	Jue-Xu/quantum-simulation-recipe
+quantum-starter-lab	0.1.6	2025-08-09	2025-08-15	yes	qiskit,qiskit-aer	Pranava-Kumar/quantum-starter-lab
+quantum-study-utils	0.2.0	2026-11-04	2026-11-04	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	
+quantum-surface-code-generator	0.1.0	2025-06-04	2025-06-04	yes	qiskit	
+quantum-tree	1.2	2022-09-08	2024-01-14	yes	qiskit,qiskit-aer	RaoulHeese/qtree
+quantum-vibecoding-mcp	0.1.0	2026-05-27	2026-05-27	extra	qiskit,qiskit-ibm-runtime	JDerekLomas/quantuminspire
+quantum-virtual-machine	0.5.1	2026-08-23	2026-08-23	extra	qiskit,qiskit-aer	qayumXD/quantum-virtual-machine
+quantum-viz	1.0.5	2022-05-18	2022-12-29	extra	qiskit-terra	microsoft/quantum-viz.js
+quantum-vqe	0.1.2.1	2023-11-03	2023-11-03	yes	qiskit	SweatyCrayfish/quantum_vqe
+quantum-xai	0.4.0	2025-07-14	2026-05-05	extra	qiskit	
+quantum-xyz	0.1.1	2024-01-19	2024-02-11	yes	qiskit,qiskit-ibmq-provider,qiskit-terra	Nozidoali/quantum-xyz
+quantumaudio	0.2.0	2022-12-29	2025-04-16	yes	qiskit,qiskit-aer	moth-quantum/quantum-audio
+quantumcat	0.1.8	2021-04-02	2021-08-13	yes	qiskit	artificial-brain/quantumcat
+quantumd	0.7.5a0	2026-08-03	2026-08-03	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	WindDAnalytics/quantumd
+quantumdgm	0.1.0	2025-12-11	2025-12-11	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	arulrhikm/QuantumDGM
+quantumdlearning	1.0.1	2026-01-17	2026-01-17	extra	qiskit	quantumdlearning/quantumdlearning
+quantumflow	1.3.0	2019-06-03	2023-05-28	extra	qiskit	gecrooks/quantumflow
+quantumflow-sdk	0.4.0	2026-01-29	2026-02-04	extra	qiskit,qiskit-ibm-runtime	blockquantai/quantumflow
+quantumgridos	0.1.9	2025-11-24	2026-07-06	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-optimization	saralsystems/quantumgridos
+quantumics	0.0.3	2019-11-02	2020-01-14	yes	qiskit	
+quantumintelligence	0.0.18	2022-10-04	2025-10-27	yes	qiskit	
+quantumlangchain	1.1.1	2025-07-17	2025-07-19	yes	qiskit,qiskit-aer	krish567366/Quantum-Langchain
+quantumlime	1.9.0	2024-07-07	2024-08-04	yes	qiskit,qiskit-aer	lirandepira/qlime
+quantumlock	2.1.12	2026-06-21	2026-11-23	extra	qiskit,qiskit-aer	softquantus/quantumlock
+quantummetagpt	1.0.0	2025-05-30	2025-07-16	yes	qiskit,qiskit-ibmq-provider	yourusername/QuantumMetaGPT
+quantumopt	0.1.0	2026-02-25	2026-02-25	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	nsyamala1/quantumopt
+quantumrandomwalks	0.0.5	2025-04-16	2025-09-22	yes	qiskit	
+quantumrings-toolkit-qiskit	0.2.0	2024-11-19	2025-12-04	yes	qiskit	
+quantumrng	0.0.1	2021-09-10	2021-09-10	yes	qiskit	Saketh-Chandra/QuantumRNG
+quantumrouter	0.0.7	2026-08-25	2026-09-21	yes	qiskit,qiskit-ibm-provider	
+quantumseeding	0.0.5	2023-11-27	2023-11-27	yes	qiskit	
+quantumsheets	0.1.23	2026-08-30	2026-10-11	yes	qiskit	
+quantumsymmetry	0.3.5	2022-03-11	2026-08-30	yes	qiskit,qiskit-algorithms,qiskit-nature	
+quantumuq	0.4.1	2026-02-11	2026-08-28	extra	qiskit,qiskit-aer	ocatak/QuantumUQ
+quantxlib	0.1.1	2026-04-04	2026-04-05	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	aaravchourishi/quantx
+quao	0.4.14	2023-04-27	2024-10-30	yes	qiskit,qiskit-aer-gpu,qiskit-ibm-provider,qiskit-ibm-runtime	
+quapp-braket	0.0.13	2025-04-04	2026-11-25	yes	qiskit	
+quapp-common	0.0.17	2025-04-01	2026-11-25	extra	qiskit	
+quapp-qiskit	2.0.1	2025-04-15	2026-11-25	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	
+quariadne	1.0.1	2025-09-15	2025-09-15	yes	qiskit,qiskit-ibm-runtime	
+quark-famework	0.1	2025-02-07	2025-02-07	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-optimization	QUARK-framework/QUARK
+quark-plugin-bp	0.1.2	2025-07-02	2025-07-08	yes	qiskit-optimization	QUARK-framework/QUARK-plugin-bp
+quark-plugin-hamiltonian-simulation	0.0.2	2026-03-25	2026-06-24	yes	qiskit	egranet/QUARK-plugin-hamiltonian-simulation
+quark-plugin-ibm	0.2.0	2025-10-02	2025-11-11	yes	qiskit	QUARK-framework/QUARK-plugin-ibm
+quark-plugin-mqss	0.2.0	2025-09-24	2025-10-02	yes	qiskit	QUARK-framework/QUARK-plugin-mqss
+quark-plugin-qrisp	0.1.2	2025-06-24	2025-07-23	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	QUARK-framework/QUARK-plugin-qrisp
+quark-plugin-quantinuum	0.0.2	2026-03-25	2026-06-24	yes	qiskit,qiskit-aer	CQCL/QUARK-plugin-quantinuum
+quasim	1.0.0	2024-05-02	2024-07-15	extra	qiskit,qiskit-aer	westoun/quasim
+quave-sdk	0.1.2	2025-09-04	2025-09-15	yes	qiskit	
+qubasic	0.34.0	2026-03-28	2026-10-14	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	CharlesCNorton/qubasic
+qubestack-qiskit	1.6.0	2026-06-09	2026-11-11	yes	qiskit	
+qubitcooling	1	2024-07-19	2025-03-26	yes	qiskit	GiulianoWasHere/QuL
+qubitctrl	0.2.6	2026-01-26	2026-04-10	extra	qiskit,qiskit-algorithms	
+qubitra-sdk	0.6.0	2026-08-29	2026-10-29	extra	qiskit	Qubitra/q-platform
+qucat-cover	1.1.1	2023-09-22	2024-09-23	yes	qiskit,qiskit-aer	Simula-COMPLEX/qucat-tool
+qucat-cover-gpu	1.1.0	2023-09-22	2024-09-23	yes	qiskit,qiskit-aer-gpu	Simula-COMPLEX/qucat-tool
+qucheck	0.0.2	2026-03-23	2026-03-23	yes	qiskit,qiskit-aer	GabrielPontolillo/qucheck
+quda-sdk	0.1.1	2026-06-22	2026-06-22	extra	qiskit,qiskit-ibm-runtime	
+qudas	0.2.6	2024-12-11	2026-09-18	extra	qiskit,qiskit-aer	devel-system/qudas
+qudet	1.0.0	2026-06-20	2026-06-20	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	satwiksps/qudet-dev
+qudora-sdk	2.0.0	2024-04-02	2026-09-29	yes	qiskit	
+queasars	0.3.3	2023-11-07	2026-07-20	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-ibm-runtime,qiskit-optimization	
+query-complexity	0.2.1	2026-06-29	2026-11-23	extra	qiskit	stockfish-soup/query-complexity
+quetsal	0.1.0	2026-06-01	2026-06-01	yes	qiskit	kurianuthuppu/quetsal
+qufin	1.1.2	2026-05-12	2026-06-18	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	anonymousAAK/qufin
+qugrid	0.2.0	2026-08-13	2026-08-13	extra	qiskit,qiskit-algorithms,qiskit-optimization	TravisCao/qugrid
+quick-core	0.0.0rc0	2025-01-19	2025-01-19	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-transpiler-service	qualition/quick
+quickqudits	1.0.1	2026-03-07	2026-03-07	extra	qiskit	QUICK-JKU/QuickQudits
+quilled	0.1.1	2025-06-18	2025-06-19	yes	qiskit	Mc-Zen/quilled
+quito	1.1.1	2022-12-14	2024-09-20	yes	qiskit,qiskit-aer	Simula-COMPLEX/quito
+quito-gpu	1.1.0	2023-02-09	2024-09-20	yes	qiskit,qiskit-aer-gpu	Simula-COMPLEX/quito
+quivercirc	0.1.5	2026-04-28	2026-04-30	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	andrasfe/quiver
+qumat	0.6.0	2024-12-05	2026-05-31	yes	qiskit,qiskit-aer	
+qumeas	0.1.1	2024-11-08	2024-11-09	extra	qiskit,qiskit-aer,qiskit-nature	oimeitei/qumeas
+qumulator-sdk	0.4.0	2026-04-19	2026-06-04	extra	qiskit	
+qunix-tools	0.1.5.2	2021-02-18	2021-02-24	yes	qiskit	echo724/qcb
+quobly-alloy	1.1.3	2026-04-29	2026-07-02	yes	qiskit,qiskit-aer	quobly-sw/Quobly-alloy
+quonic	0.14.1	2026-08-16	2026-09-04	extra	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-quantuminspire	ChrisLee0721/QuoNic
+quorus	0.1.0	2025-09-27	2025-09-27	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	positivetechnologylab/Quorus
+qupac	0.2.0	2025-10-23	2025-10-23	yes	qiskit,qiskit-aer	
+qupepfold	0.9.0	2025-05-13	2026-04-27	yes	qiskit,qiskit-aer	
+quport	0.1.5	2026-05-09	2026-10-10	yes	qiskit	
+quprep	0.10.0	2026-03-19	2026-05-30	extra	qiskit	quprep/quprep
+quprs	0.18.0	2025-06-12	2026-11-30	yes	qiskit,qiskit-qasm3-import	PhysicsQoo/QuPRS
+qupython	0.2.0	2023-11-12	2024-04-07	yes	qiskit,qiskit-aer	frankharkins/qupython
+quqy	0.0.1	2026-10-26	2026-10-26	extra	qiskit	
+quri-parts-qiskit	0.28.0	2022-11-24	2026-10-29	yes	qiskit,qiskit-ibm-runtime	QunaSys/quri-sdk
+qurrium	1.0.0	2024-06-27	2026-09-16	yes	qiskit,qiskit-aer	qurrium/qurrium
+qusbt	1.1.0	2023-03-27	2024-09-23	yes	qiskit,qiskit-aer	Simula-COMPLEX/qusbt-tool
+qusbt-gpu	1.1.0	2023-03-27	2024-09-23	yes	qiskit,qiskit-aer-gpu	Simula-COMPLEX/qusbt-tool
+quscope	0.2.0	2026-01-22	2026-07-16	yes	qiskit,qiskit-aer,qiskit-algorithms,qiskit-machine-learning	QuScope/QuScope
+qusec	0.2.11	2026-09-28	2026-10-31	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	tShivam25/Quantum-Channel-Monitoring-System
+quspect	0.6.4	2026-10-28	2026-11-13	extra	qiskit	QuSpect/quspect
+qutip-qip	0.4.2	2021-05-14	2026-06-23	extra	qiskit,qiskit-aer	qutip/qutip-qip
+qutop	0.0.1	2026-11-23	2026-11-23	yes	qiskit-ibm-runtime	maninresearch/qutop
+quyaml	1.0.0	2025-11-25	2025-11-25	yes	qiskit,qiskit-qasm3-import	Ahmed-Samir11/QuYAML
+qvc	1.0.0	2026-04-04	2026-04-04	yes	qiskit	
+qvecopt-provider	0.2.2	2025-07-15	2025-11-20	yes	qiskit	
+qversus	0.1.1	2026-10-07	2026-10-08	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	fsantibanezleal/CAOS_QVersus
+qvest	1.0.1	2025-08-14	2025-08-14	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Minhal128/qvest
+qvmc	0.1.0	2026-04-18	2026-04-18	extra	qiskit,qiskit-aer	vinitX/Quantum-Sampling
+qvoting	0.1.5	2026-02-25	2026-03-05	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	cogu92/qvoting
+qvspy	0.0.3	2022-04-01	2022-04-01	yes	qiskit,qiskit-experiments	SupertechLabs/cirq-superstaq
+qwgc	0.0.3	2020-02-08	2020-02-08	yes	qiskit,qiskit-aer,qiskit-aqua,qiskit-ibmq-provider,qiskit-ignis,qiskit-terra	
+qx-quark	0.4.1	2026-06-25	2026-06-25	yes	qiskit	Quantumx-fn/Quark
+qxlint	0.3.7	2026-08-09	2026-10-07	extra	qiskit	TuguiDragos/qxlint
+qxmt	0.7.0	2024-09-10	2026-06-12	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	kenya-sk/qxmt
+qympy	1.5.0	2022-11-25	2023-01-13	yes	qiskit	r08222011/Qympy
+real2quantum	0.1.1	2026-07-06	2026-07-13	yes	qiskit	
+roro-quantum	0.4.1	2026-06-13	2026-07-31	extra	qiskit	
+rozier-quantum	2.1.3	2026-04-22	2026-08-21	extra	qiskit,qiskit-ibm-runtime	catrozier08-gif/rozier-quantum
+rqm-qiskit	0.4.4	2026-03-18	2026-11-08	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	RQM-Technologies-dev/rqm-qiskit
+sara-qec	0.1.0	2026-11-15	2026-11-15	yes	qiskit,qiskit-aer,qiskit-experiments	
+scpn-quantum-control	1.3.0	2026-02-28	2026-10-29	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	anulum/scpn-quantum-control
+stabilizer-qec	2.2.0	2026-09-30	2026-10-30	extra	qiskit	Jaspersands/quantum-simulator-qec
+strangeworks-qiskit	0.4.7	2022-01-31	2024-05-07	yes	qiskit	
+strangeworks-qiskit-runtime	0.2.4	2023-05-24	2025-05-20	yes	qiskit-ibm-runtime	
+strangeworks-vqe	0.1.8	2023-02-13	2026-01-22	yes	qiskit,qiskit-algorithms	
+symbolic-qiskit	0.1.0a1	2025-06-27	2025-06-27	yes	qiskit	
+synapse-quantum-net	1.0.0	2025-09-09	2025-09-09	extra	qiskit	MichaelCrowe11/synapse-lang
+synapse-qubit-flow	1.0.0	2025-09-09	2025-09-09	yes	qiskit,qiskit-aer,qiskit-ibm-provider	MichaelCrowe11/synapse-lang
+tno-quantum-devices	1.0.1	2026-10-12	2026-10-12	extra	qiskit,qiskit-ibm-provider,qiskit-ibm-runtime	TNO-Quantum/devices
+tno-quantum-problems-n-minus-1	1.0.0	2025-05-26	2025-05-26	yes	qiskit,qiskit-aer	TNO-Quantum/documentation
+topological-quantum-compiler	0.1.0	2025-08-29	2025-08-29	yes	qiskit	krish567366/TQC
+torchquantum	0.1.8	2021-03-15	2024-02-21	yes	qiskit	mit-han-lab/torchquantum
+torchquantum-ng	0.2.0	2026-06-05	2026-06-05	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Agony5757/torchquantum
+u-cincy-quantum-tools	0.1.4	2022-10-24	2022-10-27	yes	qiskit,qiskit-aer,qiskit-ibmq-provider,qiskit-ignis,qiskit-terra	brodkemd/UCQ_tools
+unified-quantum	0.1.5	2026-04-18	2026-11-10	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	IAI-USTC-Quantum/UnifiedQuantum
+veriq-quantum	0.1.2	2026-11-28	2026-11-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime,qiskit-qasm3-import	Yosefnoorani/veriq
+vikshep-quantum	0.2.0	2026-11-22	2026-11-23	extra	qiskit	samvardhan03/vikshep-quantum
+vqepy	1.0.1	2024-01-02	2024-02-23	yes	qiskit-ibm-provider	javinoram/VqePy
+vqpu-sdk	0.4.3	2026-04-17	2026-04-17	extra	qiskit,qiskit-ibm-runtime,qiskit-ionq	sciencemaths-collab/vqpu
+vqrng	0.4.1	2026-09-28	2026-09-28	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	Nzivsqm618/verifiable-qrng
+vrp-quantum-solver	1.0.2	2024-08-31	2024-09-05	yes	qiskit,qiskit-ibm-runtime,qiskit-optimization	BrunoRosendo/vrp-quantum-solver
+westquant-bluequbit	0.1.0	2026-09-27	2026-09-27	extra	qiskit	WestQuantOpen/westquant-bluequbit
+westquant-qiskit	0.1.2	2026-09-25	2026-10-27	yes	qiskit	WestQuantOpen/westquant-qiskit
+wings-quantum	0.4.1	2026-02-04	2026-04-19	yes	qiskit,qiskit-aer,qiskit-ibm-runtime	jmcourtneyuga/wings
+xqubit	0.0.2	2026-06-17	2026-11-06	extra	qiskit,qiskit-aer,qiskit-ibm-runtime	bitdessin/xqubit
