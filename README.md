@@ -288,10 +288,10 @@ counts.
 development lists and 172 from list N. The values are TP (correct), FP (incorrect) and ? (cannot
 tell from the code); for loader calls `origin` states where the loaded data comes from (`caller`,
 `literal`, `memory` or `unresolved`). `label` and `origin` are the first-pass labels, in which long 
-string literals were masked. The first and second authors each checked all 427 first-pass labels 
-against the code, and the third author reviewed the final labels. `author_label` and `author_origin`
-hold the labels after these checks.They are the same as the first-pass labels in all 427 rows, 
-because no label was changed.
+string literals were masked. The first author checked all 427 first-pass labels against the code. 
+Second author and Third author had reviewed, verified, and cross-checked the final labels. `author_label` 
+and `author_origin` hold the labels after these checks.They are the same as the first-pass labels 
+in all 427 rows, because no label was changed.
 
 **Advisories.** `scripts/advisories.py` lists the seven security bulletins that IBM published for
 the Qiskit SDK up to 30 November 2026, with the releases each one affects.
